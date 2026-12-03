@@ -32,7 +32,7 @@ Perplexity's site refuses many automated requests. The update job reads those pa
 
 ## Google update histories
 
-Two human-curated histories are the reference list for Google ranking updates. The update job reads both on every run.
+Two human-curated histories are authoritative sources for Google ranking updates. Google has not named or labeled its updates consistently over the years, and these histories record the names, dates and confirmation status that analysts use. The update job reads both on every run.
 
 | History | URL |
 |---|---|

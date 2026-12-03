@@ -50,7 +50,7 @@ The start date can be placed to the day, or at worst the week. Record `date_prec
 ### 4. It has evidence
 
 - `announced`: the vendor published the change on its own site (blog, changelog, release notes, help center, documentation or status dashboard). Link that page.
-- `curated`: for Google ranking updates only. Google confirmed the update (in a statement, a social post or to the press) but published nothing on its own site that can be linked. Use the Moz or Search Engine Journal Google update history as the source. When Google did publish a page, link that page and use `announced`.
+- `curated`: for Google ranking updates only. Google confirmed the update (in a statement, a social post or to the press) but published nothing on its own site that can be linked. Use the Moz or Search Engine Journal Google update history as the source; both are authoritative for Google update names and dates, which Google has not labeled consistently. When Google did publish a page, link that page and use `announced`.
 - `observed`: the vendor did not announce the change, and it is visible across many sites or users. At least two independent reports or datasets must show it. Link the most authoritative page available: primary reporting from a news organization or research publisher on the observed list in `config/allowed_sources.yaml`, or the vendor's own documentation of the mechanism that changed. Never link the reports used to confirm it if they come from marketing, SEO or analytics companies. The summary states that the vendor did not announce the change.
 
 ## What does not qualify
