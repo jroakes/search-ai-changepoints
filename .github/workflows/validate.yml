@@ -44,7 +44,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
-          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
           if ! python scripts/validate.py --check-links > linkcheck.txt; then
             cat linkcheck.txt

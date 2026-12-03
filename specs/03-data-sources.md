@@ -28,7 +28,7 @@ This specification lists where events come from and which pages events may link 
 | Anthropic | Claude app release notes | Page | https://support.claude.com/en/articles/12138966-release-notes |
 | Anthropic | Claude Platform release notes | Page | https://platform.claude.com/docs/en/release-notes/overview |
 
-Perplexity's site refuses many automated requests. The update job falls back to ScrapingBee or Firecrawl for those pages when the matching API key is set (see `specs/01-update-process.md`).
+Perplexity's site refuses many automated requests. The update job reads those pages through ScrapingBee (see `specs/01-update-process.md`).
 
 ## Google update histories
 

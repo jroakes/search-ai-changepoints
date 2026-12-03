@@ -10,10 +10,11 @@ Writes: data/events/*.json (accepted events), state/decisions.jsonl (every outco
         work/needs_review.md (items for a person), work/summary.json (run totals)
 
 Environment:
-    ANTHROPIC_API_KEY             required unless --dry-run
-    CHANGEPOINTS_DRAFT_MODEL      default claude-sonnet-5-5
-    CHANGEPOINTS_VERIFY_MODEL     default claude-opus-5-5
+    CHANGEPOINTS_AGENT_BACKEND    copilot (default) or anthropic; see scripts/llm.py
+    CHANGEPOINTS_DRAFT_MODEL      model for the drafting agent
+    CHANGEPOINTS_VERIFY_MODEL     model for the checking agent (use a different model)
     CHANGEPOINTS_MAX_CANDIDATES   default 40
+    SCRAPINGBEE_API_KEY           web search and pages that refuse direct requests
 """
 from __future__ import annotations
 
@@ -26,14 +27,12 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from common import (ROOT, STATE_DIR, WORK_DIR, FetchError, derive_filters, fetch, load_events, load_yaml,  # noqa: E402
+from common import (ROOT, STATE_DIR, WORK_DIR, derive_filters, load_events, load_yaml,  # noqa: E402
                     today, write_event)
 from validate import check_event  # noqa: E402
+import llm  # noqa: E402
 
-DRAFT_MODEL = os.environ.get("CHANGEPOINTS_DRAFT_MODEL") or "claude-sonnet-5-5"
-VERIFY_MODEL = os.environ.get("CHANGEPOINTS_VERIFY_MODEL") or "claude-opus-5-5"
 MAX_CANDIDATES = int(os.environ.get("CHANGEPOINTS_MAX_CANDIDATES") or 40)
-MAX_TURNS = 24
 SCHEMA = json.loads((ROOT / "schema" / "event.schema.json").read_text())["properties"]
 
 # ---------------- output formats ----------------
@@ -62,9 +61,7 @@ EVENT_FIELDS = {
     },
 }
 
-DRAFT_FORMAT = {
-    "type": "json_schema",
-    "schema": {
+DRAFT_SCHEMA = {
         "type": "object", "additionalProperties": False,
         "required": ["decisions"],
         "properties": {"decisions": {"type": "array", "items": {
@@ -85,12 +82,9 @@ DRAFT_FORMAT = {
                         "source_url": {"type": ["string", "null"]},
                     }}, {"type": "null"}]},
             }}}},
-    },
 }
 
-VERIFY_FORMAT = {
-    "type": "json_schema",
-    "schema": {
+VERIFY_SCHEMA = {
         "type": "object", "additionalProperties": False,
         "required": ["verdict", "checks", "problems"],
         "properties": {
@@ -105,55 +99,7 @@ VERIFY_FORMAT = {
             },
             "problems": {"type": "array", "items": {"type": "string"}},
         },
-    },
 }
-
-FETCH_TOOL = {
-    "name": "fetch_page",
-    "description": ("Fetch a web page and return its visible text. Use this when web_fetch fails or the "
-                    "site refuses automated requests. Returns at most 20,000 characters."),
-    "input_schema": {"type": "object", "properties": {"url": {"type": "string"}}, "required": ["url"]},
-}
-SERVER_TOOLS = [
-    {"type": "web_search_20260318", "name": "web_search", "max_uses": 5},
-    {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 8},
-]
-
-# ---------------- agent loop ----------------
-
-
-def run_agent(client, model: str, system: str, user: str, output_format: dict) -> dict:
-    """Run one agent turn to completion, handling server tool pauses and the local fetch tool."""
-    messages = [{"role": "user", "content": user}]
-    for _ in range(MAX_TURNS):
-        resp = client.messages.create(
-            model=model, max_tokens=8000, system=system, messages=messages,
-            tools=[*SERVER_TOOLS, FETCH_TOOL], output_config={"format": output_format},
-        )
-        if resp.stop_reason in ("pause_turn", "tool_use"):
-            # A paused turn continues in the same assistant message.
-            if messages[-1]["role"] == "assistant":
-                messages[-1]["content"] = [*messages[-1]["content"], *resp.content]
-            else:
-                messages.append({"role": "assistant", "content": list(resp.content)})
-        if resp.stop_reason == "pause_turn":
-            continue
-        if resp.stop_reason == "tool_use":
-            results = []
-            for block in resp.content:
-                if block.type == "tool_use" and block.name == "fetch_page":
-                    try:
-                        _, text = fetch(block.input["url"], as_text=True)
-                        content = text[:20000]
-                    except FetchError as exc:
-                        content = f"Could not load the page: {exc}"
-                    results.append({"type": "tool_result", "tool_use_id": block.id, "content": content})
-            messages.append({"role": "user", "content": results})
-            continue
-        text = "".join(b.text for b in resp.content if b.type == "text").strip()
-        return json.loads(text)
-    raise RuntimeError("agent did not finish within the turn limit")
-
 
 # ---------------- helpers ----------------
 
@@ -255,15 +201,13 @@ def main() -> int:
     review, summary = [], {"reviewed": 0, "added": [], "updated": [], "skipped": 0, "review": 0,
                            "deferred": len(deferred)}
 
-    if args.dry_run or not os.environ.get("ANTHROPIC_API_KEY"):
+    if args.dry_run or not llm.available():
+        reason = "dry run" if args.dry_run else f"the {llm.BACKEND} agent backend is not available"
         for c in candidates + deferred:
-            review.append(f"- **{c['title']}** ({c['source_id']}): {c['link']} (not reviewed: no API key)")
+            review.append(f"- **{c['title']}** ({c['source_id']}): {c['link']} (not reviewed: {reason})")
         print(f"Dry run: {len(candidates)} candidates would be reviewed, {len(deferred)} deferred.")
         write_outputs(review, summary)
         return 0
-
-    import anthropic
-    client = anthropic.Anthropic()
 
     for c in candidates:
         summary["reviewed"] += 1
@@ -272,7 +216,7 @@ def main() -> int:
             .replace("{criteria}", criteria).replace("{allowed}", allowed) \
             .replace("{events_index}", events_index(events))
         try:
-            result = run_agent(client, DRAFT_MODEL, system, candidate_message(c), DRAFT_FORMAT)
+            result = llm.run_json("draft", system, candidate_message(c), DRAFT_SCHEMA)
         except Exception as exc:  # noqa: BLE001 - one bad candidate must not stop the run
             review.append(f"- **{c['title']}** ({c['source_id']}): drafting failed: {exc}")
             summary["review"] += 1
@@ -288,7 +232,7 @@ def main() -> int:
                 outcomes.append(f"needs_review: {d['reason']}")
                 summary["review"] += 1
             elif d["decision"] == "update" and d.get("existing_event_id") and d.get("update"):
-                outcome = apply_update(client, d, events, rules, criteria, allowed)
+                outcome = apply_update(d, events, rules, criteria, allowed)
                 outcomes.append(outcome)
                 if outcome.startswith("updated"):
                     ids.append(d["existing_event_id"]); summary["updated"].append(d["existing_event_id"])
@@ -296,7 +240,7 @@ def main() -> int:
                     review.append(f"- **{c['title']}**: proposed update to {d['existing_event_id']}: {outcome}")
                     summary["review"] += 1
             elif d["decision"] == "include" and d.get("event"):
-                outcome, ev = add_event(client, d["event"], events, rules, criteria, allowed, system)
+                outcome, ev = add_event(d["event"], events, rules, criteria, allowed, system)
                 outcomes.append(outcome)
                 if ev:
                     ids.append(ev["id"]); summary["added"].append(ev["id"]); events.append(ev)
@@ -314,14 +258,14 @@ def main() -> int:
     return 0
 
 
-def add_event(client, draft: dict, events, rules, criteria, allowed, draft_system) -> tuple[str, dict | None]:
+def add_event(draft: dict, events, rules, criteria, allowed, draft_system) -> tuple[str, dict | None]:
     ev = to_event(draft)
     problems = check_event(ev, rules, events, check_links=False)
     if problems:
-        fix = run_agent(client, DRAFT_MODEL, draft_system,
+        fix = llm.run_json("draft", draft_system,
                         "Correct this event so it passes these checks, or return skip if it cannot.\n\n"
                         f"Event:\n{json.dumps(draft, indent=1)}\n\nProblems:\n- " + "\n- ".join(problems),
-                        DRAFT_FORMAT)
+                           DRAFT_SCHEMA)
         fixed = next((d for d in fix.get("decisions", []) if d["decision"] == "include" and d.get("event")), None)
         if not fixed:
             return f"dropped after validation: {'; '.join(problems)}", None
@@ -333,8 +277,8 @@ def add_event(client, draft: dict, events, rules, criteria, allowed, draft_syste
     system = (ROOT / "prompts" / "verify.md").read_text().replace("{today}", today()) \
         .replace("{criteria}", criteria).replace("{allowed}", allowed) \
         .replace("{nearby}", nearby(events, ev["start"]))
-    verdict = run_agent(client, VERIFY_MODEL, system,
-                        "Check this proposed event.\n\n" + json.dumps(ev, indent=1), VERIFY_FORMAT)
+    verdict = llm.run_json("verify", system, "Check this proposed event.\n\n" + json.dumps(ev, indent=1),
+                           VERIFY_SCHEMA)
     if verdict["verdict"] == "pass" and all(verdict["checks"].values()):
         write_event(ev)
         return f"added {ev['id']}", ev
@@ -342,7 +286,7 @@ def add_event(client, draft: dict, events, rules, criteria, allowed, draft_syste
     return f"{label}: {'; '.join(verdict['problems'])}", None
 
 
-def apply_update(client, d: dict, events, rules, criteria, allowed) -> str:
+def apply_update(d: dict, events, rules, criteria, allowed) -> str:
     ev = next((e for e in events if e["id"] == d["existing_event_id"]), None)
     if not ev:
         return f"update target {d['existing_event_id']} not found"
@@ -361,9 +305,8 @@ def apply_update(client, d: dict, events, rules, criteria, allowed) -> str:
     system = (ROOT / "prompts" / "verify.md").read_text().replace("{today}", today()) \
         .replace("{criteria}", criteria).replace("{allowed}", allowed) \
         .replace("{nearby}", nearby(others, new["start"]))
-    verdict = run_agent(client, VERIFY_MODEL, system,
-                        "Check this updated event. The update reason was: " + d["reason"] + "\n\n"
-                        + json.dumps(new, indent=1), VERIFY_FORMAT)
+    verdict = llm.run_json("verify", system, "Check this updated event. The update reason was: "
+                           + d["reason"] + "\n\n" + json.dumps(new, indent=1), VERIFY_SCHEMA)
     if verdict["verdict"] == "pass":
         write_event(new)
         return f"updated {ev['id']}"

@@ -38,20 +38,24 @@ The `Update feed` workflow (`.github/workflows/update.yml`) runs once a day and 
 
 Once a week the drafting agent runs the searches listed under `observed_scan` in `config/sources.yaml` and proposes events with `evidence: observed`. These follow the same validation and verification steps. The checking agent applies the stricter evidence rule for observed events in `specs/02-inclusion-criteria.md`: at least two independent reports or datasets, and a link only to an allowed page.
 
-## Secrets and settings
+## Agents, secrets and settings
+
+The drafting and checking agents run on GitHub Copilot through the Copilot command-line tool (Copilot CLI). The workflow grants the `copilot-requests: write` permission, so the CLI signs in with the workflow's own token and no model key is stored in the repository. Usage counts against the repository owner's Copilot plan. The agents search Google and read pages through `scripts/tools.py`, which uses ScrapingBee.
 
 Add these in the repository under Settings, Secrets and variables, Actions:
 
 | Name | Type | Required | Use |
 |---|---|---|---|
-| `ANTHROPIC_API_KEY` | Secret | Yes | Drafting and checking agents |
-| `SCRAPINGBEE_API_KEY` | Secret | No | Fallback for pages that refuse direct requests |
-| `FIRECRAWL_API_KEY` | Secret | No | Second fallback for pages that refuse direct requests |
-| `CHANGEPOINTS_DRAFT_MODEL` | Variable | No | Drafting model; defaults to `claude-sonnet-5-5` |
-| `CHANGEPOINTS_VERIFY_MODEL` | Variable | No | Checking model; defaults to `claude-opus-5-5` |
+| `SCRAPINGBEE_API_KEY` | Secret | Yes | Google searches for the agents, and pages that refuse direct requests |
+| `CHANGEPOINTS_DRAFT_MODEL` | Variable | No | Copilot model for the drafting agent; defaults to `claude-sonnet-5.5` |
+| `CHANGEPOINTS_VERIFY_MODEL` | Variable | No | Copilot model for the checking agent; defaults to `gpt-6.1-sol` |
 | `CHANGEPOINTS_MAX_CANDIDATES` | Variable | No | Most candidates reviewed in one run; defaults to 40 |
+| `CHANGEPOINTS_AGENT_BACKEND` | Variable | No | `copilot` (default) or `anthropic` to use the Claude API instead |
+| `ANTHROPIC_API_KEY` | Secret | Only for `anthropic` | Claude API key when the backend is `anthropic` |
 
-Without `ANTHROPIC_API_KEY` the job still collects candidates, updates Status Dashboard end dates and rebuilds the feed, and it lists the unreviewed candidates in the review issue.
+Use a different model for the checking agent than for the drafting agent, so the check does not share the drafting model's blind spots. If Copilot does not recognize a model name, the run continues with Copilot's default model and prints a warning in the job log.
+
+When the agents cannot run, the job still collects candidates, updates Status Dashboard end dates and rebuilds the feed, and it lists the unreviewed candidates in the review issue.
 
 ## Limits on cost and noise
 

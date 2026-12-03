@@ -133,7 +133,7 @@ class FetchError(RuntimeError):
 
 
 def fetch(url: str, *, as_text: bool = False, timeout: float = 30.0) -> tuple[int, str]:
-    """Fetch a URL. Tries a direct request first, then ScrapingBee, then Firecrawl when keys are set.
+    """Fetch a URL. Tries a direct request first, then ScrapingBee when SCRAPINGBEE_API_KEY is set.
 
     Returns (status_code, body). With as_text=True, HTML bodies are reduced to plain text.
     """
@@ -161,19 +161,5 @@ def fetch(url: str, *, as_text: bool = False, timeout: float = 30.0) -> tuple[in
             errors.append(f"scrapingbee {r.status_code}")
         except httpx.HTTPError as exc:
             errors.append(f"scrapingbee {exc!r}")
-
-    key = os.environ.get("FIRECRAWL_API_KEY")
-    if key:
-        try:
-            r = httpx.post("https://api.firecrawl.dev/v2/scrape",
-                           headers={"Authorization": f"Bearer {key}"},
-                           json={"url": url, "formats": ["markdown"]}, timeout=120)
-            data = r.json() if r.status_code < 500 else {}
-            md = (data.get("data") or {}).get("markdown")
-            if md:
-                return 200, md
-            errors.append(f"firecrawl {r.status_code}")
-        except (httpx.HTTPError, ValueError) as exc:
-            errors.append(f"firecrawl {exc!r}")
 
     raise FetchError(f"{url}: " + "; ".join(errors))

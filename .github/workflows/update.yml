@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   issues: write
+  copilot-requests: write
 
 concurrency:
   group: update-feed
@@ -33,10 +34,16 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+
+      - name: Install Copilot CLI
+        run: npm install -g @github/copilot
+
       - name: Collect candidates from sources
         env:
           SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
-          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: python scripts/collect.py
 
       - name: Decide whether to run the weekly search for unannounced changes
@@ -48,9 +55,11 @@ jobs:
 
       - name: Draft and check events with agents
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Copilot CLI signs in with the workflow token (needs copilot-requests: write above).
+          GITHUB_TOKEN: ${{ github.token }}
           SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
-          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          CHANGEPOINTS_AGENT_BACKEND: ${{ vars.CHANGEPOINTS_AGENT_BACKEND }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CHANGEPOINTS_DRAFT_MODEL: ${{ vars.CHANGEPOINTS_DRAFT_MODEL }}
           CHANGEPOINTS_VERIFY_MODEL: ${{ vars.CHANGEPOINTS_VERIFY_MODEL }}
           CHANGEPOINTS_MAX_CANDIDATES: ${{ vars.CHANGEPOINTS_MAX_CANDIDATES }}

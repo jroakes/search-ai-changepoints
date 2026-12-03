@@ -99,21 +99,22 @@ Filter on `platforms` or `search_types` to match the traffic you are charting: `
 
 ## How the feed stays current
 
-A GitHub Actions job runs every day. It checks the vendor channels in [config/sources.yaml](config/sources.yaml), sends anything new to a drafting agent, validates the result, and has a second agent check each proposed event against the source page and the inclusion criteria before it is published. Items the agents cannot settle are opened as a GitHub issue for a person. The full process is in [specs/01-update-process.md](specs/01-update-process.md) and the sources are in [specs/03-data-sources.md](specs/03-data-sources.md).
+A GitHub Actions job runs every day. It checks the vendor channels in [config/sources.yaml](config/sources.yaml), sends anything new to a drafting agent running on GitHub Copilot, validates the result, and has a second agent check each proposed event against the source page and the inclusion criteria before it is published. Items the agents cannot settle are opened as a GitHub issue for a person. The full process is in [specs/01-update-process.md](specs/01-update-process.md) and the sources are in [specs/03-data-sources.md](specs/03-data-sources.md).
 
 ### Setup for the automated job
 
 1. In Settings, Pages, publish from the `main` branch, `/docs` folder.
-2. In Settings, Secrets and variables, Actions, add the secret `ANTHROPIC_API_KEY`.
-3. Optional: add `SCRAPINGBEE_API_KEY` or `FIRECRAWL_API_KEY` so the job can read pages that refuse direct requests (Perplexity's site does).
-4. Optional: set the variables `CHANGEPOINTS_DRAFT_MODEL`, `CHANGEPOINTS_VERIFY_MODEL` and `CHANGEPOINTS_MAX_CANDIDATES`.
+2. In Settings, Secrets and variables, Actions, add the secret `SCRAPINGBEE_API_KEY`. The agents use it to search Google and to read pages that refuse direct requests (Perplexity's site does).
+3. The agents run on GitHub Copilot through the Copilot CLI and sign in with the workflow's own token, so no model key is needed. Usage counts against the repository owner's Copilot plan.
+4. Optional: set the variables `CHANGEPOINTS_DRAFT_MODEL` and `CHANGEPOINTS_VERIFY_MODEL` to choose the Copilot models, and `CHANGEPOINTS_MAX_CANDIDATES` to cap each run.
 
 ### Running locally
 
 ```bash
 pip install -r requirements.txt
 python scripts/collect.py          # find new candidates (written to work/candidates.json)
-python scripts/agent.py            # draft and check events (needs ANTHROPIC_API_KEY)
+npm install -g @github/copilot     # Copilot CLI, signed in with your GitHub account
+python scripts/agent.py            # draft and check events
 python scripts/validate.py         # check every event; add --check-links to test source URLs
 python scripts/build_feeds.py      # rebuild docs/
 ```
