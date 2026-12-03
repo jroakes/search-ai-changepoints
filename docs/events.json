@@ -4223,8 +4223,8 @@
   },
   {
     "id": "2024-03-04-claude-3-model-family",
-    "title": "Claude 3 model family",
-    "summary": "Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.",
+    "title": "Claude 3 models released",
+    "summary": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -4450,7 +4450,7 @@
   {
     "id": "2024-06-20-claude-3-5-sonnet",
     "title": "Claude 3.5 Sonnet",
-    "summary": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.",
+    "summary": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -4838,8 +4838,8 @@
   },
   {
     "id": "2024-10-28-ai-overviews-expand-to-more-than-100-countries",
-    "title": "AI Overviews expand to more than 100 countries",
-    "summary": "Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.",
+    "title": "AI Overviews reach 100+ countries",
+    "summary": "Google said AI Overviews passed 1 billion monthly users after opening in over 100 countries and territories, in supported languages.",
     "company": "Google",
     "platforms": [
       "google"
@@ -5286,8 +5286,8 @@
   },
   {
     "id": "2025-02-24-claude-3-7-sonnet",
-    "title": "Claude 3.7 Sonnet",
-    "summary": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.",
+    "title": "Claude 3.7 Sonnet released",
+    "summary": "Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -5415,8 +5415,8 @@
   },
   {
     "id": "2025-03-20-web-search-in-claude",
-    "title": "Web search in Claude",
-    "summary": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.",
+    "title": "Claude gains web search",
+    "summary": "Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -5481,8 +5481,8 @@
   },
   {
     "id": "2025-04-04-copilot-search-in-bing",
-    "title": "Copilot Search in Bing",
-    "summary": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.",
+    "title": "Copilot Search rolls out in Bing",
+    "summary": "Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.",
     "company": "Microsoft",
     "platforms": [
       "bing",
@@ -5549,7 +5549,7 @@
   {
     "id": "2025-04-17-gemini-2-5-flash-available-to-everyone-in-the-gemini-app",
     "title": "Gemini 2.5 Flash available to everyone in the Gemini app",
-    "summary": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.",
+    "summary": "Gemini 2.5 Flash arrived in preview for developers and became available to every Gemini app user.",
     "company": "Google",
     "platforms": [
       "gemini"
@@ -5613,7 +5613,7 @@
   {
     "id": "2025-05-20-ai-mode-opens-to-everyone-in-the-us",
     "title": "AI Mode opens to everyone in the US",
-    "summary": "Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.",
+    "summary": "AI Mode, a conversational tab in Search, opened to all US users with no Labs sign-up required. AI Mode and AI Overviews also moved to a custom version of Gemini 2.5.",
     "company": "Google",
     "platforms": [
       "google"
@@ -5645,8 +5645,8 @@
   },
   {
     "id": "2025-05-20-ai-overviews-expand-to-more-than-200-countries-and-40-langua",
-    "title": "AI Overviews expand to more than 200 countries and 40 languages",
-    "summary": "Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.",
+    "title": "AI Overviews reach 200+ countries and 40+ languages",
+    "summary": "AI Overviews now cover more than 40 languages across over 200 countries and territories. The new languages included Arabic, Chinese, Malay and Urdu.",
     "company": "Google",
     "platforms": [
       "google"
@@ -5742,8 +5742,8 @@
   },
   {
     "id": "2025-06-13-chatgpt-search-quality-upgrade",
-    "title": "ChatGPT search quality upgrade",
-    "summary": "OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.",
+    "title": "ChatGPT search upgraded",
+    "summary": "ChatGPT search got an upgrade that OpenAI said gives more complete, more current answers and handles longer conversations better.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -5807,7 +5807,7 @@
   {
     "id": "2025-07-28-ai-mode-launches-in-the-uk",
     "title": "AI Mode launches in the UK",
-    "summary": "Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.",
+    "summary": "AI Mode started rolling out to UK users, reachable from its own tab in Search and from the Google app.",
     "company": "Google",
     "platforms": [
       "google"
@@ -5839,7 +5839,7 @@
   {
     "id": "2025-08-07-gpt-5-becomes-the-default-chatgpt-model",
     "title": "GPT-5 becomes the default ChatGPT model",
-    "summary": "OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.",
+    "summary": "GPT-5 replaced the default ChatGPT model for every user. It decides per question whether to answer quickly or reason longer.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -5870,8 +5870,8 @@
   },
   {
     "id": "2025-08-07-gpt-5-in-copilot",
-    "title": "GPT-5 in Copilot",
-    "summary": "Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.",
+    "title": "GPT-5 available free in Copilot",
+    "summary": "GPT-5 became available free in Copilot, with a Smart mode that chooses a model per request.",
     "company": "Microsoft",
     "platforms": [
       "copilot"
@@ -5935,7 +5935,7 @@
   {
     "id": "2025-08-21-ai-mode-expands-to-more-than-180-countries-in-english",
     "title": "AI Mode expands to more than 180 countries in English",
-    "summary": "Google opened AI Mode in English in more than 180 new countries and territories.",
+    "summary": "AI Mode became available in English across more than 180 additional countries and territories.",
     "company": "Google",
     "platforms": [
       "google"
@@ -6062,8 +6062,8 @@
   },
   {
     "id": "2025-09-29-claude-sonnet-4-5",
-    "title": "Claude Sonnet 4.5",
-    "summary": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.",
+    "title": "Claude Sonnet 4.5 released",
+    "summary": "Sonnet 4.5 became available in the Claude apps and through the API.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -6094,8 +6094,8 @@
   },
   {
     "id": "2025-09-29-instant-checkout-in-chatgpt",
-    "title": "Instant Checkout in ChatGPT",
-    "summary": "OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.",
+    "title": "ChatGPT adds Instant Checkout",
+    "summary": "US users could buy from some merchants without leaving a ChatGPT conversation, and OpenAI published the Agentic Commerce Protocol.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -6191,7 +6191,7 @@
   {
     "id": "2025-10-07-ai-mode-adds-more-than-35-languages-and-40-countries",
     "title": "AI Mode adds more than 35 languages and 40 countries",
-    "summary": "Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.",
+    "summary": "AI Mode gained more than 35 languages and more than 40 countries and territories, bringing its reach past 200.",
     "company": "Google",
     "platforms": [
       "google"
@@ -6222,8 +6222,8 @@
   },
   {
     "id": "2025-10-21-chatgpt-atlas-browser",
-    "title": "ChatGPT Atlas browser",
-    "summary": "OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.",
+    "title": "OpenAI launches the ChatGPT Atlas browser",
+    "summary": "OpenAI launched ChatGPT Atlas, its own browser with ChatGPT integrated, on macOS.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -6254,8 +6254,8 @@
   },
   {
     "id": "2025-11-12-gpt-5-1-in-chatgpt",
-    "title": "GPT-5.1 in ChatGPT",
-    "summary": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.",
+    "title": "GPT-5.1 released in ChatGPT",
+    "summary": "GPT-5.1 Instant and GPT-5.1 Thinking reached ChatGPT, with paid users getting them first.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -6287,7 +6287,7 @@
   {
     "id": "2025-11-18-gemini-3-pro-in-ai-mode",
     "title": "Gemini 3 Pro in AI Mode",
-    "summary": "Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.",
+    "summary": "Gemini 3 Pro reached AI Mode the day the model launched, first for US subscribers to Google AI Pro and Ultra, and some answers used generated layouts.",
     "company": "Google",
     "platforms": [
       "google"
@@ -6350,8 +6350,8 @@
   },
   {
     "id": "2025-11-24-claude-opus-4-5",
-    "title": "Claude Opus 4.5",
-    "summary": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.",
+    "title": "Claude Opus 4.5 released",
+    "summary": "Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -6383,7 +6383,7 @@
   {
     "id": "2025-11-25-free-shopping-in-perplexity-with-paypal-checkout",
     "title": "Free shopping in Perplexity with PayPal checkout",
-    "summary": "Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.",
+    "summary": "US users got free shopping in Perplexity: product cards, personalized results and PayPal checkout.",
     "company": "Perplexity",
     "platforms": [
       "perplexity"
@@ -6447,7 +6447,7 @@
   {
     "id": "2025-12-11-gpt-5-2-in-chatgpt",
     "title": "GPT-5.2 in ChatGPT",
-    "summary": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.",
+    "summary": "GPT-5.2 rolled out in ChatGPT in Instant, Thinking and Pro versions, with paid plans getting it first.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -6511,7 +6511,7 @@
   {
     "id": "2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app",
     "title": "Gemini 3 Flash becomes the default in the Gemini app",
-    "summary": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.",
+    "summary": "Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.",
     "company": "Google",
     "platforms": [
       "gemini"
@@ -6543,7 +6543,7 @@
   {
     "id": "2025-12-17-gemini-3-flash-becomes-the-default-model-in-ai-mode",
     "title": "Gemini 3 Flash becomes the default model in AI Mode",
-    "summary": "Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.",
+    "summary": "Gemini 3 Flash replaced the previous default model in AI Mode worldwide, and more US users got access to Gemini 3 Pro there.",
     "company": "Google",
     "platforms": [
       "google"
@@ -6575,7 +6575,7 @@
   {
     "id": "2026-01-27-gemini-3-becomes-the-default-model-for-ai-overviews",
     "title": "Gemini 3 becomes the default model for AI Overviews",
-    "summary": "Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.",
+    "summary": "AI Overviews started moving to Gemini 3 worldwide. On mobile, a follow-up question now carries the conversation into AI Mode.",
     "company": "Google",
     "platforms": [
       "google"
@@ -6607,8 +6607,8 @@
   },
   {
     "id": "2026-02-05-claude-opus-4-6",
-    "title": "Claude Opus 4.6",
-    "summary": "Anthropic released Claude Opus 4.6 in Claude apps and the API.",
+    "title": "Claude Opus 4.6 released",
+    "summary": "Opus 4.6 became available in the Claude apps and through the API.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -6738,7 +6738,7 @@
   {
     "id": "2026-02-17-claude-sonnet-4-6-becomes-the-default-model",
     "title": "Claude Sonnet 4.6 becomes the default model",
-    "summary": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.",
+    "summary": "Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -6770,7 +6770,7 @@
   {
     "id": "2026-02-19-gemini-3-1-pro-released",
     "title": "Gemini 3.1 Pro released",
-    "summary": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.",
+    "summary": "Gemini 3.1 Pro, aimed at complex reasoning, launched in the Gemini app and on Google's developer platforms.",
     "company": "Google",
     "platforms": [
       "gemini"
@@ -6897,8 +6897,8 @@
   },
   {
     "id": "2026-04-16-claude-opus-4-7",
-    "title": "Claude Opus 4.7",
-    "summary": "Anthropic released Claude Opus 4.7 across Claude products and the API.",
+    "title": "Claude Opus 4.7 released",
+    "summary": "Opus 4.7 became available across Claude products and through the API.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -6930,7 +6930,7 @@
   {
     "id": "2026-04-23-gpt-5-5-released",
     "title": "GPT-5.5 released",
-    "summary": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.",
+    "summary": "GPT-5.5 started rolling out to ChatGPT Plus, Pro, Business and Enterprise accounts.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -7131,8 +7131,8 @@
   },
   {
     "id": "2026-05-28-claude-opus-4-8",
-    "title": "Claude Opus 4.8",
-    "summary": "Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.",
+    "title": "Claude Opus 4.8 released",
+    "summary": "Claude Opus 4.8 launched, priced the same as Opus 4.7.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7233,7 +7233,7 @@
   {
     "id": "2026-06-09-claude-fable-5-released",
     "title": "Claude Fable 5 released",
-    "summary": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.",
+    "summary": "Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7264,8 +7264,8 @@
   },
   {
     "id": "2026-06-12-claude-fable-5-and-mythos-5-suspended",
-    "title": "Claude Fable 5 and Mythos 5 suspended",
-    "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
+    "title": "Anthropic suspends Claude Fable 5 and Mythos 5",
+    "summary": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7331,7 +7331,7 @@
   {
     "id": "2026-06-30-claude-sonnet-5-becomes-the-default-model",
     "title": "Claude Sonnet 5 becomes the default model",
-    "summary": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.",
+    "summary": "Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7363,7 +7363,7 @@
   {
     "id": "2026-07-09-gpt-5-6-released-in-three-tiers",
     "title": "GPT-5.6 released in three tiers",
-    "summary": "OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.",
+    "summary": "GPT-5.6 launched as three tiers (Sol, Terra and Luna) in ChatGPT and other OpenAI products.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -7395,7 +7395,7 @@
   {
     "id": "2026-07-21-gemini-3-5-flash-lite-rolls-out-in-google-search",
     "title": "Gemini 3.5 Flash-Lite rolls out in Google Search",
-    "summary": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.",
+    "summary": "Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.",
     "company": "Google",
     "platforms": [
       "google",
@@ -7429,8 +7429,8 @@
   },
   {
     "id": "2026-07-24-claude-opus-5",
-    "title": "Claude Opus 5",
-    "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
+    "title": "Claude Opus 5 released",
+    "summary": "Claude Opus 5 launched and became the default on the Claude Max plan.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7494,7 +7494,7 @@
   {
     "id": "2026-08-06-gpt-5-6-luna-becomes-the-default-for-free-and-go",
     "title": "GPT-5.6 Luna becomes the default for Free and Go",
-    "summary": "OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.",
+    "summary": "OpenAI announced that GPT-5.6 Luna would replace the default model for Free and Go users, and shipped an update to GPT-5.6 Sol on paid plans.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -7621,8 +7621,8 @@
   },
   {
     "id": "2026-09-22-claude-opus-5-5",
-    "title": "Claude Opus 5.5",
-    "summary": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.",
+    "title": "Claude Opus 5.5 released",
+    "summary": "Opus 5.5 was the first model of the Claude 5.5 generation to launch.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7685,8 +7685,8 @@
   },
   {
     "id": "2026-09-28-claude-sonnet-5-5",
-    "title": "Claude Sonnet 5.5",
-    "summary": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.",
+    "title": "Claude Sonnet 5.5 released",
+    "summary": "Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7782,7 +7782,7 @@
   {
     "id": "2026-10-13-gemini-4-argon-generally-available",
     "title": "Gemini 4 Argon generally available",
-    "summary": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.",
+    "summary": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.",
     "company": "Google",
     "platforms": [
       "gemini"
@@ -7814,7 +7814,7 @@
   {
     "id": "2026-10-15-more-and-higher-placed-links-in-ai-mode-and-ai-overviews",
     "title": "More and higher-placed links in AI Mode and AI Overviews",
-    "summary": "Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.",
+    "summary": "Answers in AI Mode and AI Overviews began showing more links, positioned higher in each response, and Google started testing a section for official site links.",
     "company": "Google",
     "platforms": [
       "google"
@@ -7846,8 +7846,8 @@
   },
   {
     "id": "2026-10-21-chatgpt-ads-expand-to-26-more-countries",
-    "title": "ChatGPT ads expand to 26 more countries",
-    "summary": "OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.",
+    "title": "ChatGPT ads reach 26 more countries",
+    "summary": "Ads in ChatGPT reached 26 more countries, 89 in total, for Free and Go users.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -7879,7 +7879,7 @@
   {
     "id": "2026-10-28-ads-in-ai-mode-expand-to-ten-more-countries",
     "title": "Ads in AI Mode expand to ten more countries",
-    "summary": "Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.",
+    "summary": "Ads in AI Mode reached ten more countries, among them Australia, Canada and India, and US follow-up questions started showing ads.",
     "company": "Google",
     "platforms": [
       "google"
@@ -7942,8 +7942,8 @@
   },
   {
     "id": "2026-11-09-claude-fable-5-2",
-    "title": "Claude Fable 5.2",
-    "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.",
+    "title": "Claude Fable 5.2 and Mythos 5.2 released",
+    "summary": "Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -7975,7 +7975,7 @@
   {
     "id": "2026-11-10-businesses-in-chatgpt",
     "title": "Businesses in ChatGPT",
-    "summary": "OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.",
+    "summary": "Businesses can claim a ChatGPT listing, edit their details and product feeds, and view how often ChatGPT mentions them and how many clicks it sends to their site.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -8110,7 +8110,7 @@
   {
     "id": "2026-12-01-favorites-replaces-preferred-sources-and-discover-follows",
     "title": "Favorites replaces Preferred Sources and Discover follows",
-    "summary": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.",
+    "summary": "Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.",
     "company": "Google",
     "platforms": [
       "google"

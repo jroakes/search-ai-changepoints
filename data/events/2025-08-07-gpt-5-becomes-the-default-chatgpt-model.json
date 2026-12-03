@@ -1,7 +1,7 @@
 {
   "id": "2025-08-07-gpt-5-becomes-the-default-chatgpt-model",
   "title": "GPT-5 becomes the default ChatGPT model",
-  "summary": "OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.",
+  "summary": "GPT-5 replaced the default ChatGPT model for every user. It decides per question whether to answer quickly or reason longer.",
   "company": "OpenAI",
   "platforms": [
     "chatgpt"

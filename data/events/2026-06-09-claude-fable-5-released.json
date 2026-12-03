@@ -1,7 +1,7 @@
 {
   "id": "2026-06-09-claude-fable-5-released",
   "title": "Claude Fable 5 released",
-  "summary": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.",
+  "summary": "Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.",
   "company": "Anthropic",
   "platforms": [
     "claude"

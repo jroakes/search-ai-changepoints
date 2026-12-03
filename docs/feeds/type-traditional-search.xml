@@ -3,14 +3,14 @@
 <channel>
 <title>Search and AI changepoints: traditional-search</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Favorites replaces Preferred Sources and Discover follows</title>
 <link>https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</link>
-<description>Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.
+<description>Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.
 
 Dates: 2026-12-01
 Platforms: google

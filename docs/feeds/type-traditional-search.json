@@ -3,7 +3,7 @@
   "title": "Search and AI changepoints: traditional-search",
   "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
   "feed_url": "https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.json",
-  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "description": "Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.",
   "language": "en-US",
   "authors": [
     {
@@ -12,18 +12,22 @@
     }
   ],
   "_changepoints": {
-    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "updated": "2026-12-03",
-    "count": 144
+    "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "data_updated": "2026-12-03",
+    "event_count": 144,
+    "field_notes": {
+      "url": "primary source for the event",
+      "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
+      "_changepoints.start": "use this date field for chart overlays"
+    }
   },
   "items": [
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-12-01-favorites-replaces-preferred-sources-and-discover-follows",
       "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
       "title": "Favorites replaces Preferred Sources and Discover follows",
-      "summary": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.",
-      "content_text": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.\n\nDates: 2026-12-01\nPlatforms: google\nSearch types: traditional-search, ai-search\nCategory: search-feature\nProducts: google-search, google-discover, google-ai-overviews, google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "summary": "Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.",
+      "content_text": "Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.\n\nDates: 2026-12-01\nPlatforms: google\nSearch types: traditional-search, ai-search\nCategory: search-feature\nProducts: google-search, google-discover, google-ai-overviews, google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
       "date_published": "2026-12-01T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [

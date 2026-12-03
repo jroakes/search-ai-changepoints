@@ -1,7 +1,7 @@
 {
   "id": "2026-04-16-claude-opus-4-7",
-  "title": "Claude Opus 4.7",
-  "summary": "Anthropic released Claude Opus 4.7 across Claude products and the API.",
+  "title": "Claude Opus 4.7 released",
+  "summary": "Opus 4.7 became available across Claude products and through the API.",
   "company": "Anthropic",
   "platforms": [
     "claude"

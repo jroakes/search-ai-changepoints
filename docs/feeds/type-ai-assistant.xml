@@ -3,7 +3,7 @@
 <channel>
 <title>Search and AI changepoints: ai-assistant</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-assistant.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
@@ -52,7 +52,7 @@ Source: https://blog.google/products-and-platforms/products/search/gemini-4-hydr
 <item>
 <title>Businesses in ChatGPT</title>
 <link>https://openai.com/index/introducing-businesses-chatgpt/</link>
-<description>OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.
+<description>Businesses can claim a ChatGPT listing, edit their details and product feeds, and view how often ChatGPT mentions them and how many clicks it sends to their site.
 
 Dates: 2026-11-10
 Platforms: chatgpt
@@ -70,9 +70,9 @@ Source: https://openai.com/index/introducing-businesses-chatgpt/</description>
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>Claude Fable 5.2</title>
+<title>Claude Fable 5.2 and Mythos 5.2 released</title>
 <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-<description>Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.
+<description>Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.
 
 Dates: 2026-11-09
 Platforms: claude
@@ -90,9 +90,9 @@ Source: https://www.anthropic.com/claude-fable-and-mythos-5-2</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>ChatGPT ads expand to 26 more countries</title>
+<title>ChatGPT ads reach 26 more countries</title>
 <link>https://openai.com/index/chatgpt-ads-expands-26-new-countries/</link>
-<description>OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.
+<description>Ads in ChatGPT reached 26 more countries, 89 in total, for Free and Go users.
 
 Dates: 2026-10-21
 Platforms: chatgpt
@@ -112,7 +112,7 @@ Source: https://openai.com/index/chatgpt-ads-expands-26-new-countries/</descript
 <item>
 <title>Gemini 4 Argon generally available</title>
 <link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</link>
-<description>Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.
+<description>Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.
 
 Dates: 2026-10-13
 Platforms: gemini
@@ -170,9 +170,9 @@ Source: https://openai.com/index/gpt-6-for-everyone/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Sonnet 5.5</title>
+<title>Claude Sonnet 5.5 released</title>
 <link>https://www.anthropic.com/claude-sonnet-5-5</link>
-<description>Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.
+<description>Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.
 
 Dates: 2026-09-28
 Platforms: claude
@@ -190,9 +190,9 @@ Source: https://www.anthropic.com/claude-sonnet-5-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 5.5</title>
+<title>Claude Opus 5.5 released</title>
 <link>https://www.anthropic.com/claude-opus-5-5</link>
-<description>Anthropic released Claude Opus 5.5, the first Claude 5.5 model.
+<description>Opus 5.5 was the first model of the Claude 5.5 generation to launch.
 
 Dates: 2026-09-22
 Platforms: claude
@@ -252,7 +252,7 @@ Source: https://openai.com/index/chatgpt-ads-expands-across-europe/</description
 <item>
 <title>GPT-5.6 Luna becomes the default for Free and Go</title>
 <link>https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</link>
-<description>OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.
+<description>OpenAI announced that GPT-5.6 Luna would replace the default model for Free and Go users, and shipped an update to GPT-5.6 Sol on paid plans.
 
 Dates: 2026-08-06
 Platforms: chatgpt
@@ -270,9 +270,9 @@ Source: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 5</title>
+<title>Claude Opus 5 released</title>
 <link>https://www.anthropic.com/news/claude-opus-5</link>
-<description>Anthropic released Claude Opus 5 and made it the default model on Claude Max.
+<description>Claude Opus 5 launched and became the default on the Claude Max plan.
 
 Dates: 2026-07-24
 Platforms: claude
@@ -292,7 +292,7 @@ Source: https://www.anthropic.com/news/claude-opus-5</description>
 <item>
 <title>Gemini 3.5 Flash-Lite rolls out in Google Search</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</link>
-<description>Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.
+<description>Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.
 
 Dates: 2026-07-21
 Platforms: google, gemini
@@ -314,7 +314,7 @@ Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/
 <item>
 <title>GPT-5.6 released in three tiers</title>
 <link>https://openai.com/index/gpt-5-6/</link>
-<description>OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.
+<description>GPT-5.6 launched as three tiers (Sol, Terra and Luna) in ChatGPT and other OpenAI products.
 
 Dates: 2026-07-09
 Platforms: chatgpt
@@ -334,7 +334,7 @@ Source: https://openai.com/index/gpt-5-6/</description>
 <item>
 <title>Claude Sonnet 5 becomes the default model</title>
 <link>https://www.anthropic.com/news/claude-sonnet-5</link>
-<description>Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.
+<description>Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.
 
 Dates: 2026-06-30
 Platforms: claude
@@ -352,9 +352,9 @@ Source: https://www.anthropic.com/news/claude-sonnet-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Fable 5 and Mythos 5 suspended</title>
+<title>Anthropic suspends Claude Fable 5 and Mythos 5</title>
 <link>https://www.anthropic.com/news/fable-mythos-access</link>
-<description>Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.
+<description>Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.
 
 Dates: 2026-06-12 to 2026-07-01
 Platforms: claude
@@ -375,7 +375,7 @@ Source: https://www.anthropic.com/news/fable-mythos-access</description>
 <item>
 <title>Claude Fable 5 released</title>
 <link>https://www.anthropic.com/news/claude-fable-5-mythos-5</link>
-<description>Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.
+<description>Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.
 
 Dates: 2026-06-09
 Platforms: claude
@@ -393,9 +393,9 @@ Source: https://www.anthropic.com/news/claude-fable-5-mythos-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 4.8</title>
+<title>Claude Opus 4.8 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-8</link>
-<description>Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.
+<description>Claude Opus 4.8 launched, priced the same as Opus 4.7.
 
 Dates: 2026-05-28
 Platforms: claude
@@ -457,7 +457,7 @@ Source: https://openai.com/index/gpt-5-5-instant/</description>
 <item>
 <title>GPT-5.5 released</title>
 <link>https://openai.com/index/introducing-gpt-5-5/</link>
-<description>OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.
+<description>GPT-5.5 started rolling out to ChatGPT Plus, Pro, Business and Enterprise accounts.
 
 Dates: 2026-04-23
 Platforms: chatgpt
@@ -475,9 +475,9 @@ Source: https://openai.com/index/introducing-gpt-5-5/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 4.7</title>
+<title>Claude Opus 4.7 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-7</link>
-<description>Anthropic released Claude Opus 4.7 across Claude products and the API.
+<description>Opus 4.7 became available across Claude products and through the API.
 
 Dates: 2026-04-16
 Platforms: claude
@@ -517,7 +517,7 @@ Source: https://openai.com/index/gpt-5-3-instant/</description>
 <item>
 <title>Gemini 3.1 Pro released</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/</link>
-<description>Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.
+<description>Gemini 3.1 Pro, aimed at complex reasoning, launched in the Gemini app and on Google's developer platforms.
 
 Dates: 2026-02-19
 Platforms: gemini
@@ -537,7 +537,7 @@ Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/
 <item>
 <title>Claude Sonnet 4.6 becomes the default model</title>
 <link>https://www.anthropic.com/news/claude-sonnet-4-6</link>
-<description>Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.
+<description>Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.
 
 Dates: 2026-02-17
 Platforms: claude
@@ -575,9 +575,9 @@ Source: https://openai.com/index/our-approach-to-advertising-and-expanding-acces
 <category domain="category">ads</category>
 </item>
 <item>
-<title>Claude Opus 4.6</title>
+<title>Claude Opus 4.6 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-6</link>
-<description>Anthropic released Claude Opus 4.6 in Claude apps and the API.
+<description>Opus 4.6 became available in the Claude apps and through the API.
 
 Dates: 2026-02-05
 Platforms: claude
@@ -597,7 +597,7 @@ Source: https://www.anthropic.com/news/claude-opus-4-6</description>
 <item>
 <title>Gemini 3 Flash becomes the default in the Gemini app</title>
 <link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
-<description>Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.
+<description>Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.
 
 Dates: 2025-12-17
 Platforms: gemini
@@ -617,7 +617,7 @@ Source: https://blog.google/products-and-platforms/products/search/google-ai-mod
 <item>
 <title>GPT-5.2 in ChatGPT</title>
 <link>https://openai.com/index/introducing-gpt-5-2/</link>
-<description>OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.
+<description>GPT-5.2 rolled out in ChatGPT in Instant, Thinking and Pro versions, with paid plans getting it first.
 
 Dates: 2025-12-11
 Platforms: chatgpt
@@ -635,9 +635,9 @@ Source: https://openai.com/index/introducing-gpt-5-2/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 4.5</title>
+<title>Claude Opus 4.5 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-5</link>
-<description>Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.
+<description>Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.
 
 Dates: 2025-11-24
 Platforms: claude
@@ -675,9 +675,9 @@ Source: https://blog.google/products/gemini/gemini-3/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>GPT-5.1 in ChatGPT</title>
+<title>GPT-5.1 released in ChatGPT</title>
 <link>https://openai.com/index/gpt-5-1/</link>
-<description>OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.
+<description>GPT-5.1 Instant and GPT-5.1 Thinking reached ChatGPT, with paid users getting them first.
 
 Dates: 2025-11-12
 Platforms: chatgpt
@@ -695,9 +695,9 @@ Source: https://openai.com/index/gpt-5-1/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>ChatGPT Atlas browser</title>
+<title>OpenAI launches the ChatGPT Atlas browser</title>
 <link>https://openai.com/index/introducing-chatgpt-atlas/</link>
-<description>OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.
+<description>OpenAI launched ChatGPT Atlas, its own browser with ChatGPT integrated, on macOS.
 
 Dates: 2025-10-21
 Platforms: chatgpt
@@ -715,9 +715,9 @@ Source: https://openai.com/index/introducing-chatgpt-atlas/</description>
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>Instant Checkout in ChatGPT</title>
+<title>ChatGPT adds Instant Checkout</title>
 <link>https://openai.com/index/buy-it-in-chatgpt/</link>
-<description>OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.
+<description>US users could buy from some merchants without leaving a ChatGPT conversation, and OpenAI published the Agentic Commerce Protocol.
 
 Dates: 2025-09-29
 Platforms: chatgpt
@@ -735,9 +735,9 @@ Source: https://openai.com/index/buy-it-in-chatgpt/</description>
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>Claude Sonnet 4.5</title>
+<title>Claude Sonnet 4.5 released</title>
 <link>https://www.anthropic.com/news/claude-sonnet-4-5</link>
-<description>Anthropic released Claude Sonnet 4.5 in Claude apps and the API.
+<description>Sonnet 4.5 became available in the Claude apps and through the API.
 
 Dates: 2025-09-29
 Platforms: claude
@@ -775,9 +775,9 @@ Source: https://www.theinformation.com/articles/openai-challenging-google-using-
 <category domain="category">retrieval-change</category>
 </item>
 <item>
-<title>GPT-5 in Copilot</title>
+<title>GPT-5 available free in Copilot</title>
 <link>https://news.microsoft.com/source/features/ai/openai-gpt-5/</link>
-<description>Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.
+<description>GPT-5 became available free in Copilot, with a Smart mode that chooses a model per request.
 
 Dates: 2025-08-07
 Platforms: copilot
@@ -797,7 +797,7 @@ Source: https://news.microsoft.com/source/features/ai/openai-gpt-5/</description
 <item>
 <title>GPT-5 becomes the default ChatGPT model</title>
 <link>https://openai.com/index/introducing-gpt-5/</link>
-<description>OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.
+<description>GPT-5 replaced the default ChatGPT model for every user. It decides per question whether to answer quickly or reason longer.
 
 Dates: 2025-08-07
 Platforms: chatgpt
@@ -815,9 +815,9 @@ Source: https://openai.com/index/introducing-gpt-5/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>ChatGPT search quality upgrade</title>
+<title>ChatGPT search upgraded</title>
 <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
-<description>OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.
+<description>ChatGPT search got an upgrade that OpenAI said gives more complete, more current answers and handles longer conversations better.
 
 Dates: 2025-06-13
 Platforms: chatgpt
@@ -857,7 +857,7 @@ Source: https://www.anthropic.com/news/claude-4</description>
 <item>
 <title>Gemini 2.5 Flash available to everyone in the Gemini app</title>
 <link>https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/</link>
-<description>Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.
+<description>Gemini 2.5 Flash arrived in preview for developers and became available to every Gemini app user.
 
 Dates: 2025-04-17
 Platforms: gemini
@@ -895,9 +895,9 @@ Source: https://openai.com/index/introducing-o3-and-o4-mini/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Copilot Search in Bing</title>
+<title>Copilot Search rolls out in Bing</title>
 <link>https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</link>
-<description>Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.
+<description>Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.
 
 Dates: 2025-04-04
 Platforms: bing, copilot
@@ -937,9 +937,9 @@ Source: https://blog.google/technology/google-deepmind/gemini-model-thinking-upd
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Web search in Claude</title>
+<title>Claude gains web search</title>
 <link>https://www.anthropic.com/news/web-search</link>
-<description>Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.
+<description>Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.
 
 Dates: 2025-03-20
 Platforms: claude
@@ -957,9 +957,9 @@ Source: https://www.anthropic.com/news/web-search</description>
 <category domain="category">retrieval-change</category>
 </item>
 <item>
-<title>Claude 3.7 Sonnet</title>
+<title>Claude 3.7 Sonnet released</title>
 <link>https://www.anthropic.com/news/claude-3-7-sonnet</link>
-<description>Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.
+<description>Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.
 
 Dates: 2025-02-24
 Platforms: claude
@@ -1139,7 +1139,7 @@ Source: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligen
 <item>
 <title>Claude 3.5 Sonnet</title>
 <link>https://www.anthropic.com/news/claude-3-5-sonnet</link>
-<description>Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.
+<description>Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.
 
 Dates: 2024-06-20
 Platforms: claude
@@ -1177,9 +1177,9 @@ Source: https://openai.com/index/hello-gpt-4o/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude 3 model family</title>
+<title>Claude 3 models released</title>
 <link>https://www.anthropic.com/news/claude-3-family</link>
-<description>Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.
+<description>The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.
 
 Dates: 2024-03-04
 Platforms: claude

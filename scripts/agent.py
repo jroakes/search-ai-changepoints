@@ -30,6 +30,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from common import (ROOT, STATE_DIR, WORK_DIR, derive_filters, load_events, load_yaml,  # noqa: E402
                     today, write_event)
 from validate import check_event  # noqa: E402
+from common import borrowed_wording  # noqa: E402
+
+# A drafted title and summary may not reuse a third-party lead's wording. Short runs such as
+# model names are expected; long shared runs or a high share of shared phrases are not.
+LEAD_MAX_SHARE = 0.25
+LEAD_MAX_RUN = 10
 import llm  # noqa: E402
 
 MAX_CANDIDATES = int(os.environ.get("CHANGEPOINTS_MAX_CANDIDATES") or 40)
@@ -232,7 +238,8 @@ def main() -> int:
                 outcomes.append(f"needs_review: {d['reason']}")
                 summary["review"] += 1
             elif d["decision"] == "update" and d.get("existing_event_id") and d.get("update"):
-                outcome = apply_update(d, events, rules, criteria, allowed)
+                outcome = apply_update(d, events, rules, criteria, allowed,
+                                       lead_text=c["text"] if c["role"] == "lead" else "")
                 outcomes.append(outcome)
                 if outcome.startswith("updated"):
                     ids.append(d["existing_event_id"]); summary["updated"].append(d["existing_event_id"])
@@ -240,7 +247,8 @@ def main() -> int:
                     review.append(f"- **{c['title']}**: proposed update to {d['existing_event_id']}: {outcome}")
                     summary["review"] += 1
             elif d["decision"] == "include" and d.get("event"):
-                outcome, ev = add_event(d["event"], events, rules, criteria, allowed, system)
+                outcome, ev = add_event(d["event"], events, rules, criteria, allowed, system,
+                                        lead_text=c["text"] if c["role"] == "lead" else "")
                 outcomes.append(outcome)
                 if ev:
                     ids.append(ev["id"]); summary["added"].append(ev["id"]); events.append(ev)
@@ -258,9 +266,20 @@ def main() -> int:
     return 0
 
 
-def add_event(draft: dict, events, rules, criteria, allowed, draft_system) -> tuple[str, dict | None]:
+def lead_problems(ev: dict, lead_text: str) -> list[str]:
+    if not lead_text:
+        return []
+    share, run = borrowed_wording(f"{ev['title']}. {ev['summary']}", lead_text)
+    if share > LEAD_MAX_SHARE or len(run.split()) >= LEAD_MAX_RUN:
+        return [f"the title or summary repeats wording from the third-party lead ({share:.0%} of phrases shared, "
+                f"longest shared run: \"{run}\"). Rewrite both in new words from the vendor's own page."]
+    return []
+
+
+def add_event(draft: dict, events, rules, criteria, allowed, draft_system,
+              lead_text: str = "") -> tuple[str, dict | None]:
     ev = to_event(draft)
-    problems = check_event(ev, rules, events, check_links=False)
+    problems = check_event(ev, rules, events, check_links=False) + lead_problems(ev, lead_text)
     if problems:
         fix = llm.run_json("draft", draft_system,
                         "Correct this event so it passes these checks, or return skip if it cannot.\n\n"
@@ -270,7 +289,7 @@ def add_event(draft: dict, events, rules, criteria, allowed, draft_system) -> tu
         if not fixed:
             return f"dropped after validation: {'; '.join(problems)}", None
         ev = to_event(fixed["event"])
-        problems = check_event(ev, rules, events, check_links=False)
+        problems = check_event(ev, rules, events, check_links=False) + lead_problems(ev, lead_text)
         if problems:
             return f"dropped after validation: {'; '.join(problems)}", None
 
@@ -286,14 +305,18 @@ def add_event(draft: dict, events, rules, criteria, allowed, draft_system) -> tu
     return f"{label}: {'; '.join(verdict['problems'])}", None
 
 
-def apply_update(d: dict, events, rules, criteria, allowed) -> str:
+def apply_update(d: dict, events, rules, criteria, allowed, lead_text: str = "") -> str:
     ev = next((e for e in events if e["id"] == d["existing_event_id"]), None)
     if not ev:
         return f"update target {d['existing_event_id']} not found"
     new = {k: v for k, v in ev.items() if not k.startswith("_")}
     upd = d["update"]
     if upd.get("end"): new["end"] = upd["end"]
-    if upd.get("summary"): new["summary"] = upd["summary"]
+    if upd.get("summary"):
+        new["summary"] = upd["summary"]
+        borrowed = lead_problems(new, lead_text)
+        if borrowed:
+            return borrowed[0]
     if upd.get("source_url"): new["source"] = {**new["source"], "url": upd["source_url"]}
     if upd.get("start") and upd["start"] != new["start"]:
         return "start date changes need a person (the event id contains the date)"

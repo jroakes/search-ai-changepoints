@@ -84,6 +84,31 @@ def write_event(ev: dict) -> pathlib.Path:
     return path
 
 
+def _words(text: str) -> list[str]:
+    return re.findall(r"[a-z0-9]+", text.lower())
+
+
+def borrowed_wording(text: str, other: str, n: int = 6) -> tuple[float, str]:
+    """Share of n-word runs in text that also appear in other, and the longest shared run.
+
+    Used to keep event wording independent of third-party trackers that point us to events.
+    """
+    a, b = _words(text), _words(other)
+    if len(a) < n or len(b) < n:
+        return 0.0, ""
+    grams_b = {tuple(b[i:i + n]) for i in range(len(b) - n + 1)}
+    grams_a = [tuple(a[i:i + n]) for i in range(len(a) - n + 1)]
+    hits = [i for i, g in enumerate(grams_a) if g in grams_b]
+    longest, run_start, best = 0, None, (0, 0)
+    for j, i in enumerate(hits):
+        if j == 0 or i != hits[j - 1] + 1:
+            run_start = i
+        length = i - run_start + n
+        if length > longest:
+            longest, best = length, (run_start, run_start + length)
+    return len(hits) / len(grams_a), " ".join(a[best[0]:best[1]])
+
+
 def host(url: str) -> str:
     return (urlparse(url).hostname or "").lower()
 

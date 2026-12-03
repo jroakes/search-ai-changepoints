@@ -1,7 +1,7 @@
 {
   "id": "2026-02-17-claude-sonnet-4-6-becomes-the-default-model",
   "title": "Claude Sonnet 4.6 becomes the default model",
-  "summary": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.",
+  "summary": "Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.",
   "company": "Anthropic",
   "platforms": [
     "claude"

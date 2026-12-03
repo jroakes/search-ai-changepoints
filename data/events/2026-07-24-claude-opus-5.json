@@ -1,7 +1,7 @@
 {
   "id": "2026-07-24-claude-opus-5",
-  "title": "Claude Opus 5",
-  "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
+  "title": "Claude Opus 5 released",
+  "summary": "Claude Opus 5 launched and became the default on the Claude Max plan.",
   "company": "Anthropic",
   "platforms": [
     "claude"

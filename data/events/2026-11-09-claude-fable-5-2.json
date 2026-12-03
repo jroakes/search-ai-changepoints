@@ -1,7 +1,7 @@
 {
   "id": "2026-11-09-claude-fable-5-2",
-  "title": "Claude Fable 5.2",
-  "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.",
+  "title": "Claude Fable 5.2 and Mythos 5.2 released",
+  "summary": "Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.",
   "company": "Anthropic",
   "platforms": [
     "claude"

@@ -116,6 +116,7 @@ List every product the change reaches. List an API product only for changes to d
 - Title: a plain statement of the change, under 100 characters. Name the product. No clever phrasing.
 - Summary: one to three sentences in your own words saying what changed, for whom, and where. Attribute figures and claims to the vendor ("Google said..."). Do not predict effects on traffic.
 - Do not copy more than a few words in a row from the source.
+- Never reuse wording from a third-party tracker that pointed to the event, including its titles. The check is described in the data sources spec.
 - No em dashes, emojis, first person, hype words, or the word "honest".
 - Define an acronym the first time it appears unless it is a product name.
 

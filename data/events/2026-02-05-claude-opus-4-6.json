@@ -1,7 +1,7 @@
 {
   "id": "2026-02-05-claude-opus-4-6",
-  "title": "Claude Opus 4.6",
-  "summary": "Anthropic released Claude Opus 4.6 in Claude apps and the API.",
+  "title": "Claude Opus 4.6 released",
+  "summary": "Opus 4.6 became available in the Claude apps and through the API.",
   "company": "Anthropic",
   "platforms": [
     "claude"

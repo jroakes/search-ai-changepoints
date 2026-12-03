@@ -1,7 +1,7 @@
 {
   "id": "2025-11-24-claude-opus-4-5",
-  "title": "Claude Opus 4.5",
-  "summary": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.",
+  "title": "Claude Opus 4.5 released",
+  "summary": "Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.",
   "company": "Anthropic",
   "platforms": [
     "claude"

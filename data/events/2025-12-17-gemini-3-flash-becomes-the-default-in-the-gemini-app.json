@@ -1,7 +1,7 @@
 {
   "id": "2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app",
   "title": "Gemini 3 Flash becomes the default in the Gemini app",
-  "summary": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.",
+  "summary": "Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.",
   "company": "Google",
   "platforms": [
     "gemini"

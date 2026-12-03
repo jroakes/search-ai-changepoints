@@ -3,7 +3,7 @@
   "title": "Search and AI changepoints: gemini",
   "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
   "feed_url": "https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.json",
-  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "description": "Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.",
   "language": "en-US",
   "authors": [
     {
@@ -12,10 +12,14 @@
     }
   ],
   "_changepoints": {
-    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "updated": "2026-12-03",
-    "count": 13
+    "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "data_updated": "2026-12-03",
+    "event_count": 13,
+    "field_notes": {
+      "url": "primary source for the event",
+      "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
+      "_changepoints.start": "use this date field for chart overlays"
+    }
   },
   "items": [
     {
@@ -73,8 +77,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-10-13-gemini-4-argon-generally-available",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
       "title": "Gemini 4 Argon generally available",
-      "summary": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.",
-      "content_text": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.\n\nDates: 2026-10-13\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
+      "summary": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.",
+      "content_text": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.\n\nDates: 2026-10-13\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
       "date_published": "2026-10-13T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -117,8 +121,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-07-21-gemini-3-5-flash-lite-rolls-out-in-google-search",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
       "title": "Gemini 3.5 Flash-Lite rolls out in Google Search",
-      "summary": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.",
-      "content_text": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.\n\nDates: 2026-07-21\nPlatforms: google, gemini\nSearch types: ai-search, ai-assistant\nCategory: model-release\nProducts: google-ai-mode, gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+      "summary": "Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.",
+      "content_text": "Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.\n\nDates: 2026-07-21\nPlatforms: google, gemini\nSearch types: ai-search, ai-assistant\nCategory: model-release\nProducts: google-ai-mode, gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
       "date_published": "2026-07-21T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -218,8 +222,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-19-gemini-3-1-pro-released",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
       "title": "Gemini 3.1 Pro released",
-      "summary": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.",
-      "content_text": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.\n\nDates: 2026-02-19\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+      "summary": "Gemini 3.1 Pro, aimed at complex reasoning, launched in the Gemini app and on Google's developer platforms.",
+      "content_text": "Gemini 3.1 Pro, aimed at complex reasoning, launched in the Gemini app and on Google's developer platforms.\n\nDates: 2026-02-19\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
       "date_published": "2026-02-19T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -262,8 +266,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app",
       "url": "https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
       "title": "Gemini 3 Flash becomes the default in the Gemini app",
-      "summary": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.",
-      "content_text": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.\n\nDates: 2025-12-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
+      "summary": "Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.",
+      "content_text": "Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.\n\nDates: 2025-12-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
       "date_published": "2025-12-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -350,8 +354,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-04-17-gemini-2-5-flash-available-to-everyone-in-the-gemini-app",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
       "title": "Gemini 2.5 Flash available to everyone in the Gemini app",
-      "summary": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.",
-      "content_text": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.\n\nDates: 2025-04-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
+      "summary": "Gemini 2.5 Flash arrived in preview for developers and became available to every Gemini app user.",
+      "content_text": "Gemini 2.5 Flash arrived in preview for developers and became available to every Gemini app user.\n\nDates: 2025-04-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
       "date_published": "2025-04-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [

@@ -1,7 +1,7 @@
 {
   "id": "2026-09-22-claude-opus-5-5",
-  "title": "Claude Opus 5.5",
-  "summary": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.",
+  "title": "Claude Opus 5.5 released",
+  "summary": "Opus 5.5 was the first model of the Claude 5.5 generation to launch.",
   "company": "Anthropic",
   "platforms": [
     "claude"

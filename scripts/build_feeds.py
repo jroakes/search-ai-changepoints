@@ -22,9 +22,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from common import DOCS_DIR, PLATFORMS, SEARCH_TYPES, SITE_URL, load_events  # noqa: E402
 
 TITLE = "Search and AI changepoints"
-DESCRIPTION = ("Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude "
-               "that can change how people find and reach websites: ranking updates, search and retrieval "
-               "changes, and model releases. Each item links to the vendor's own announcement.")
+DESCRIPTION = ("Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, "
+               "AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, "
+               "OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start "
+               "dates on analytics charts. Sources are the companies' own announcements, the Moz and Search "
+               "Engine Journal histories for older Google updates, or primary reporting for changes that were "
+               "never announced.")
 FIELDS = ["id", "start", "end", "announced", "date_precision", "company", "platforms", "search_types",
           "products", "category",
           "impact", "evidence", "regions", "title", "summary", "source_url", "additional_sources"]
@@ -78,10 +81,15 @@ def build_json_feed(events: list[dict], title: str = TITLE, slug: str = "feed") 
         "language": "en-US",
         "authors": [{"name": "JR Oakes", "url": "https://github.com/jroakes"}],
         "_changepoints": {
-            "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-            "schema": f"{SITE_URL}/schema/event.schema.json",
-            "updated": latest(events),
-            "count": len(items),
+            "event_schema": f"{SITE_URL}/schema/event.schema.json",
+            "data_updated": latest(events),
+            "event_count": len(items),
+            "field_notes": {
+                "url": "primary source for the event",
+                "date_published": "event start date; the time is fixed at noon UTC so the calendar day "
+                                  "is the same in every time zone from UTC-11 to UTC+11",
+                "_changepoints.start": "use this date field for chart overlays",
+            },
         },
         "items": items,
     }

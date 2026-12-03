@@ -1,7 +1,7 @@
 {
   "id": "2025-02-24-claude-3-7-sonnet",
-  "title": "Claude 3.7 Sonnet",
-  "summary": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.",
+  "title": "Claude 3.7 Sonnet released",
+  "summary": "Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.",
   "company": "Anthropic",
   "platforms": [
     "claude"

@@ -13,7 +13,7 @@ How to work:
 Rules that are never relaxed:
 - source_url must be the vendor's own page for announced events. Allowed domains are listed below.
 - For a candidate from a curated Google update history (Moz or Search Engine Journal), use the history to find confirmed Google updates. Link Google's own page when one exists. Use evidence "curated" with the history page as the source only when Google confirmed the update but published nothing that can be linked. Never use a curated history for other companies or for unconfirmed updates.
-- For a lead from a third-party tracker, never use the tracker's URL or text. If you cannot find the vendor's own page, return skip with the reason "no official source".
+- For a lead from a third-party tracker, never use the tracker's URL or text. Write the title and summary from the vendor's own page, in new words; do not reuse the tracker's phrasing, sentence order or title. If you cannot find the vendor's own page, return skip with the reason "no official source".
 - Observed events (changes the vendor did not announce) need at least two independent reports or datasets, which you name in the reason. Link only a page allowed for observed events, or the vendor's documentation of the mechanism that changed. Say in the summary that the vendor did not announce it.
 - Do not guess dates. If the vendor gives no date, use the publication date of the vendor's page and set date_precision accordingly.
 - Use needs_review only when the evidence is genuinely unclear, not to avoid a decision.

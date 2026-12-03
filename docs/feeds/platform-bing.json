@@ -3,7 +3,7 @@
   "title": "Search and AI changepoints: bing",
   "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
   "feed_url": "https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.json",
-  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "description": "Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.",
   "language": "en-US",
   "authors": [
     {
@@ -12,10 +12,14 @@
     }
   ],
   "_changepoints": {
-    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "updated": "2026-12-03",
-    "count": 7
+    "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "data_updated": "2026-12-03",
+    "event_count": 7,
+    "field_notes": {
+      "url": "primary source for the event",
+      "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
+      "_changepoints.start": "use this date field for chart overlays"
+    }
   },
   "items": [
     {
@@ -65,9 +69,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-04-04-copilot-search-in-bing",
       "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
-      "title": "Copilot Search in Bing",
-      "summary": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.",
-      "content_text": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.\n\nDates: 2025-04-04\nPlatforms: bing, copilot\nSearch types: ai-search, ai-assistant\nCategory: search-feature\nProducts: bing-ai-search, copilot\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
+      "title": "Copilot Search rolls out in Bing",
+      "summary": "Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.",
+      "content_text": "Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.\n\nDates: 2025-04-04\nPlatforms: bing, copilot\nSearch types: ai-search, ai-assistant\nCategory: search-feature\nProducts: bing-ai-search, copilot\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
       "date_published": "2025-04-04T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [

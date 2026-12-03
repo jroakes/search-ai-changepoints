@@ -3,14 +3,14 @@
 <channel>
 <title>Search and AI changepoints: ai-search</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Favorites replaces Preferred Sources and Discover follows</title>
 <link>https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</link>
-<description>Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.
+<description>Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.
 
 Dates: 2026-12-01
 Platforms: google
@@ -53,7 +53,7 @@ Source: https://blog.google/products-and-platforms/products/search/gemini-4-hydr
 <item>
 <title>Ads in AI Mode expand to ten more countries</title>
 <link>https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</link>
-<description>Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.
+<description>Ads in AI Mode reached ten more countries, among them Australia, Canada and India, and US follow-up questions started showing ads.
 
 Dates: 2026-10-28
 Platforms: google
@@ -73,7 +73,7 @@ Source: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</descri
 <item>
 <title>More and higher-placed links in AI Mode and AI Overviews</title>
 <link>https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/</link>
-<description>Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.
+<description>Answers in AI Mode and AI Overviews began showing more links, positioned higher in each response, and Google started testing a section for official site links.
 
 Dates: 2026-10-15
 Platforms: google
@@ -113,7 +113,7 @@ Source: https://www.perplexity.ai/changelog/role-based-access-controls-api-crede
 <item>
 <title>Gemini 3.5 Flash-Lite rolls out in Google Search</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</link>
-<description>Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.
+<description>Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.
 
 Dates: 2026-07-21
 Platforms: google, gemini
@@ -239,7 +239,7 @@ Source: https://blog.google/products-and-platforms/products/search/explore-web-g
 <item>
 <title>Gemini 3 becomes the default model for AI Overviews</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/</link>
-<description>Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.
+<description>AI Overviews started moving to Gemini 3 worldwide. On mobile, a follow-up question now carries the conversation into AI Mode.
 
 Dates: 2026-01-27
 Platforms: google
@@ -259,7 +259,7 @@ Source: https://blog.google/products-and-platforms/products/search/ai-mode-ai-ov
 <item>
 <title>Gemini 3 Flash becomes the default model in AI Mode</title>
 <link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
-<description>Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.
+<description>Gemini 3 Flash replaced the previous default model in AI Mode worldwide, and more US users got access to Gemini 3 Pro there.
 
 Dates: 2025-12-17
 Platforms: google
@@ -299,7 +299,7 @@ Source: https://www.perplexity.ai/changelog/what-we-shipped---december-12th</des
 <item>
 <title>Free shopping in Perplexity with PayPal checkout</title>
 <link>https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</link>
-<description>Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.
+<description>US users got free shopping in Perplexity: product cards, personalized results and PayPal checkout.
 
 Dates: 2025-11-25
 Platforms: perplexity
@@ -319,7 +319,7 @@ Source: https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</descrip
 <item>
 <title>Gemini 3 Pro in AI Mode</title>
 <link>https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/</link>
-<description>Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.
+<description>Gemini 3 Pro reached AI Mode the day the model launched, first for US subscribers to Google AI Pro and Ultra, and some answers used generated layouts.
 
 Dates: 2025-11-18
 Platforms: google
@@ -339,7 +339,7 @@ Source: https://blog.google/products-and-platforms/products/search/gemini-3-sear
 <item>
 <title>AI Mode adds more than 35 languages and 40 countries</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/</link>
-<description>Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.
+<description>AI Mode gained more than 35 languages and more than 40 countries and territories, bringing its reach past 200.
 
 Dates: 2025-10-07
 Platforms: google
@@ -379,7 +379,7 @@ Source: https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-wo
 <item>
 <title>AI Mode expands to more than 180 countries in English</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/</link>
-<description>Google opened AI Mode in English in more than 180 new countries and territories.
+<description>AI Mode became available in English across more than 180 additional countries and territories.
 
 Dates: 2025-08-21
 Platforms: google
@@ -399,7 +399,7 @@ Source: https://blog.google/products-and-platforms/products/search/ai-mode-agent
 <item>
 <title>AI Mode launches in the UK</title>
 <link>https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/</link>
-<description>Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.
+<description>AI Mode started rolling out to UK users, reachable from its own tab in Search and from the Google app.
 
 Dates: 2025-07-28
 Platforms: google
@@ -437,9 +437,9 @@ Source: https://blog.google/products/ads-commerce/google-search-ai-brand-discove
 <category domain="category">ads</category>
 </item>
 <item>
-<title>AI Overviews expand to more than 200 countries and 40 languages</title>
+<title>AI Overviews reach 200+ countries and 40+ languages</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/</link>
-<description>Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.
+<description>AI Overviews now cover more than 40 languages across over 200 countries and territories. The new languages included Arabic, Chinese, Malay and Urdu.
 
 Dates: 2025-05-20
 Platforms: google
@@ -459,7 +459,7 @@ Source: https://blog.google/products-and-platforms/products/search/ai-overview-e
 <item>
 <title>AI Mode opens to everyone in the US</title>
 <link>https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/</link>
-<description>Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.
+<description>AI Mode, a conversational tab in Search, opened to all US users with no Labs sign-up required. AI Mode and AI Overviews also moved to a custom version of Gemini 2.5.
 
 Dates: 2025-05-20
 Platforms: google
@@ -477,9 +477,9 @@ Source: https://blog.google/products-and-platforms/products/search/google-search
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>Copilot Search in Bing</title>
+<title>Copilot Search rolls out in Bing</title>
 <link>https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</link>
-<description>Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.
+<description>Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.
 
 Dates: 2025-04-04
 Platforms: bing, copilot
@@ -599,9 +599,9 @@ Source: https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertis
 <category domain="category">ads</category>
 </item>
 <item>
-<title>AI Overviews expand to more than 100 countries</title>
+<title>AI Overviews reach 100+ countries</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/</link>
-<description>Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.
+<description>Google said AI Overviews passed 1 billion monthly users after opening in over 100 countries and territories, in supported languages.
 
 Dates: 2024-10-28
 Platforms: google

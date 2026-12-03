@@ -3,7 +3,7 @@
   "title": "Search and AI changepoints: developer-api",
   "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
   "feed_url": "https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.json",
-  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "description": "Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.",
   "language": "en-US",
   "authors": [
     {
@@ -12,18 +12,22 @@
     }
   ],
   "_changepoints": {
-    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "updated": "2026-12-03",
-    "count": 9
+    "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "data_updated": "2026-12-03",
+    "event_count": 9,
+    "field_notes": {
+      "url": "primary source for the event",
+      "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
+      "_changepoints.start": "use this date field for chart overlays"
+    }
   },
   "items": [
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-12-claude-fable-5-and-mythos-5-suspended",
       "url": "https://www.anthropic.com/news/fable-mythos-access",
-      "title": "Claude Fable 5 and Mythos 5 suspended",
-      "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
-      "content_text": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
+      "title": "Anthropic suspends Claude Fable 5 and Mythos 5",
+      "summary": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.",
+      "content_text": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
       "date_published": "2026-06-12T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [

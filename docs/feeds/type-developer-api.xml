@@ -3,14 +3,14 @@
 <channel>
 <title>Search and AI changepoints: developer-api</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
-<title>Claude Fable 5 and Mythos 5 suspended</title>
+<title>Anthropic suspends Claude Fable 5 and Mythos 5</title>
 <link>https://www.anthropic.com/news/fable-mythos-access</link>
-<description>Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.
+<description>Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.
 
 Dates: 2026-06-12 to 2026-07-01
 Platforms: claude

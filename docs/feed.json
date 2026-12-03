@@ -3,7 +3,7 @@
   "title": "Search and AI changepoints",
   "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
   "feed_url": "https://jroakes.github.io/search-ai-changepoints/feed.json",
-  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "description": "Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.",
   "language": "en-US",
   "authors": [
     {
@@ -12,18 +12,22 @@
     }
   ],
   "_changepoints": {
-    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "updated": "2026-12-03",
-    "count": 252
+    "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "data_updated": "2026-12-03",
+    "event_count": 252,
+    "field_notes": {
+      "url": "primary source for the event",
+      "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
+      "_changepoints.start": "use this date field for chart overlays"
+    }
   },
   "items": [
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-12-01-favorites-replaces-preferred-sources-and-discover-follows",
       "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
       "title": "Favorites replaces Preferred Sources and Discover follows",
-      "summary": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.",
-      "content_text": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.\n\nDates: 2026-12-01\nPlatforms: google\nSearch types: traditional-search, ai-search\nCategory: search-feature\nProducts: google-search, google-discover, google-ai-overviews, google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "summary": "Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.",
+      "content_text": "Preferred Sources and Discover follows merged into a single setting called Favorites, which shapes Top Stories, Discover and the AI features in Search.\n\nDates: 2026-12-01\nPlatforms: google\nSearch types: traditional-search, ai-search\nCategory: search-feature\nProducts: google-search, google-discover, google-ai-overviews, google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
       "date_published": "2026-12-01T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -212,8 +216,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-11-10-businesses-in-chatgpt",
       "url": "https://openai.com/index/introducing-businesses-chatgpt/",
       "title": "Businesses in ChatGPT",
-      "summary": "OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.",
-      "content_text": "OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.\n\nDates: 2026-11-10\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: search-feature\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-businesses-chatgpt/",
+      "summary": "Businesses can claim a ChatGPT listing, edit their details and product feeds, and view how often ChatGPT mentions them and how many clicks it sends to their site.",
+      "content_text": "Businesses can claim a ChatGPT listing, edit their details and product feeds, and view how often ChatGPT mentions them and how many clicks it sends to their site.\n\nDates: 2026-11-10\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: search-feature\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-businesses-chatgpt/",
       "date_published": "2026-11-10T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -255,9 +259,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-11-09-claude-fable-5-2",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "title": "Claude Fable 5.2",
-      "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.",
-      "content_text": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.\n\nDates: 2026-11-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Claude Fable 5.2 and Mythos 5.2 released",
+      "summary": "Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.",
+      "content_text": "Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.\n\nDates: 2026-11-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "date_published": "2026-11-09T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -344,8 +348,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-10-28-ads-in-ai-mode-expand-to-ten-more-countries",
       "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
       "title": "Ads in AI Mode expand to ten more countries",
-      "summary": "Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.",
-      "content_text": "Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.\n\nDates: 2026-10-28\nPlatforms: google\nSearch types: ai-search\nCategory: ads\nProducts: google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
+      "summary": "Ads in AI Mode reached ten more countries, among them Australia, Canada and India, and US follow-up questions started showing ads.",
+      "content_text": "Ads in AI Mode reached ten more countries, among them Australia, Canada and India, and US follow-up questions started showing ads.\n\nDates: 2026-10-28\nPlatforms: google\nSearch types: ai-search\nCategory: ads\nProducts: google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
       "date_published": "2026-10-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -387,9 +391,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-10-21-chatgpt-ads-expand-to-26-more-countries",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
-      "title": "ChatGPT ads expand to 26 more countries",
-      "summary": "OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.",
-      "content_text": "OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.\n\nDates: 2026-10-21\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: ads\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
+      "title": "ChatGPT ads reach 26 more countries",
+      "summary": "Ads in ChatGPT reached 26 more countries, 89 in total, for Free and Go users.",
+      "content_text": "Ads in ChatGPT reached 26 more countries, 89 in total, for Free and Go users.\n\nDates: 2026-10-21\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: ads\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
       "date_published": "2026-10-21T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -432,8 +436,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-10-15-more-and-higher-placed-links-in-ai-mode-and-ai-overviews",
       "url": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
       "title": "More and higher-placed links in AI Mode and AI Overviews",
-      "summary": "Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.",
-      "content_text": "Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.\n\nDates: 2026-10-15\nPlatforms: google\nSearch types: ai-search\nCategory: search-feature\nProducts: google-ai-overviews, google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
+      "summary": "Answers in AI Mode and AI Overviews began showing more links, positioned higher in each response, and Google started testing a section for official site links.",
+      "content_text": "Answers in AI Mode and AI Overviews began showing more links, positioned higher in each response, and Google started testing a section for official site links.\n\nDates: 2026-10-15\nPlatforms: google\nSearch types: ai-search\nCategory: search-feature\nProducts: google-ai-overviews, google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
       "date_published": "2026-10-15T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -477,8 +481,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-10-13-gemini-4-argon-generally-available",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
       "title": "Gemini 4 Argon generally available",
-      "summary": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.",
-      "content_text": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.\n\nDates: 2026-10-13\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
+      "summary": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.",
+      "content_text": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.\n\nDates: 2026-10-13\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
       "date_published": "2026-10-13T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -608,9 +612,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-09-28-claude-sonnet-5-5",
       "url": "https://www.anthropic.com/claude-sonnet-5-5",
-      "title": "Claude Sonnet 5.5",
-      "summary": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.",
-      "content_text": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.\n\nDates: 2026-09-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-sonnet-5-5",
+      "title": "Claude Sonnet 5.5 released",
+      "summary": "Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.",
+      "content_text": "Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.\n\nDates: 2026-09-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-sonnet-5-5",
       "date_published": "2026-09-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -696,9 +700,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-09-22-claude-opus-5-5",
       "url": "https://www.anthropic.com/claude-opus-5-5",
-      "title": "Claude Opus 5.5",
-      "summary": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.",
-      "content_text": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.\n\nDates: 2026-09-22\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-opus-5-5",
+      "title": "Claude Opus 5.5 released",
+      "summary": "Opus 5.5 was the first model of the Claude 5.5 generation to launch.",
+      "content_text": "Opus 5.5 was the first model of the Claude 5.5 generation to launch.\n\nDates: 2026-09-22\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-opus-5-5",
       "date_published": "2026-09-22T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -873,8 +877,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-08-06-gpt-5-6-luna-becomes-the-default-for-free-and-go",
       "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/",
       "title": "GPT-5.6 Luna becomes the default for Free and Go",
-      "summary": "OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.",
-      "content_text": "OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.\n\nDates: 2026-08-06\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/",
+      "summary": "OpenAI announced that GPT-5.6 Luna would replace the default model for Free and Go users, and shipped an update to GPT-5.6 Sol on paid plans.",
+      "content_text": "OpenAI announced that GPT-5.6 Luna would replace the default model for Free and Go users, and shipped an update to GPT-5.6 Sol on paid plans.\n\nDates: 2026-08-06\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/",
       "date_published": "2026-08-06T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -960,9 +964,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-07-24-claude-opus-5",
       "url": "https://www.anthropic.com/news/claude-opus-5",
-      "title": "Claude Opus 5",
-      "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
-      "content_text": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.\n\nDates: 2026-07-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-5",
+      "title": "Claude Opus 5 released",
+      "summary": "Claude Opus 5 launched and became the default on the Claude Max plan.",
+      "content_text": "Claude Opus 5 launched and became the default on the Claude Max plan.\n\nDates: 2026-07-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-5",
       "date_published": "2026-07-24T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1005,8 +1009,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-07-21-gemini-3-5-flash-lite-rolls-out-in-google-search",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
       "title": "Gemini 3.5 Flash-Lite rolls out in Google Search",
-      "summary": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.",
-      "content_text": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.\n\nDates: 2026-07-21\nPlatforms: google, gemini\nSearch types: ai-search, ai-assistant\nCategory: model-release\nProducts: google-ai-mode, gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+      "summary": "Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.",
+      "content_text": "Gemini 3.5 Flash-Lite launched and began rolling out in Google Search; Gemini 3.6 Flash opened to everyone in the Gemini app.\n\nDates: 2026-07-21\nPlatforms: google, gemini\nSearch types: ai-search, ai-assistant\nCategory: model-release\nProducts: google-ai-mode, gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
       "date_published": "2026-07-21T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1054,8 +1058,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-07-09-gpt-5-6-released-in-three-tiers",
       "url": "https://openai.com/index/gpt-5-6/",
       "title": "GPT-5.6 released in three tiers",
-      "summary": "OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.",
-      "content_text": "OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.\n\nDates: 2026-07-09\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/gpt-5-6/",
+      "summary": "GPT-5.6 launched as three tiers (Sol, Terra and Luna) in ChatGPT and other OpenAI products.",
+      "content_text": "GPT-5.6 launched as three tiers (Sol, Terra and Luna) in ChatGPT and other OpenAI products.\n\nDates: 2026-07-09\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/gpt-5-6/",
       "date_published": "2026-07-09T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1098,8 +1102,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-30-claude-sonnet-5-becomes-the-default-model",
       "url": "https://www.anthropic.com/news/claude-sonnet-5",
       "title": "Claude Sonnet 5 becomes the default model",
-      "summary": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.",
-      "content_text": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.\n\nDates: 2026-06-30\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-5",
+      "summary": "Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.",
+      "content_text": "Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.\n\nDates: 2026-06-30\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-5",
       "date_published": "2026-06-30T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1185,9 +1189,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-12-claude-fable-5-and-mythos-5-suspended",
       "url": "https://www.anthropic.com/news/fable-mythos-access",
-      "title": "Claude Fable 5 and Mythos 5 suspended",
-      "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
-      "content_text": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
+      "title": "Anthropic suspends Claude Fable 5 and Mythos 5",
+      "summary": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.",
+      "content_text": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
       "date_published": "2026-06-12T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1233,8 +1237,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-09-claude-fable-5-released",
       "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
       "title": "Claude Fable 5 released",
-      "summary": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.",
-      "content_text": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.\n\nDates: 2026-06-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "summary": "Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.",
+      "content_text": "Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.\n\nDates: 2026-06-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-fable-5-mythos-5",
       "date_published": "2026-06-09T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1370,9 +1374,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-05-28-claude-opus-4-8",
       "url": "https://www.anthropic.com/news/claude-opus-4-8",
-      "title": "Claude Opus 4.8",
-      "summary": "Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.",
-      "content_text": "Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.\n\nDates: 2026-05-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-8",
+      "title": "Claude Opus 4.8 released",
+      "summary": "Claude Opus 4.8 launched, priced the same as Opus 4.7.",
+      "content_text": "Claude Opus 4.8 launched, priced the same as Opus 4.7.\n\nDates: 2026-05-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-8",
       "date_published": "2026-05-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1648,8 +1652,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-04-23-gpt-5-5-released",
       "url": "https://openai.com/index/introducing-gpt-5-5/",
       "title": "GPT-5.5 released",
-      "summary": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.",
-      "content_text": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.\n\nDates: 2026-04-23\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-gpt-5-5/",
+      "summary": "GPT-5.5 started rolling out to ChatGPT Plus, Pro, Business and Enterprise accounts.",
+      "content_text": "GPT-5.5 started rolling out to ChatGPT Plus, Pro, Business and Enterprise accounts.\n\nDates: 2026-04-23\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-gpt-5-5/",
       "date_published": "2026-04-23T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1691,9 +1695,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-04-16-claude-opus-4-7",
       "url": "https://www.anthropic.com/news/claude-opus-4-7",
-      "title": "Claude Opus 4.7",
-      "summary": "Anthropic released Claude Opus 4.7 across Claude products and the API.",
-      "content_text": "Anthropic released Claude Opus 4.7 across Claude products and the API.\n\nDates: 2026-04-16\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-7",
+      "title": "Claude Opus 4.7 released",
+      "summary": "Opus 4.7 became available across Claude products and through the API.",
+      "content_text": "Opus 4.7 became available across Claude products and through the API.\n\nDates: 2026-04-16\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-7",
       "date_published": "2026-04-16T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1868,8 +1872,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-19-gemini-3-1-pro-released",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
       "title": "Gemini 3.1 Pro released",
-      "summary": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.",
-      "content_text": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.\n\nDates: 2026-02-19\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+      "summary": "Gemini 3.1 Pro, aimed at complex reasoning, launched in the Gemini app and on Google's developer platforms.",
+      "content_text": "Gemini 3.1 Pro, aimed at complex reasoning, launched in the Gemini app and on Google's developer platforms.\n\nDates: 2026-02-19\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
       "date_published": "2026-02-19T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -1912,8 +1916,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-17-claude-sonnet-4-6-becomes-the-default-model",
       "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
       "title": "Claude Sonnet 4.6 becomes the default model",
-      "summary": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.",
-      "content_text": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.\n\nDates: 2026-02-17\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-6",
+      "summary": "Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.",
+      "content_text": "Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.\n\nDates: 2026-02-17\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-6",
       "date_published": "2026-02-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2089,9 +2093,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-05-claude-opus-4-6",
       "url": "https://www.anthropic.com/news/claude-opus-4-6",
-      "title": "Claude Opus 4.6",
-      "summary": "Anthropic released Claude Opus 4.6 in Claude apps and the API.",
-      "content_text": "Anthropic released Claude Opus 4.6 in Claude apps and the API.\n\nDates: 2026-02-05\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-6",
+      "title": "Claude Opus 4.6 released",
+      "summary": "Opus 4.6 became available in the Claude apps and through the API.",
+      "content_text": "Opus 4.6 became available in the Claude apps and through the API.\n\nDates: 2026-02-05\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-6",
       "date_published": "2026-02-05T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2134,8 +2138,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-01-27-gemini-3-becomes-the-default-model-for-ai-overviews",
       "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/",
       "title": "Gemini 3 becomes the default model for AI Overviews",
-      "summary": "Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.",
-      "content_text": "Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.\n\nDates: 2026-01-27\nPlatforms: google\nSearch types: ai-search\nCategory: model-release\nProducts: google-ai-overviews, google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/",
+      "summary": "AI Overviews started moving to Gemini 3 worldwide. On mobile, a follow-up question now carries the conversation into AI Mode.",
+      "content_text": "AI Overviews started moving to Gemini 3 worldwide. On mobile, a follow-up question now carries the conversation into AI Mode.\n\nDates: 2026-01-27\nPlatforms: google\nSearch types: ai-search\nCategory: model-release\nProducts: google-ai-overviews, google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/",
       "date_published": "2026-01-27T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2179,8 +2183,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-model-in-ai-mode",
       "url": "https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
       "title": "Gemini 3 Flash becomes the default model in AI Mode",
-      "summary": "Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.",
-      "content_text": "Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.\n\nDates: 2025-12-17\nPlatforms: google\nSearch types: ai-search\nCategory: model-release\nProducts: google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
+      "summary": "Gemini 3 Flash replaced the previous default model in AI Mode worldwide, and more US users got access to Gemini 3 Pro there.",
+      "content_text": "Gemini 3 Flash replaced the previous default model in AI Mode worldwide, and more US users got access to Gemini 3 Pro there.\n\nDates: 2025-12-17\nPlatforms: google\nSearch types: ai-search\nCategory: model-release\nProducts: google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
       "date_published": "2025-12-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2223,8 +2227,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app",
       "url": "https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
       "title": "Gemini 3 Flash becomes the default in the Gemini app",
-      "summary": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.",
-      "content_text": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.\n\nDates: 2025-12-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
+      "summary": "Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.",
+      "content_text": "Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.\n\nDates: 2025-12-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
       "date_published": "2025-12-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2311,8 +2315,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-12-11-gpt-5-2-in-chatgpt",
       "url": "https://openai.com/index/introducing-gpt-5-2/",
       "title": "GPT-5.2 in ChatGPT",
-      "summary": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.",
-      "content_text": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.\n\nDates: 2025-12-11\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-gpt-5-2/",
+      "summary": "GPT-5.2 rolled out in ChatGPT in Instant, Thinking and Pro versions, with paid plans getting it first.",
+      "content_text": "GPT-5.2 rolled out in ChatGPT in Instant, Thinking and Pro versions, with paid plans getting it first.\n\nDates: 2025-12-11\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-gpt-5-2/",
       "date_published": "2025-12-11T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2399,8 +2403,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-11-25-free-shopping-in-perplexity-with-paypal-checkout",
       "url": "https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first",
       "title": "Free shopping in Perplexity with PayPal checkout",
-      "summary": "Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.",
-      "content_text": "Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.\n\nDates: 2025-11-25\nPlatforms: perplexity\nSearch types: ai-search\nCategory: search-feature\nProducts: perplexity\nRegions: US\nImpact: medium\nEvidence: announced\nSource: https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first",
+      "summary": "US users got free shopping in Perplexity: product cards, personalized results and PayPal checkout.",
+      "content_text": "US users got free shopping in Perplexity: product cards, personalized results and PayPal checkout.\n\nDates: 2025-11-25\nPlatforms: perplexity\nSearch types: ai-search\nCategory: search-feature\nProducts: perplexity\nRegions: US\nImpact: medium\nEvidence: announced\nSource: https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first",
       "date_published": "2025-11-25T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2442,9 +2446,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-11-24-claude-opus-4-5",
       "url": "https://www.anthropic.com/news/claude-opus-4-5",
-      "title": "Claude Opus 4.5",
-      "summary": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.",
-      "content_text": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.\n\nDates: 2025-11-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-5",
+      "title": "Claude Opus 4.5 released",
+      "summary": "Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.",
+      "content_text": "Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.\n\nDates: 2025-11-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-5",
       "date_published": "2025-11-24T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2531,8 +2535,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-11-18-gemini-3-pro-in-ai-mode",
       "url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/",
       "title": "Gemini 3 Pro in AI Mode",
-      "summary": "Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.",
-      "content_text": "Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.\n\nDates: 2025-11-18\nPlatforms: google\nSearch types: ai-search\nCategory: model-release\nProducts: google-ai-mode\nRegions: US\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/",
+      "summary": "Gemini 3 Pro reached AI Mode the day the model launched, first for US subscribers to Google AI Pro and Ultra, and some answers used generated layouts.",
+      "content_text": "Gemini 3 Pro reached AI Mode the day the model launched, first for US subscribers to Google AI Pro and Ultra, and some answers used generated layouts.\n\nDates: 2025-11-18\nPlatforms: google\nSearch types: ai-search\nCategory: model-release\nProducts: google-ai-mode\nRegions: US\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/",
       "date_published": "2025-11-18T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2574,9 +2578,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-11-12-gpt-5-1-in-chatgpt",
       "url": "https://openai.com/index/gpt-5-1/",
-      "title": "GPT-5.1 in ChatGPT",
-      "summary": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.",
-      "content_text": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.\n\nDates: 2025-11-12\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/gpt-5-1/",
+      "title": "GPT-5.1 released in ChatGPT",
+      "summary": "GPT-5.1 Instant and GPT-5.1 Thinking reached ChatGPT, with paid users getting them first.",
+      "content_text": "GPT-5.1 Instant and GPT-5.1 Thinking reached ChatGPT, with paid users getting them first.\n\nDates: 2025-11-12\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/gpt-5-1/",
       "date_published": "2025-11-12T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2618,9 +2622,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-10-21-chatgpt-atlas-browser",
       "url": "https://openai.com/index/introducing-chatgpt-atlas/",
-      "title": "ChatGPT Atlas browser",
-      "summary": "OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.",
-      "content_text": "OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.\n\nDates: 2025-10-21\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: search-feature\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-chatgpt-atlas/",
+      "title": "OpenAI launches the ChatGPT Atlas browser",
+      "summary": "OpenAI launched ChatGPT Atlas, its own browser with ChatGPT integrated, on macOS.",
+      "content_text": "OpenAI launched ChatGPT Atlas, its own browser with ChatGPT integrated, on macOS.\n\nDates: 2025-10-21\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: search-feature\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/introducing-chatgpt-atlas/",
       "date_published": "2025-10-21T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2663,8 +2667,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-10-07-ai-mode-adds-more-than-35-languages-and-40-countries",
       "url": "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/",
       "title": "AI Mode adds more than 35 languages and 40 countries",
-      "summary": "Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.",
-      "content_text": "Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.\n\nDates: 2025-10-07\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/",
+      "summary": "AI Mode gained more than 35 languages and more than 40 countries and territories, bringing its reach past 200.",
+      "content_text": "AI Mode gained more than 35 languages and more than 40 countries and territories, bringing its reach past 200.\n\nDates: 2025-10-07\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/",
       "date_published": "2025-10-07T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2794,9 +2798,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-09-29-instant-checkout-in-chatgpt",
       "url": "https://openai.com/index/buy-it-in-chatgpt/",
-      "title": "Instant Checkout in ChatGPT",
-      "summary": "OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.",
-      "content_text": "OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.\n\nDates: 2025-09-29\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: search-feature\nProducts: chatgpt\nRegions: US\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/buy-it-in-chatgpt/",
+      "title": "ChatGPT adds Instant Checkout",
+      "summary": "US users could buy from some merchants without leaving a ChatGPT conversation, and OpenAI published the Agentic Commerce Protocol.",
+      "content_text": "US users could buy from some merchants without leaving a ChatGPT conversation, and OpenAI published the Agentic Commerce Protocol.\n\nDates: 2025-09-29\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: search-feature\nProducts: chatgpt\nRegions: US\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/buy-it-in-chatgpt/",
       "date_published": "2025-09-29T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -2838,9 +2842,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-09-29-claude-sonnet-4-5",
       "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
-      "title": "Claude Sonnet 4.5",
-      "summary": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.",
-      "content_text": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.\n\nDates: 2025-09-29\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-5",
+      "title": "Claude Sonnet 4.5 released",
+      "summary": "Sonnet 4.5 became available in the Claude apps and through the API.",
+      "content_text": "Sonnet 4.5 became available in the Claude apps and through the API.\n\nDates: 2025-09-29\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-5",
       "date_published": "2025-09-29T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3015,8 +3019,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-08-21-ai-mode-expands-to-more-than-180-countries-in-english",
       "url": "https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/",
       "title": "AI Mode expands to more than 180 countries in English",
-      "summary": "Google opened AI Mode in English in more than 180 new countries and territories.",
-      "content_text": "Google opened AI Mode in English in more than 180 new countries and territories.\n\nDates: 2025-08-21\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/",
+      "summary": "AI Mode became available in English across more than 180 additional countries and territories.",
+      "content_text": "AI Mode became available in English across more than 180 additional countries and territories.\n\nDates: 2025-08-21\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-mode\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/",
       "date_published": "2025-08-21T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3102,9 +3106,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-08-07-gpt-5-in-copilot",
       "url": "https://news.microsoft.com/source/features/ai/openai-gpt-5/",
-      "title": "GPT-5 in Copilot",
-      "summary": "Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.",
-      "content_text": "Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.\n\nDates: 2025-08-07\nPlatforms: copilot\nSearch types: ai-assistant\nCategory: model-release\nProducts: copilot\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://news.microsoft.com/source/features/ai/openai-gpt-5/",
+      "title": "GPT-5 available free in Copilot",
+      "summary": "GPT-5 became available free in Copilot, with a Smart mode that chooses a model per request.",
+      "content_text": "GPT-5 became available free in Copilot, with a Smart mode that chooses a model per request.\n\nDates: 2025-08-07\nPlatforms: copilot\nSearch types: ai-assistant\nCategory: model-release\nProducts: copilot\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://news.microsoft.com/source/features/ai/openai-gpt-5/",
       "date_published": "2025-08-07T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3147,8 +3151,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-08-07-gpt-5-becomes-the-default-chatgpt-model",
       "url": "https://openai.com/index/introducing-gpt-5/",
       "title": "GPT-5 becomes the default ChatGPT model",
-      "summary": "OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.",
-      "content_text": "OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.\n\nDates: 2025-08-07\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://openai.com/index/introducing-gpt-5/",
+      "summary": "GPT-5 replaced the default ChatGPT model for every user. It decides per question whether to answer quickly or reason longer.",
+      "content_text": "GPT-5 replaced the default ChatGPT model for every user. It decides per question whether to answer quickly or reason longer.\n\nDates: 2025-08-07\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: model-release\nProducts: chatgpt\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://openai.com/index/introducing-gpt-5/",
       "date_published": "2025-08-07T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3191,8 +3195,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-07-28-ai-mode-launches-in-the-uk",
       "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/",
       "title": "AI Mode launches in the UK",
-      "summary": "Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.",
-      "content_text": "Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.\n\nDates: 2025-07-28\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-mode\nRegions: UK\nImpact: medium\nEvidence: announced\nSource: https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/",
+      "summary": "AI Mode started rolling out to UK users, reachable from its own tab in Search and from the Google app.",
+      "content_text": "AI Mode started rolling out to UK users, reachable from its own tab in Search and from the Google app.\n\nDates: 2025-07-28\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-mode\nRegions: UK\nImpact: medium\nEvidence: announced\nSource: https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/",
       "date_published": "2025-07-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3278,9 +3282,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-06-13-chatgpt-search-quality-upgrade",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "title": "ChatGPT search quality upgrade",
-      "summary": "OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.",
-      "content_text": "OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.\n\nDates: 2025-06-13\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: retrieval-change\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "ChatGPT search upgraded",
+      "summary": "ChatGPT search got an upgrade that OpenAI said gives more complete, more current answers and handles longer conversations better.",
+      "content_text": "ChatGPT search got an upgrade that OpenAI said gives more complete, more current answers and handles longer conversations better.\n\nDates: 2025-06-13\nPlatforms: chatgpt\nSearch types: ai-assistant\nCategory: retrieval-change\nProducts: chatgpt\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "date_published": "2025-06-13T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3411,9 +3415,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-05-20-ai-overviews-expand-to-more-than-200-countries-and-40-langua",
       "url": "https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/",
-      "title": "AI Overviews expand to more than 200 countries and 40 languages",
-      "summary": "Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.",
-      "content_text": "Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.\n\nDates: 2025-05-20\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-overviews\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/",
+      "title": "AI Overviews reach 200+ countries and 40+ languages",
+      "summary": "AI Overviews now cover more than 40 languages across over 200 countries and territories. The new languages included Arabic, Chinese, Malay and Urdu.",
+      "content_text": "AI Overviews now cover more than 40 languages across over 200 countries and territories. The new languages included Arabic, Chinese, Malay and Urdu.\n\nDates: 2025-05-20\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-overviews\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/",
       "date_published": "2025-05-20T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3456,8 +3460,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-05-20-ai-mode-opens-to-everyone-in-the-us",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/",
       "title": "AI Mode opens to everyone in the US",
-      "summary": "Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.",
-      "content_text": "Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.\n\nDates: 2025-05-20\nPlatforms: google\nSearch types: ai-search\nCategory: search-feature\nProducts: google-ai-mode, google-ai-overviews\nRegions: US\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/",
+      "summary": "AI Mode, a conversational tab in Search, opened to all US users with no Labs sign-up required. AI Mode and AI Overviews also moved to a custom version of Gemini 2.5.",
+      "content_text": "AI Mode, a conversational tab in Search, opened to all US users with no Labs sign-up required. AI Mode and AI Overviews also moved to a custom version of Gemini 2.5.\n\nDates: 2025-05-20\nPlatforms: google\nSearch types: ai-search\nCategory: search-feature\nProducts: google-ai-mode, google-ai-overviews\nRegions: US\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/",
       "date_published": "2025-05-20T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3545,8 +3549,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-04-17-gemini-2-5-flash-available-to-everyone-in-the-gemini-app",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
       "title": "Gemini 2.5 Flash available to everyone in the Gemini app",
-      "summary": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.",
-      "content_text": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.\n\nDates: 2025-04-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
+      "summary": "Gemini 2.5 Flash arrived in preview for developers and became available to every Gemini app user.",
+      "content_text": "Gemini 2.5 Flash arrived in preview for developers and became available to every Gemini app user.\n\nDates: 2025-04-17\nPlatforms: gemini\nSearch types: ai-assistant\nCategory: model-release\nProducts: gemini-app\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
       "date_published": "2025-04-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3632,9 +3636,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-04-04-copilot-search-in-bing",
       "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
-      "title": "Copilot Search in Bing",
-      "summary": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.",
-      "content_text": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.\n\nDates: 2025-04-04\nPlatforms: bing, copilot\nSearch types: ai-search, ai-assistant\nCategory: search-feature\nProducts: bing-ai-search, copilot\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
+      "title": "Copilot Search rolls out in Bing",
+      "summary": "Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.",
+      "content_text": "Copilot Search started rolling out in Bing, blending standard results with generated answers that cite and link sources.\n\nDates: 2025-04-04\nPlatforms: bing, copilot\nSearch types: ai-search, ai-assistant\nCategory: search-feature\nProducts: bing-ai-search, copilot\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
       "date_published": "2025-04-04T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3725,9 +3729,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-03-20-web-search-in-claude",
       "url": "https://www.anthropic.com/news/web-search",
-      "title": "Web search in Claude",
-      "summary": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.",
-      "content_text": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.\n\nDates: 2025-03-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: retrieval-change\nProducts: claude\nRegions: US\nImpact: high\nEvidence: announced\nSource: https://www.anthropic.com/news/web-search",
+      "title": "Claude gains web search",
+      "summary": "Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.",
+      "content_text": "Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.\n\nDates: 2025-03-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: retrieval-change\nProducts: claude\nRegions: US\nImpact: high\nEvidence: announced\nSource: https://www.anthropic.com/news/web-search",
       "date_published": "2025-03-20T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -3904,9 +3908,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-02-24-claude-3-7-sonnet",
       "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
-      "title": "Claude 3.7 Sonnet",
-      "summary": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.",
-      "content_text": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.\n\nDates: 2025-02-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-7-sonnet",
+      "title": "Claude 3.7 Sonnet released",
+      "summary": "Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.",
+      "content_text": "Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.\n\nDates: 2025-02-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-7-sonnet",
       "date_published": "2025-02-24T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -4520,9 +4524,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2024-10-28-ai-overviews-expand-to-more-than-100-countries",
       "url": "https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/",
-      "title": "AI Overviews expand to more than 100 countries",
-      "summary": "Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.",
-      "content_text": "Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.\n\nDates: 2024-10-28\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-overviews\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/",
+      "title": "AI Overviews reach 100+ countries",
+      "summary": "Google said AI Overviews passed 1 billion monthly users after opening in over 100 countries and territories, in supported languages.",
+      "content_text": "Google said AI Overviews passed 1 billion monthly users after opening in over 100 countries and territories, in supported languages.\n\nDates: 2024-10-28\nPlatforms: google\nSearch types: ai-search\nCategory: availability-expansion\nProducts: google-ai-overviews\nRegions: global\nImpact: high\nEvidence: announced\nSource: https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/",
       "date_published": "2024-10-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -5054,8 +5058,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2024-06-20-claude-3-5-sonnet",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
       "title": "Claude 3.5 Sonnet",
-      "summary": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.",
-      "content_text": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.\n\nDates: 2024-06-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-5-sonnet",
+      "summary": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.",
+      "content_text": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.\n\nDates: 2024-06-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-5-sonnet",
       "date_published": "2024-06-20T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -5363,9 +5367,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2024-03-04-claude-3-model-family",
       "url": "https://www.anthropic.com/news/claude-3-family",
-      "title": "Claude 3 model family",
-      "summary": "Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.",
-      "content_text": "Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.\n\nDates: 2024-03-04\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-family",
+      "title": "Claude 3 models released",
+      "summary": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.",
+      "content_text": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.\n\nDates: 2024-03-04\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-family",
       "date_published": "2024-03-04T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [

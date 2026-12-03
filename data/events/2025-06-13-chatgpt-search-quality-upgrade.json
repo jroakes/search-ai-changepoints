@@ -1,7 +1,7 @@
 {
   "id": "2025-06-13-chatgpt-search-quality-upgrade",
-  "title": "ChatGPT search quality upgrade",
-  "summary": "OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.",
+  "title": "ChatGPT search upgraded",
+  "summary": "ChatGPT search got an upgrade that OpenAI said gives more complete, more current answers and handles longer conversations better.",
   "company": "OpenAI",
   "platforms": [
     "chatgpt"

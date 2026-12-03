@@ -1,7 +1,7 @@
 {
   "id": "2025-05-20-ai-mode-opens-to-everyone-in-the-us",
   "title": "AI Mode opens to everyone in the US",
-  "summary": "Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.",
+  "summary": "AI Mode, a conversational tab in Search, opened to all US users with no Labs sign-up required. AI Mode and AI Overviews also moved to a custom version of Gemini 2.5.",
   "company": "Google",
   "platforms": [
     "google"

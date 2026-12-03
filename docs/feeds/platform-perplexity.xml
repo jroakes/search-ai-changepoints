@@ -3,7 +3,7 @@
 <channel>
 <title>Search and AI changepoints: perplexity</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
@@ -71,7 +71,7 @@ Source: https://www.perplexity.ai/changelog/what-we-shipped---december-12th</des
 <item>
 <title>Free shopping in Perplexity with PayPal checkout</title>
 <link>https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</link>
-<description>Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.
+<description>US users got free shopping in Perplexity: product cards, personalized results and PayPal checkout.
 
 Dates: 2025-11-25
 Platforms: perplexity

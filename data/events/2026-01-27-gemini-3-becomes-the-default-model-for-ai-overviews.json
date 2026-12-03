@@ -1,7 +1,7 @@
 {
   "id": "2026-01-27-gemini-3-becomes-the-default-model-for-ai-overviews",
   "title": "Gemini 3 becomes the default model for AI Overviews",
-  "summary": "Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.",
+  "summary": "AI Overviews started moving to Gemini 3 worldwide. On mobile, a follow-up question now carries the conversation into AI Mode.",
   "company": "Google",
   "platforms": [
     "google"

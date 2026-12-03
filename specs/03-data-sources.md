@@ -43,7 +43,9 @@ Only updates the history marks as confirmed by Google are added. Each event link
 
 ## Lead trackers
 
-These third-party trackers are read only to notice events sooner. Their pages are never linked, their text is never copied, and every event found through them is checked against the vendor's own page before it is accepted.
+These third-party trackers are read only to notice events sooner. Their pages are never linked, and every event found through them is checked against the vendor's own page before it is accepted.
+
+Titles and summaries are written from the vendor's page, not from the tracker. Before an event from a lead is accepted, the agent compares its title and summary with the tracker's text and sends it back for a rewrite when more than 25% of its six-word phrases match or any run of ten or more words matches. Short matches such as model names are expected. The feed's own structure (field names, categories, file formats and page layout) is defined in this repository and does not follow any tracker's format.
 
 | Tracker | Format | URL |
 |---|---|---|

@@ -1,7 +1,7 @@
 {
   "id": "2024-06-20-claude-3-5-sonnet",
   "title": "Claude 3.5 Sonnet",
-  "summary": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.",
+  "summary": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.",
   "company": "Anthropic",
   "platforms": [
     "claude"

@@ -3,7 +3,7 @@
 <channel>
 <title>Search and AI changepoints: chatgpt</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
@@ -30,7 +30,7 @@ Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes</descr
 <item>
 <title>Businesses in ChatGPT</title>
 <link>https://openai.com/index/introducing-businesses-chatgpt/</link>
-<description>OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.
+<description>Businesses can claim a ChatGPT listing, edit their details and product feeds, and view how often ChatGPT mentions them and how many clicks it sends to their site.
 
 Dates: 2026-11-10
 Platforms: chatgpt
@@ -48,9 +48,9 @@ Source: https://openai.com/index/introducing-businesses-chatgpt/</description>
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>ChatGPT ads expand to 26 more countries</title>
+<title>ChatGPT ads reach 26 more countries</title>
 <link>https://openai.com/index/chatgpt-ads-expands-26-new-countries/</link>
-<description>OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.
+<description>Ads in ChatGPT reached 26 more countries, 89 in total, for Free and Go users.
 
 Dates: 2026-10-21
 Platforms: chatgpt
@@ -130,7 +130,7 @@ Source: https://openai.com/index/chatgpt-ads-expands-across-europe/</description
 <item>
 <title>GPT-5.6 Luna becomes the default for Free and Go</title>
 <link>https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</link>
-<description>OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.
+<description>OpenAI announced that GPT-5.6 Luna would replace the default model for Free and Go users, and shipped an update to GPT-5.6 Sol on paid plans.
 
 Dates: 2026-08-06
 Platforms: chatgpt
@@ -150,7 +150,7 @@ Source: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</description>
 <item>
 <title>GPT-5.6 released in three tiers</title>
 <link>https://openai.com/index/gpt-5-6/</link>
-<description>OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.
+<description>GPT-5.6 launched as three tiers (Sol, Terra and Luna) in ChatGPT and other OpenAI products.
 
 Dates: 2026-07-09
 Platforms: chatgpt
@@ -190,7 +190,7 @@ Source: https://openai.com/index/gpt-5-5-instant/</description>
 <item>
 <title>GPT-5.5 released</title>
 <link>https://openai.com/index/introducing-gpt-5-5/</link>
-<description>OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.
+<description>GPT-5.5 started rolling out to ChatGPT Plus, Pro, Business and Enterprise accounts.
 
 Dates: 2026-04-23
 Platforms: chatgpt
@@ -250,7 +250,7 @@ Source: https://openai.com/index/our-approach-to-advertising-and-expanding-acces
 <item>
 <title>GPT-5.2 in ChatGPT</title>
 <link>https://openai.com/index/introducing-gpt-5-2/</link>
-<description>OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.
+<description>GPT-5.2 rolled out in ChatGPT in Instant, Thinking and Pro versions, with paid plans getting it first.
 
 Dates: 2025-12-11
 Platforms: chatgpt
@@ -268,9 +268,9 @@ Source: https://openai.com/index/introducing-gpt-5-2/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>GPT-5.1 in ChatGPT</title>
+<title>GPT-5.1 released in ChatGPT</title>
 <link>https://openai.com/index/gpt-5-1/</link>
-<description>OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.
+<description>GPT-5.1 Instant and GPT-5.1 Thinking reached ChatGPT, with paid users getting them first.
 
 Dates: 2025-11-12
 Platforms: chatgpt
@@ -288,9 +288,9 @@ Source: https://openai.com/index/gpt-5-1/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>ChatGPT Atlas browser</title>
+<title>OpenAI launches the ChatGPT Atlas browser</title>
 <link>https://openai.com/index/introducing-chatgpt-atlas/</link>
-<description>OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.
+<description>OpenAI launched ChatGPT Atlas, its own browser with ChatGPT integrated, on macOS.
 
 Dates: 2025-10-21
 Platforms: chatgpt
@@ -308,9 +308,9 @@ Source: https://openai.com/index/introducing-chatgpt-atlas/</description>
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>Instant Checkout in ChatGPT</title>
+<title>ChatGPT adds Instant Checkout</title>
 <link>https://openai.com/index/buy-it-in-chatgpt/</link>
-<description>OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.
+<description>US users could buy from some merchants without leaving a ChatGPT conversation, and OpenAI published the Agentic Commerce Protocol.
 
 Dates: 2025-09-29
 Platforms: chatgpt
@@ -350,7 +350,7 @@ Source: https://www.theinformation.com/articles/openai-challenging-google-using-
 <item>
 <title>GPT-5 becomes the default ChatGPT model</title>
 <link>https://openai.com/index/introducing-gpt-5/</link>
-<description>OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.
+<description>GPT-5 replaced the default ChatGPT model for every user. It decides per question whether to answer quickly or reason longer.
 
 Dates: 2025-08-07
 Platforms: chatgpt
@@ -368,9 +368,9 @@ Source: https://openai.com/index/introducing-gpt-5/</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>ChatGPT search quality upgrade</title>
+<title>ChatGPT search upgraded</title>
 <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
-<description>OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.
+<description>ChatGPT search got an upgrade that OpenAI said gives more complete, more current answers and handles longer conversations better.
 
 Dates: 2025-06-13
 Platforms: chatgpt

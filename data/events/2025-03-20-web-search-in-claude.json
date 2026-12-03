@@ -1,7 +1,7 @@
 {
   "id": "2025-03-20-web-search-in-claude",
-  "title": "Web search in Claude",
-  "summary": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.",
+  "title": "Claude gains web search",
+  "summary": "Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.",
   "company": "Anthropic",
   "platforms": [
     "claude"

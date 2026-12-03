@@ -3,14 +3,14 @@
 <channel>
 <title>Search and AI changepoints: claude</title>
 <link>https://github.com/jroakes/search-ai-changepoints</link>
-<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
-<title>Claude Fable 5.2</title>
+<title>Claude Fable 5.2 and Mythos 5.2 released</title>
 <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-<description>Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.
+<description>Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.
 
 Dates: 2026-11-09
 Platforms: claude
@@ -28,9 +28,9 @@ Source: https://www.anthropic.com/claude-fable-and-mythos-5-2</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Sonnet 5.5</title>
+<title>Claude Sonnet 5.5 released</title>
 <link>https://www.anthropic.com/claude-sonnet-5-5</link>
-<description>Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.
+<description>Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.
 
 Dates: 2026-09-28
 Platforms: claude
@@ -48,9 +48,9 @@ Source: https://www.anthropic.com/claude-sonnet-5-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 5.5</title>
+<title>Claude Opus 5.5 released</title>
 <link>https://www.anthropic.com/claude-opus-5-5</link>
-<description>Anthropic released Claude Opus 5.5, the first Claude 5.5 model.
+<description>Opus 5.5 was the first model of the Claude 5.5 generation to launch.
 
 Dates: 2026-09-22
 Platforms: claude
@@ -88,9 +88,9 @@ Source: https://www.anthropic.com/claude-fable-and-mythos-5-1</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 5</title>
+<title>Claude Opus 5 released</title>
 <link>https://www.anthropic.com/news/claude-opus-5</link>
-<description>Anthropic released Claude Opus 5 and made it the default model on Claude Max.
+<description>Claude Opus 5 launched and became the default on the Claude Max plan.
 
 Dates: 2026-07-24
 Platforms: claude
@@ -110,7 +110,7 @@ Source: https://www.anthropic.com/news/claude-opus-5</description>
 <item>
 <title>Claude Sonnet 5 becomes the default model</title>
 <link>https://www.anthropic.com/news/claude-sonnet-5</link>
-<description>Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.
+<description>Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.
 
 Dates: 2026-06-30
 Platforms: claude
@@ -128,9 +128,9 @@ Source: https://www.anthropic.com/news/claude-sonnet-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Fable 5 and Mythos 5 suspended</title>
+<title>Anthropic suspends Claude Fable 5 and Mythos 5</title>
 <link>https://www.anthropic.com/news/fable-mythos-access</link>
-<description>Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.
+<description>Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.
 
 Dates: 2026-06-12 to 2026-07-01
 Platforms: claude
@@ -151,7 +151,7 @@ Source: https://www.anthropic.com/news/fable-mythos-access</description>
 <item>
 <title>Claude Fable 5 released</title>
 <link>https://www.anthropic.com/news/claude-fable-5-mythos-5</link>
-<description>Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.
+<description>Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.
 
 Dates: 2026-06-09
 Platforms: claude
@@ -169,9 +169,9 @@ Source: https://www.anthropic.com/news/claude-fable-5-mythos-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 4.8</title>
+<title>Claude Opus 4.8 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-8</link>
-<description>Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.
+<description>Claude Opus 4.8 launched, priced the same as Opus 4.7.
 
 Dates: 2026-05-28
 Platforms: claude
@@ -189,9 +189,9 @@ Source: https://www.anthropic.com/news/claude-opus-4-8</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 4.7</title>
+<title>Claude Opus 4.7 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-7</link>
-<description>Anthropic released Claude Opus 4.7 across Claude products and the API.
+<description>Opus 4.7 became available across Claude products and through the API.
 
 Dates: 2026-04-16
 Platforms: claude
@@ -211,7 +211,7 @@ Source: https://www.anthropic.com/news/claude-opus-4-7</description>
 <item>
 <title>Claude Sonnet 4.6 becomes the default model</title>
 <link>https://www.anthropic.com/news/claude-sonnet-4-6</link>
-<description>Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.
+<description>Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.
 
 Dates: 2026-02-17
 Platforms: claude
@@ -249,9 +249,9 @@ Source: https://platform.claude.com/docs/en/release-notes/overview</description>
 <category domain="category">retrieval-change</category>
 </item>
 <item>
-<title>Claude Opus 4.6</title>
+<title>Claude Opus 4.6 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-6</link>
-<description>Anthropic released Claude Opus 4.6 in Claude apps and the API.
+<description>Opus 4.6 became available in the Claude apps and through the API.
 
 Dates: 2026-02-05
 Platforms: claude
@@ -269,9 +269,9 @@ Source: https://www.anthropic.com/news/claude-opus-4-6</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Opus 4.5</title>
+<title>Claude Opus 4.5 released</title>
 <link>https://www.anthropic.com/news/claude-opus-4-5</link>
-<description>Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.
+<description>Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.
 
 Dates: 2025-11-24
 Platforms: claude
@@ -289,9 +289,9 @@ Source: https://www.anthropic.com/news/claude-opus-4-5</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude Sonnet 4.5</title>
+<title>Claude Sonnet 4.5 released</title>
 <link>https://www.anthropic.com/news/claude-sonnet-4-5</link>
-<description>Anthropic released Claude Sonnet 4.5 in Claude apps and the API.
+<description>Sonnet 4.5 became available in the Claude apps and through the API.
 
 Dates: 2025-09-29
 Platforms: claude
@@ -349,9 +349,9 @@ Source: https://www.anthropic.com/news/web-search-api</description>
 <category domain="category">retrieval-change</category>
 </item>
 <item>
-<title>Web search in Claude</title>
+<title>Claude gains web search</title>
 <link>https://www.anthropic.com/news/web-search</link>
-<description>Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.
+<description>Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.
 
 Dates: 2025-03-20
 Platforms: claude
@@ -369,9 +369,9 @@ Source: https://www.anthropic.com/news/web-search</description>
 <category domain="category">retrieval-change</category>
 </item>
 <item>
-<title>Claude 3.7 Sonnet</title>
+<title>Claude 3.7 Sonnet released</title>
 <link>https://www.anthropic.com/news/claude-3-7-sonnet</link>
-<description>Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.
+<description>Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.
 
 Dates: 2025-02-24
 Platforms: claude
@@ -411,7 +411,7 @@ Source: https://www.anthropic.com/news/3-5-models-and-computer-use</description>
 <item>
 <title>Claude 3.5 Sonnet</title>
 <link>https://www.anthropic.com/news/claude-3-5-sonnet</link>
-<description>Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.
+<description>Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.
 
 Dates: 2024-06-20
 Platforms: claude
@@ -429,9 +429,9 @@ Source: https://www.anthropic.com/news/claude-3-5-sonnet</description>
 <category domain="category">model-release</category>
 </item>
 <item>
-<title>Claude 3 model family</title>
+<title>Claude 3 models released</title>
 <link>https://www.anthropic.com/news/claude-3-family</link>
-<description>Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.
+<description>The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.
 
 Dates: 2024-03-04
 Platforms: claude

@@ -3,7 +3,7 @@
   "title": "Search and AI changepoints: claude",
   "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
   "feed_url": "https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.json",
-  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "description": "Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.",
   "language": "en-US",
   "authors": [
     {
@@ -12,18 +12,22 @@
     }
   ],
   "_changepoints": {
-    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
-    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "updated": "2026-12-03",
-    "count": 24
+    "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "data_updated": "2026-12-03",
+    "event_count": 24,
+    "field_notes": {
+      "url": "primary source for the event",
+      "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
+      "_changepoints.start": "use this date field for chart overlays"
+    }
   },
   "items": [
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-11-09-claude-fable-5-2",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "title": "Claude Fable 5.2",
-      "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.",
-      "content_text": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.\n\nDates: 2026-11-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Claude Fable 5.2 and Mythos 5.2 released",
+      "summary": "Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.",
+      "content_text": "Claude Fable 5.2 and Claude Mythos 5.2 launched, with gains in coding, reasoning and vision.\n\nDates: 2026-11-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "date_published": "2026-11-09T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -65,9 +69,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-09-28-claude-sonnet-5-5",
       "url": "https://www.anthropic.com/claude-sonnet-5-5",
-      "title": "Claude Sonnet 5.5",
-      "summary": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.",
-      "content_text": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.\n\nDates: 2026-09-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-sonnet-5-5",
+      "title": "Claude Sonnet 5.5 released",
+      "summary": "Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.",
+      "content_text": "Claude Sonnet 5.5 launched; Anthropic described it as faster and cheaper than Sonnet 5.\n\nDates: 2026-09-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-sonnet-5-5",
       "date_published": "2026-09-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -109,9 +113,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-09-22-claude-opus-5-5",
       "url": "https://www.anthropic.com/claude-opus-5-5",
-      "title": "Claude Opus 5.5",
-      "summary": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.",
-      "content_text": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.\n\nDates: 2026-09-22\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-opus-5-5",
+      "title": "Claude Opus 5.5 released",
+      "summary": "Opus 5.5 was the first model of the Claude 5.5 generation to launch.",
+      "content_text": "Opus 5.5 was the first model of the Claude 5.5 generation to launch.\n\nDates: 2026-09-22\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/claude-opus-5-5",
       "date_published": "2026-09-22T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -197,9 +201,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-07-24-claude-opus-5",
       "url": "https://www.anthropic.com/news/claude-opus-5",
-      "title": "Claude Opus 5",
-      "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
-      "content_text": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.\n\nDates: 2026-07-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-5",
+      "title": "Claude Opus 5 released",
+      "summary": "Claude Opus 5 launched and became the default on the Claude Max plan.",
+      "content_text": "Claude Opus 5 launched and became the default on the Claude Max plan.\n\nDates: 2026-07-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-5",
       "date_published": "2026-07-24T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -242,8 +246,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-30-claude-sonnet-5-becomes-the-default-model",
       "url": "https://www.anthropic.com/news/claude-sonnet-5",
       "title": "Claude Sonnet 5 becomes the default model",
-      "summary": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.",
-      "content_text": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.\n\nDates: 2026-06-30\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-5",
+      "summary": "Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.",
+      "content_text": "Claude Sonnet 5 launched and replaced the previous default for Free and Pro users.\n\nDates: 2026-06-30\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-5",
       "date_published": "2026-06-30T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -285,9 +289,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-12-claude-fable-5-and-mythos-5-suspended",
       "url": "https://www.anthropic.com/news/fable-mythos-access",
-      "title": "Claude Fable 5 and Mythos 5 suspended",
-      "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
-      "content_text": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
+      "title": "Anthropic suspends Claude Fable 5 and Mythos 5",
+      "summary": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.",
+      "content_text": "Access to Claude Fable 5 and Claude Mythos 5 was suspended to comply with US export controls; Anthropic restored it on July 1, 2026, once the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
       "date_published": "2026-06-12T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -333,8 +337,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-09-claude-fable-5-released",
       "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
       "title": "Claude Fable 5 released",
-      "summary": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.",
-      "content_text": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.\n\nDates: 2026-06-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "summary": "Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.",
+      "content_text": "Claude Fable 5 became generally available, while Claude Mythos 5 was restricted to approved partners.\n\nDates: 2026-06-09\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-fable-5-mythos-5",
       "date_published": "2026-06-09T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -376,9 +380,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-05-28-claude-opus-4-8",
       "url": "https://www.anthropic.com/news/claude-opus-4-8",
-      "title": "Claude Opus 4.8",
-      "summary": "Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.",
-      "content_text": "Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.\n\nDates: 2026-05-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-8",
+      "title": "Claude Opus 4.8 released",
+      "summary": "Claude Opus 4.8 launched, priced the same as Opus 4.7.",
+      "content_text": "Claude Opus 4.8 launched, priced the same as Opus 4.7.\n\nDates: 2026-05-28\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-8",
       "date_published": "2026-05-28T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -420,9 +424,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-04-16-claude-opus-4-7",
       "url": "https://www.anthropic.com/news/claude-opus-4-7",
-      "title": "Claude Opus 4.7",
-      "summary": "Anthropic released Claude Opus 4.7 across Claude products and the API.",
-      "content_text": "Anthropic released Claude Opus 4.7 across Claude products and the API.\n\nDates: 2026-04-16\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-7",
+      "title": "Claude Opus 4.7 released",
+      "summary": "Opus 4.7 became available across Claude products and through the API.",
+      "content_text": "Opus 4.7 became available across Claude products and through the API.\n\nDates: 2026-04-16\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-7",
       "date_published": "2026-04-16T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -465,8 +469,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-17-claude-sonnet-4-6-becomes-the-default-model",
       "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
       "title": "Claude Sonnet 4.6 becomes the default model",
-      "summary": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.",
-      "content_text": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.\n\nDates: 2026-02-17\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-6",
+      "summary": "Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.",
+      "content_text": "Claude Sonnet 4.6 launched and replaced the previous default for Free and Pro users.\n\nDates: 2026-02-17\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-6",
       "date_published": "2026-02-17T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -552,9 +556,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-05-claude-opus-4-6",
       "url": "https://www.anthropic.com/news/claude-opus-4-6",
-      "title": "Claude Opus 4.6",
-      "summary": "Anthropic released Claude Opus 4.6 in Claude apps and the API.",
-      "content_text": "Anthropic released Claude Opus 4.6 in Claude apps and the API.\n\nDates: 2026-02-05\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-6",
+      "title": "Claude Opus 4.6 released",
+      "summary": "Opus 4.6 became available in the Claude apps and through the API.",
+      "content_text": "Opus 4.6 became available in the Claude apps and through the API.\n\nDates: 2026-02-05\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-6",
       "date_published": "2026-02-05T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -596,9 +600,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-11-24-claude-opus-4-5",
       "url": "https://www.anthropic.com/news/claude-opus-4-5",
-      "title": "Claude Opus 4.5",
-      "summary": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.",
-      "content_text": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.\n\nDates: 2025-11-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-5",
+      "title": "Claude Opus 4.5 released",
+      "summary": "Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.",
+      "content_text": "Opus 4.5, Anthropic's most capable model at the time, became available in the Claude apps and through the API.\n\nDates: 2025-11-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-opus-4-5",
       "date_published": "2025-11-24T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -640,9 +644,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-09-29-claude-sonnet-4-5",
       "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
-      "title": "Claude Sonnet 4.5",
-      "summary": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.",
-      "content_text": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.\n\nDates: 2025-09-29\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-5",
+      "title": "Claude Sonnet 4.5 released",
+      "summary": "Sonnet 4.5 became available in the Claude apps and through the API.",
+      "content_text": "Sonnet 4.5 became available in the Claude apps and through the API.\n\nDates: 2025-09-29\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-sonnet-4-5",
       "date_published": "2025-09-29T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -772,9 +776,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-03-20-web-search-in-claude",
       "url": "https://www.anthropic.com/news/web-search",
-      "title": "Web search in Claude",
-      "summary": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.",
-      "content_text": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.\n\nDates: 2025-03-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: retrieval-change\nProducts: claude\nRegions: US\nImpact: high\nEvidence: announced\nSource: https://www.anthropic.com/news/web-search",
+      "title": "Claude gains web search",
+      "summary": "Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.",
+      "content_text": "Claude gained web search, first for paid users in the US. It searches when a question calls for current information and cites its sources.\n\nDates: 2025-03-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: retrieval-change\nProducts: claude\nRegions: US\nImpact: high\nEvidence: announced\nSource: https://www.anthropic.com/news/web-search",
       "date_published": "2025-03-20T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -818,9 +822,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2025-02-24-claude-3-7-sonnet",
       "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
-      "title": "Claude 3.7 Sonnet",
-      "summary": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.",
-      "content_text": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.\n\nDates: 2025-02-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-7-sonnet",
+      "title": "Claude 3.7 Sonnet released",
+      "summary": "Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.",
+      "content_text": "Claude 3.7 Sonnet launched with two modes in one model: a quick reply, or extended step-by-step reasoning before it answers.\n\nDates: 2025-02-24\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-7-sonnet",
       "date_published": "2025-02-24T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -907,8 +911,8 @@
       "id": "https://jroakes.github.io/search-ai-changepoints/#2024-06-20-claude-3-5-sonnet",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
       "title": "Claude 3.5 Sonnet",
-      "summary": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.",
-      "content_text": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.\n\nDates: 2024-06-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-5-sonnet",
+      "summary": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.",
+      "content_text": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.\n\nDates: 2024-06-20\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-5-sonnet",
       "date_published": "2024-06-20T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
@@ -950,9 +954,9 @@
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2024-03-04-claude-3-model-family",
       "url": "https://www.anthropic.com/news/claude-3-family",
-      "title": "Claude 3 model family",
-      "summary": "Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.",
-      "content_text": "Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.\n\nDates: 2024-03-04\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-family",
+      "title": "Claude 3 models released",
+      "summary": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.",
+      "content_text": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.\n\nDates: 2024-03-04\nPlatforms: claude\nSearch types: ai-assistant\nCategory: model-release\nProducts: claude\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/claude-3-family",
       "date_published": "2024-03-04T12:00:00Z",
       "date_modified": "2026-12-03T12:00:00Z",
       "tags": [
