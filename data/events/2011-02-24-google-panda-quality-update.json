@@ -3,6 +3,12 @@
   "title": "Google Panda quality update",
   "summary": "Google changed its ranking to lower low-quality sites and raise sites with original, useful content. Google said the change noticeably affected about 11.8% of US queries.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

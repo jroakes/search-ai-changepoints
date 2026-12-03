@@ -1,0 +1,32 @@
+{
+  "id": "2017-06-20-google-for-jobs",
+  "title": "Google for Jobs",
+  "summary": "Google began showing job listings from many sites in a jobs box in US search results.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2017-06-20",
+  "end": null,
+  "announced": "2017-06-20",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2017/06/connect-to-job-seekers-with-google",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

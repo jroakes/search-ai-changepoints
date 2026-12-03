@@ -3,6 +3,12 @@
   "title": "AI Mode launches in the UK",
   "summary": "Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-mode"
   ],

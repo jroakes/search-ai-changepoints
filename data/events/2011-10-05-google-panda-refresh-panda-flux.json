@@ -1,0 +1,32 @@
+{
+  "id": "2011-10-05-google-panda-refresh-panda-flux",
+  "title": "Google Panda refresh (Panda flux)",
+  "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. Google said several smaller Panda changes would follow in the next weeks.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2011-10-05",
+  "end": null,
+  "announced": "2011-10-05",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

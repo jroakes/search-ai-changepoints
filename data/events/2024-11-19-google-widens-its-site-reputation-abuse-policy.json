@@ -1,0 +1,32 @@
+{
+  "id": "2024-11-19-google-widens-its-site-reputation-abuse-policy",
+  "title": "Google widens its site reputation abuse policy",
+  "summary": "Google updated its site reputation abuse policy to cover third-party content on a site even when the site owner is involved in producing it.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2024-11-19",
+  "end": null,
+  "announced": "2024-11-19",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

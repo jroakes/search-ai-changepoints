@@ -1,0 +1,32 @@
+{
+  "id": "2024-05-06-google-begins-enforcing-site-reputation-abuse-policy",
+  "title": "Google begins enforcing its site reputation abuse policy",
+  "summary": "Google began taking action against third-party content published on established sites to benefit from their ranking signals, under a spam policy it announced in March 2024.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2024-05-06",
+  "end": null,
+  "announced": "2024-03-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

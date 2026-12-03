@@ -1,0 +1,32 @@
+{
+  "id": "2011-11-03-google-freshness-update",
+  "title": "Google freshness update",
+  "summary": "Google changed ranking to favor more recent results for time-sensitive searches. Google said the change noticeably affected about 35% of searches.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2011-11-03",
+  "end": null,
+  "announced": "2011-11-03",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2011/11/giving-you-fresher-more-recent-search.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2021-02-10-google-passage-ranking",
+  "title": "Google passage ranking",
+  "summary": "Google began ranking individual passages within pages for US English queries. Google said it would affect about 7% of queries.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2021-02-10",
+  "end": null,
+  "announced": "2020-10-15",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/search-on/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

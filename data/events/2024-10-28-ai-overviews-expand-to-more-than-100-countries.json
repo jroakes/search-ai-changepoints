@@ -3,6 +3,12 @@
   "title": "AI Overviews expand to more than 100 countries",
   "summary": "Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews"
   ],

@@ -3,6 +3,12 @@
   "title": "Perplexity Sonar API",
   "summary": "Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
   "products": [
     "perplexity-api"
   ],

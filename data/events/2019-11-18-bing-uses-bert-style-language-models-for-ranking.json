@@ -3,6 +3,12 @@
   "title": "Bing uses BERT-style language models for ranking",
   "summary": "Microsoft said Bing had applied transformer language models to its search results worldwide, which it called its largest improvement in search quality that year.",
   "company": "Microsoft",
+  "platforms": [
+    "bing"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "bing"
   ],

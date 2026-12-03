@@ -3,6 +3,12 @@
   "title": "SearchGPT prototype",
   "summary": "OpenAI opened a waitlist for SearchGPT, a prototype search product with cited answers, and described the OAI-SearchBot crawler.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

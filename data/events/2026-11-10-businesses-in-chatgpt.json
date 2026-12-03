@@ -3,6 +3,12 @@
   "title": "Businesses in ChatGPT",
   "summary": "OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

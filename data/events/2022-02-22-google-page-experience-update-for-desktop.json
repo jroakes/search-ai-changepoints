@@ -3,6 +3,12 @@
   "title": "Google page experience update for desktop",
   "summary": "Google extended page experience signals, including Core Web Vitals, to desktop ranking. The rollout took about 9 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

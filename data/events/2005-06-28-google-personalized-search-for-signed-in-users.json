@@ -1,0 +1,32 @@
+{
+  "id": "2005-06-28-google-personalized-search-for-signed-in-users",
+  "title": "Google personalized search for signed-in users",
+  "summary": "Google began using a signed-in person's search history to adjust their results.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2005-06-28",
+  "end": null,
+  "announced": "2005-06-28",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2005/06/search-gets-personal.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

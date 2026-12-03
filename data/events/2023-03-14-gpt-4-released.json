@@ -3,9 +3,14 @@
   "title": "GPT-4 released",
   "summary": "OpenAI released GPT-4 to ChatGPT Plus subscribers and to developers through a waitlist.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2023-03-14",

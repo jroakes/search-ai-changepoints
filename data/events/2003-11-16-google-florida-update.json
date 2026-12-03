@@ -1,0 +1,32 @@
+{
+  "id": "2003-11-16-google-florida-update",
+  "title": "Google Florida update",
+  "summary": "Google made a large ranking change aimed at keyword-stuffed and low-value commercial pages shortly before the holiday shopping season. It is widely regarded as the first major Google ranking update.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2003-11-16",
+  "end": null,
+  "announced": "2003-11-16",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

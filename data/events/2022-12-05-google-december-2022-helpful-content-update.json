@@ -3,6 +3,12 @@
   "title": "Google December 2022 helpful content update",
   "summary": "Google released the December 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 38 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

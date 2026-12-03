@@ -3,9 +3,14 @@
   "title": "Claude Sonnet 4.5",
   "summary": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2025-09-29",

@@ -3,6 +3,12 @@
   "title": "Ads test begins in ChatGPT",
   "summary": "OpenAI began testing ads in ChatGPT for signed-in adults on the Free and Go plans in the US, labeled as sponsored and shown apart from answers.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

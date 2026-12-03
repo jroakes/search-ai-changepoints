@@ -3,6 +3,12 @@
   "title": "Serving issue in Google Search",
   "summary": "Google reported a problem serving search results that lasted about three days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

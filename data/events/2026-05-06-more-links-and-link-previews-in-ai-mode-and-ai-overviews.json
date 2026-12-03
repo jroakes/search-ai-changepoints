@@ -3,6 +3,12 @@
   "title": "More links and link previews in AI Mode and AI Overviews",
   "summary": "Google began adding more inline links, desktop link previews, suggested next articles and labels for news subscriptions to AI Mode and AI Overviews.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews",
     "google-ai-mode"

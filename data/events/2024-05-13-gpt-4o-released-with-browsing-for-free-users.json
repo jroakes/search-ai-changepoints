@@ -3,9 +3,14 @@
   "title": "GPT-4o released, with browsing for free users",
   "summary": "OpenAI released GPT-4o and gave free ChatGPT users access to it, including answers that browse the web.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2024-05-13",

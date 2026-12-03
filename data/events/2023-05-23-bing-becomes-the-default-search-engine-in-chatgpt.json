@@ -3,6 +3,14 @@
   "title": "Bing becomes the default search engine in ChatGPT",
   "summary": "Microsoft announced that Bing would power web browsing in ChatGPT for paid users, with free users to follow.",
   "company": "Microsoft",
+  "platforms": [
+    "bing",
+    "chatgpt"
+  ],
+  "search_types": [
+    "traditional-search",
+    "ai-assistant"
+  ],
   "products": [
     "bing",
     "chatgpt"

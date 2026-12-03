@@ -3,9 +3,14 @@
   "title": "GPT-4 Turbo with newer knowledge in ChatGPT",
   "summary": "OpenAI announced GPT-4 Turbo with knowledge through April 2023 and combined browsing, image generation and analysis into one GPT-4 model in ChatGPT.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2023-11-06",

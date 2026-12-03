@@ -3,6 +3,12 @@
   "title": "Google link spam update (July 2021)",
   "summary": "Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

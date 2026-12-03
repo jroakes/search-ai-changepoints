@@ -30,6 +30,17 @@ This specification lists where events come from and which pages events may link 
 
 Perplexity's site refuses many automated requests. The update job falls back to ScrapingBee or Firecrawl for those pages when the matching API key is set (see `specs/01-update-process.md`).
 
+## Google update histories
+
+Two human-curated histories are the reference list for Google ranking updates. The update job reads both on every run.
+
+| History | URL |
+|---|---|
+| Moz Google Algorithm Update History | https://moz.com/google-algorithm-change |
+| Search Engine Journal History of Google Algorithm Updates | https://www.searchenginejournal.com/google-algorithm-history/ |
+
+Only updates the history marks as confirmed by Google are added. Each event links Google's own announcement when there is one (Search Central blog, The Keyword, Status Dashboard, Search Central Community, or the official Google Search Liaison and Search Central accounts on X). When Google confirmed an update without publishing anything that can be linked, the event links the history page and uses `evidence: curated`.
+
 ## Lead trackers
 
 These third-party trackers are read only to notice events sooner. Their pages are never linked, their text is never copied, and every event found through them is checked against the vendor's own page before it is accepted.
@@ -49,6 +60,8 @@ The drafting agent runs the searches listed under `observed_scan` in `config/sou
 |---|---|---|
 | Vendor sites | Any event | Google (blog.google, google.com and its subdomains, googleblog.com, gemini.google, ai.google.dev, deepmind.google); Microsoft (microsoft.com, bing.com, windows.com); OpenAI (openai.com); Perplexity (perplexity.ai); Anthropic (anthropic.com, claude.com, claude.ai) |
 | Primary records | Any event, when the document is the record of the change | ietf.org, rfc-editor.org, justice.gov, courtlistener.com, europa.eu |
+| Official Google accounts on X | Any Google event Google announced only there | x.com/searchliaison, x.com/googlesearchc, x.com/googlewmc |
+| Curated Google update histories | Confirmed Google updates with no Google page (`evidence: curated`) | moz.com/google-algorithm-change, searchenginejournal.com/google-algorithm-history |
 | News and research | Observed events only | theinformation.com, reuters.com, apnews.com, bloomberg.com, wsj.com, nytimes.com, ft.com, washingtonpost.com, arxiv.org, acm.org, nature.com |
 | Blocked | Never | Marketing, SEO and analytics companies and their blogs, agencies, newsletters, and social media. The current list is in `config/allowed_sources.yaml`. |
 
@@ -58,9 +71,9 @@ Any domain not listed is rejected by the validator. Add a domain only when it is
 
 The first version of the feed was built from:
 
+- The Moz Google Algorithm Update History (confirmed entries, 2003 onward) as the reference list for Google ranking updates, with Google's own announcement linked wherever Google published one.
 - The Google Search Status Dashboard ranking, indexing and serving history, which begins in February 2022.
-- Google Search Central and Google blog posts for ranking changes before 2022 that Google announced on its own sites (Panda, Penguin, the mobile-friendly update, mobile-first indexing, BERT, the 2021 product reviews, page experience and link spam updates).
 - Vendor blogs, release notes and help center pages for Bing, Copilot, ChatGPT, OpenAI, Perplexity, Claude, Gemini, SGE, AI Overviews and AI Mode from 2019 onward.
 - The Momentic and Evertune trackers, used only as lead lists. Each event was checked against and linked to the vendor's page.
 
-Google core updates from 2018 to 2021 are not in the feed because Google announced them on social media rather than on its own sites, and the Status Dashboard history does not cover them.
+Unconfirmed Google updates (volatility that Google never acknowledged) are not included.

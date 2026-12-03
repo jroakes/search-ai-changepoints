@@ -3,6 +3,12 @@
   "title": "Google Penguin becomes part of the core algorithm",
   "summary": "Google made Penguin run in real time as part of its core ranking systems, so link spam signals update as pages are recrawled instead of in periodic refreshes.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

@@ -3,6 +3,12 @@
   "title": "GPT-5.3 Instant becomes the default ChatGPT model",
   "summary": "OpenAI made GPT-5.3 Instant the default ChatGPT model and said it gives better answers when it searches the web.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

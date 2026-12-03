@@ -3,6 +3,12 @@
   "title": "Google mobile-friendly ranking update",
   "summary": "Google began using whether a page works well on phones as a ranking signal in mobile search results, in all languages worldwide.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

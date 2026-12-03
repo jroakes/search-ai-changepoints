@@ -1,0 +1,32 @@
+{
+  "id": "2010-06-08-google-caffeine-indexing-system",
+  "title": "Google Caffeine indexing system",
+  "summary": "Google finished moving to Caffeine, a new indexing system that Google said returned 50% fresher results.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2010-06-08",
+  "end": null,
+  "announced": "2010-06-08",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2010/06/our-new-search-index-caffeine.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

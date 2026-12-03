@@ -3,6 +3,12 @@
   "title": "Google August 2023 core update",
   "summary": "Google released the August 2023 core update, a broad change to its core ranking systems. The rollout took about 16 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

@@ -3,6 +3,13 @@
   "title": "Preferred Sources come to AI Overviews and AI Mode",
   "summary": "Google began marking links from a person's preferred sources inside AI Overviews and AI Mode and added a Highly Cited label to more article links in search results.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search",
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews",
     "google-ai-mode",

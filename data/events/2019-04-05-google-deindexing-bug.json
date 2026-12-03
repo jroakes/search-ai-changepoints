@@ -1,0 +1,32 @@
+{
+  "id": "2019-04-05-google-deindexing-bug",
+  "title": "Google deindexing bug",
+  "summary": "A Google bug removed a large number of pages from its index for several days before Google restored them.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "outage",
+  "start": "2019-04-05",
+  "end": "2019-04-11",
+  "announced": "2019-04-05",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

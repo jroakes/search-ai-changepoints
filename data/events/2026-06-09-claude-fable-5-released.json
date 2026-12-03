@@ -3,9 +3,14 @@
   "title": "Claude Fable 5 released",
   "summary": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2026-06-09",

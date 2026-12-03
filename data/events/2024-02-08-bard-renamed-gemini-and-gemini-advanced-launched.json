@@ -3,6 +3,12 @@
   "title": "Bard renamed Gemini and Gemini Advanced launched",
   "summary": "Google renamed Bard to Gemini, released Gemini mobile apps and added Gemini Advanced, a paid tier on the Ultra 1.0 model.",
   "company": "Google",
+  "platforms": [
+    "gemini"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "gemini-app"
   ],

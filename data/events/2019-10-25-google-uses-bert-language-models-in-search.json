@@ -3,6 +3,12 @@
   "title": "Google uses BERT language models in Search",
   "summary": "Google began using BERT language models to understand search queries. Google said the change affected about 1 in 10 English searches in the US.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

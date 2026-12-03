@@ -3,6 +3,14 @@
   "title": "Gemini 3.5 Flash becomes the default model in AI Mode",
   "summary": "At Google I/O 2026, Google made Gemini 3.5 Flash the default model in AI Mode for everyone, redesigned the Search box and added follow-up conversations from AI Overviews.",
   "company": "Google",
+  "platforms": [
+    "google",
+    "gemini"
+  ],
+  "search_types": [
+    "ai-search",
+    "ai-assistant"
+  ],
   "products": [
     "google-ai-mode",
     "google-ai-overviews",

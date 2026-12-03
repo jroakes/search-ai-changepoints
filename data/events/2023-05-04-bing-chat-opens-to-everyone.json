@@ -3,8 +3,13 @@
   "title": "Bing Chat opens to everyone",
   "summary": "Microsoft removed the waitlist for Bing Chat and opened it to anyone signed in with a Microsoft account.",
   "company": "Microsoft",
+  "platforms": [
+    "copilot"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "bing",
     "copilot"
   ],
   "category": "availability-expansion",

@@ -1,0 +1,32 @@
+{
+  "id": "2021-12-01-google-december-2021-product-reviews-update",
+  "title": "Google December 2021 product reviews update",
+  "summary": "Google released a second product reviews update that rewards in-depth reviews over thin review content, for English searches.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2021-12-01",
+  "end": "2021-12-21",
+  "announced": "2021-12-01",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2021/12/product-reviews-update-and-your-site",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

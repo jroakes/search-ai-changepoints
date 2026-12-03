@@ -3,6 +3,12 @@
   "title": "More and higher-placed links in AI Mode and AI Overviews",
   "summary": "Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews",
     "google-ai-mode"

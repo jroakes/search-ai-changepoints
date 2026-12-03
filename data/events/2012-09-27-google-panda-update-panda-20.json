@@ -1,0 +1,32 @@
+{
+  "id": "2012-09-27-google-panda-update-panda-20",
+  "title": "Google Panda update (Panda 20)",
+  "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. This was a larger update than the refreshes before it.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-09-27",
+  "end": null,
+  "announced": "2012-09-27",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

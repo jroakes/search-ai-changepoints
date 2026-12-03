@@ -1,0 +1,424 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Search and AI changepoints: developer-api",
+  "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
+  "feed_url": "https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.json",
+  "description": "Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "JR Oakes",
+      "url": "https://github.com/jroakes"
+    }
+  ],
+  "_changepoints": {
+    "about": "Each item's url is the vendor's own announcement. date_published is the start date at 12:00 UTC.",
+    "schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+    "updated": "2026-12-03",
+    "count": 9
+  },
+  "items": [
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-12-claude-fable-5-and-mythos-5-suspended",
+      "url": "https://www.anthropic.com/news/fable-mythos-access",
+      "title": "Claude Fable 5 and Mythos 5 suspended",
+      "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
+      "content_text": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.\n\nDates: 2026-06-12 to 2026-07-01\nPlatforms: claude\nSearch types: ai-assistant, developer-api\nCategory: outage\nProducts: claude, claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/fable-mythos-access",
+      "date_published": "2026-06-12T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "claude",
+        "ai-assistant",
+        "developer-api",
+        "outage"
+      ],
+      "_changepoints": {
+        "id": "2026-06-12-claude-fable-5-and-mythos-5-suspended",
+        "company": "Anthropic",
+        "platforms": [
+          "claude"
+        ],
+        "search_types": [
+          "ai-assistant",
+          "developer-api"
+        ],
+        "products": [
+          "claude",
+          "claude-api"
+        ],
+        "category": "outage",
+        "start": "2026-06-12",
+        "end": "2026-07-01",
+        "announced": "2026-06-12",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://www.anthropic.com/news/fable-mythos-access",
+          "publisher": "Anthropic"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2026-06-01-perplexity-search-as-code",
+      "url": "https://research.perplexity.ai/articles/rethinking-search-as-code-generation",
+      "title": "Perplexity Search as Code",
+      "summary": "Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.",
+      "content_text": "Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.\n\nDates: 2026-06-01\nPlatforms: perplexity\nSearch types: ai-search, developer-api\nCategory: retrieval-change\nProducts: perplexity, perplexity-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://research.perplexity.ai/articles/rethinking-search-as-code-generation",
+      "date_published": "2026-06-01T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "perplexity",
+        "ai-search",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2026-06-01-perplexity-search-as-code",
+        "company": "Perplexity",
+        "platforms": [
+          "perplexity"
+        ],
+        "search_types": [
+          "ai-search",
+          "developer-api"
+        ],
+        "products": [
+          "perplexity",
+          "perplexity-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2026-06-01",
+        "end": null,
+        "announced": "2026-06-01",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://research.perplexity.ai/articles/rethinking-search-as-code-generation",
+          "publisher": "Perplexity"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2026-02-17-claude-api-web-search-filters-results-before-reading-them",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "title": "Claude API web search filters results before reading them",
+      "summary": "Anthropic updated the web search and web fetch tools in its API so Claude can run code that filters search results before they are added to its answer context.",
+      "content_text": "Anthropic updated the web search and web fetch tools in its API so Claude can run code that filters search results before they are added to its answer context.\n\nDates: 2026-02-17\nPlatforms: claude\nSearch types: developer-api\nCategory: retrieval-change\nProducts: claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://platform.claude.com/docs/en/release-notes/overview",
+      "date_published": "2026-02-17T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "claude",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2026-02-17-claude-api-web-search-filters-results-before-reading-them",
+        "company": "Anthropic",
+        "platforms": [
+          "claude"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "claude-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2026-02-17",
+        "end": null,
+        "announced": "2026-02-17",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2025-09-25-perplexity-search-api",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api",
+      "title": "Perplexity Search API",
+      "summary": "Perplexity opened its search index to developers through a Search API that returns ranked web results.",
+      "content_text": "Perplexity opened its search index to developers through a Search API that returns ranked web results.\n\nDates: 2025-09-25\nPlatforms: perplexity\nSearch types: developer-api\nCategory: retrieval-change\nProducts: perplexity-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api",
+      "date_published": "2025-09-25T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "perplexity",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2025-09-25-perplexity-search-api",
+        "company": "Perplexity",
+        "platforms": [
+          "perplexity"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "perplexity-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2025-09-25",
+        "end": null,
+        "announced": "2025-09-25",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api",
+          "publisher": "Perplexity"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2025-08-11-bing-search-apis-retired",
+      "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement",
+      "title": "Bing Search APIs retired",
+      "summary": "Microsoft retired the Bing Search APIs, which many third-party tools and AI products had used to retrieve web results.",
+      "content_text": "Microsoft retired the Bing Search APIs, which many third-party tools and AI products had used to retrieve web results.\n\nDates: 2025-08-11\nPlatforms: bing\nSearch types: developer-api\nCategory: retrieval-change\nProducts: bing-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement",
+      "date_published": "2025-08-11T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "bing",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2025-08-11-bing-search-apis-retired",
+        "company": "Microsoft",
+        "platforms": [
+          "bing"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "bing-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2025-08-11",
+        "end": null,
+        "announced": "2025-05-15",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement",
+          "publisher": "Microsoft"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2025-05-07-web-search-tool-in-the-claude-api",
+      "url": "https://www.anthropic.com/news/web-search-api",
+      "title": "Web search tool in the Claude API",
+      "summary": "Anthropic released a web search tool in its API, letting developer apps ground Claude's answers in live web results with citations.",
+      "content_text": "Anthropic released a web search tool in its API, letting developer apps ground Claude's answers in live web results with citations.\n\nDates: 2025-05-07\nPlatforms: claude\nSearch types: developer-api\nCategory: retrieval-change\nProducts: claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/web-search-api",
+      "date_published": "2025-05-07T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "claude",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2025-05-07-web-search-tool-in-the-claude-api",
+        "company": "Anthropic",
+        "platforms": [
+          "claude"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "claude-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2025-05-07",
+        "end": null,
+        "announced": "2025-05-07",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://www.anthropic.com/news/web-search-api",
+          "publisher": "Anthropic"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2025-03-11-web-search-tool-in-the-openai-api",
+      "url": "https://openai.com/index/new-tools-for-building-agents/",
+      "title": "Web search tool in the OpenAI API",
+      "summary": "OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.",
+      "content_text": "OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.\n\nDates: 2025-03-11\nPlatforms: chatgpt\nSearch types: developer-api\nCategory: retrieval-change\nProducts: openai-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://openai.com/index/new-tools-for-building-agents/",
+      "date_published": "2025-03-11T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "chatgpt",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2025-03-11-web-search-tool-in-the-openai-api",
+        "company": "OpenAI",
+        "platforms": [
+          "chatgpt"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "openai-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2025-03-11",
+        "end": null,
+        "announced": "2025-03-11",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://openai.com/index/new-tools-for-building-agents/",
+          "publisher": "OpenAI"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2025-01-21-perplexity-sonar-api",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api",
+      "title": "Perplexity Sonar API",
+      "summary": "Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.",
+      "content_text": "Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.\n\nDates: 2025-01-21\nPlatforms: perplexity\nSearch types: developer-api\nCategory: retrieval-change\nProducts: perplexity-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api",
+      "date_published": "2025-01-21T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "perplexity",
+        "developer-api",
+        "retrieval-change"
+      ],
+      "_changepoints": {
+        "id": "2025-01-21-perplexity-sonar-api",
+        "company": "Perplexity",
+        "platforms": [
+          "perplexity"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "perplexity-api"
+        ],
+        "category": "retrieval-change",
+        "start": "2025-01-21",
+        "end": null,
+        "announced": "2025-01-21",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api",
+          "publisher": "Perplexity"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2023-03-14-claude-introduced",
+      "url": "https://www.anthropic.com/news/introducing-claude",
+      "title": "Claude introduced",
+      "summary": "Anthropic released Claude and Claude Instant to businesses and developers through its API.",
+      "content_text": "Anthropic released Claude and Claude Instant to businesses and developers through its API.\n\nDates: 2023-03-14\nPlatforms: claude\nSearch types: developer-api\nCategory: model-release\nProducts: claude-api\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://www.anthropic.com/news/introducing-claude",
+      "date_published": "2023-03-14T12:00:00Z",
+      "date_modified": "2026-12-03T12:00:00Z",
+      "tags": [
+        "claude",
+        "developer-api",
+        "model-release"
+      ],
+      "_changepoints": {
+        "id": "2023-03-14-claude-introduced",
+        "company": "Anthropic",
+        "platforms": [
+          "claude"
+        ],
+        "search_types": [
+          "developer-api"
+        ],
+        "products": [
+          "claude-api"
+        ],
+        "category": "model-release",
+        "start": "2023-03-14",
+        "end": null,
+        "announced": "2023-03-14",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://www.anthropic.com/news/introducing-claude",
+          "publisher": "Anthropic"
+        },
+        "additional_sources": [],
+        "added": "2026-12-03",
+        "last_verified": "2026-12-03"
+      }
+    }
+  ]
+}

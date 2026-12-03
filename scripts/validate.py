@@ -20,7 +20,7 @@ import sys
 import jsonschema
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from common import ROOT, classify_domain, fetch, FetchError, load_events, load_yaml  # noqa: E402
+from common import ROOT, classify_domain, derive_filters, fetch, FetchError, load_events, load_yaml  # noqa: E402
 
 SCHEMA = json.loads((ROOT / "schema" / "event.schema.json").read_text())
 VALIDATOR = jsonschema.Draft202012Validator(SCHEMA, format_checker=jsonschema.FormatChecker())
@@ -50,6 +50,10 @@ def check_event(ev: dict, rules: dict, all_events: list[dict], check_links: bool
     if problems:
         return problems
 
+    plats, types = derive_filters(ev["products"])
+    if ev["platforms"] != plats or ev["search_types"] != types:
+        problems.append(f"platforms and search_types must be {plats} and {types} for these products")
+
     path = ev.get("_path")
     if path and path.stem != ev["id"]:
         problems.append(f"file name {path.name} does not match id")
@@ -73,8 +77,13 @@ def check_event(ev: dict, rules: dict, all_events: list[dict], check_links: bool
             problems.append(f"links a domain that is not on the allowed list: {url}")
         elif kind == "observed_only" and ev["evidence"] != "observed":
             problems.append(f"news or research source is allowed only for observed events: {url}")
+        elif kind == "curated" and (ev["evidence"] != "curated" or ev["company"] != "Google"
+                                    or ev["category"] not in ("ranking-update", "outage", "search-feature")):
+            problems.append(f"curated update histories are allowed only for curated Google ranking events: {url}")
     if ev["evidence"] == "announced" and classify_domain(ev["source"]["url"], rules) not in ("official", "primary_record"):
         problems.append("announced events must use the vendor's own page as the main source")
+    if ev["evidence"] == "curated" and classify_domain(ev["source"]["url"], rules) != "curated":
+        problems.append("curated events must link a curated update history listed in allowed_sources.yaml")
 
     for field in ("title", "summary"):
         for pattern, message in STYLE_RULES:

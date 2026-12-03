@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints: chatgpt</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>GPT-6.2 Sol becomes the main chat model for paid plans</title>
+<link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+<description>OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. Free and Go users stayed on GPT-6 Luna.
+
+Dates: 2026-11-23
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes</description>
+<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-23-gpt-6-2-sol-becomes-the-main-chat-model-for-paid-plans</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Businesses in ChatGPT</title>
+<link>https://openai.com/index/introducing-businesses-chatgpt/</link>
+<description>OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.
+
+Dates: 2026-11-10
+Platforms: chatgpt
+Search types: ai-assistant
+Category: search-feature
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-businesses-chatgpt/</description>
+<pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-10-businesses-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>ChatGPT ads expand to 26 more countries</title>
+<link>https://openai.com/index/chatgpt-ads-expands-26-new-countries/</link>
+<description>OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.
+
+Dates: 2026-10-21
+Platforms: chatgpt
+Search types: ai-assistant
+Category: ads
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/chatgpt-ads-expands-26-new-countries/</description>
+<pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-21-chatgpt-ads-expand-to-26-more-countries</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">ads</category>
+</item>
+<item>
+<title>ChatGPT links stop carrying referral tags</title>
+<link>https://help.openai.com/en/articles/12627856-publishers-and-developers-faq</link>
+<description>Links in ChatGPT answers stopped carrying the utm_source=chatgpt.com tag and opened without a referrer, so visits from ChatGPT were counted as direct traffic in analytics tools. The tag returned around October 16. OpenAI did not announce the change; its publisher documentation states that ChatGPT adds the tag.
+
+Dates: 2026-10-08 to 2026-10-16
+Platforms: chatgpt
+Search types: ai-assistant
+Category: measurement
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: observed
+Source: https://help.openai.com/en/articles/12627856-publishers-and-developers-faq</description>
+<pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-08-chatgpt-links-stop-carrying-referral-tags</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">measurement</category>
+</item>
+<item>
+<title>GPT-6 becomes the default in ChatGPT</title>
+<link>https://openai.com/index/gpt-6-for-everyone/</link>
+<description>OpenAI made GPT-6 the default in ChatGPT for everyone, with GPT-6 Sol on paid plans and GPT-6 Luna on Free and Go, and introduced answers that mix text with visual and interactive parts.
+
+Dates: 2026-10-07
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/gpt-6-for-everyone/</description>
+<pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-07-gpt-6-becomes-the-default-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>ChatGPT ads expand to Europe</title>
+<link>https://openai.com/index/chatgpt-ads-expands-across-europe/</link>
+<description>OpenAI expanded ChatGPT ads to 31 European countries for Free and Go users.
+
+Dates: 2026-08-25
+Platforms: chatgpt
+Search types: ai-assistant
+Category: ads
+Products: chatgpt
+Regions: EU
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/chatgpt-ads-expands-across-europe/</description>
+<pubDate>Tue, 25 Aug 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-08-25-chatgpt-ads-expand-to-europe</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">ads</category>
+</item>
+<item>
+<title>GPT-5.6 Luna becomes the default for Free and Go</title>
+<link>https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</link>
+<description>OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.
+
+Dates: 2026-08-06
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</description>
+<pubDate>Thu, 06 Aug 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-08-06-gpt-5-6-luna-becomes-the-default-for-free-and-go</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-5.6 released in three tiers</title>
+<link>https://openai.com/index/gpt-5-6/</link>
+<description>OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.
+
+Dates: 2026-07-09
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-5-6/</description>
+<pubDate>Thu, 09 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-09-gpt-5-6-released-in-three-tiers</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-5.5 Instant becomes the default ChatGPT model</title>
+<link>https://openai.com/index/gpt-5-5-instant/</link>
+<description>OpenAI made GPT-5.5 Instant the default model for all ChatGPT users, replacing GPT-5.3 Instant.
+
+Dates: 2026-05-05
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/gpt-5-5-instant/</description>
+<pubDate>Tue, 05 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-05-gpt-5-5-instant-becomes-the-default-chatgpt-model</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-5.5 released</title>
+<link>https://openai.com/index/introducing-gpt-5-5/</link>
+<description>OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.
+
+Dates: 2026-04-23
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-gpt-5-5/</description>
+<pubDate>Thu, 23 Apr 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-04-23-gpt-5-5-released</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-5.3 Instant becomes the default ChatGPT model</title>
+<link>https://openai.com/index/gpt-5-3-instant/</link>
+<description>OpenAI made GPT-5.3 Instant the default ChatGPT model and said it gives better answers when it searches the web.
+
+Dates: 2026-03-03
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/gpt-5-3-instant/</description>
+<pubDate>Tue, 03 Mar 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-03-03-gpt-5-3-instant-becomes-the-default-chatgpt-model</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Ads test begins in ChatGPT</title>
+<link>https://openai.com/index/our-approach-to-advertising-and-expanding-access/</link>
+<description>OpenAI began testing ads in ChatGPT for signed-in adults on the Free and Go plans in the US, labeled as sponsored and shown apart from answers.
+
+Dates: 2026-02-09
+Platforms: chatgpt
+Search types: ai-assistant
+Category: ads
+Products: chatgpt
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/our-approach-to-advertising-and-expanding-access/</description>
+<pubDate>Mon, 09 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-09-ads-test-begins-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">ads</category>
+</item>
+<item>
+<title>GPT-5.2 in ChatGPT</title>
+<link>https://openai.com/index/introducing-gpt-5-2/</link>
+<description>OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.
+
+Dates: 2025-12-11
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-gpt-5-2/</description>
+<pubDate>Thu, 11 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-11-gpt-5-2-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-5.1 in ChatGPT</title>
+<link>https://openai.com/index/gpt-5-1/</link>
+<description>OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.
+
+Dates: 2025-11-12
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-5-1/</description>
+<pubDate>Wed, 12 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-12-gpt-5-1-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>ChatGPT Atlas browser</title>
+<link>https://openai.com/index/introducing-chatgpt-atlas/</link>
+<description>OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.
+
+Dates: 2025-10-21
+Platforms: chatgpt
+Search types: ai-assistant
+Category: search-feature
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-atlas/</description>
+<pubDate>Tue, 21 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-21-chatgpt-atlas-browser</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Instant Checkout in ChatGPT</title>
+<link>https://openai.com/index/buy-it-in-chatgpt/</link>
+<description>OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.
+
+Dates: 2025-09-29
+Platforms: chatgpt
+Search types: ai-assistant
+Category: search-feature
+Products: chatgpt
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/buy-it-in-chatgpt/</description>
+<pubDate>Mon, 29 Sep 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-09-29-instant-checkout-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Report: ChatGPT uses Google results for some answers</title>
+<link>https://www.theinformation.com/articles/openai-challenging-google-using-search-data</link>
+<description>The Information reported that OpenAI had been using Google search results, obtained through the scraping service SerpApi, to answer some ChatGPT questions about current events such as news and sports. OpenAI did not announce this.
+
+Dates: 2025-08-22
+Platforms: chatgpt
+Search types: ai-assistant
+Category: retrieval-change
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: observed
+Source: https://www.theinformation.com/articles/openai-challenging-google-using-search-data</description>
+<pubDate>Fri, 22 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-22-report-chatgpt-uses-google-results-for-some-answers</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>GPT-5 becomes the default ChatGPT model</title>
+<link>https://openai.com/index/introducing-gpt-5/</link>
+<description>OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.
+
+Dates: 2025-08-07
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-gpt-5/</description>
+<pubDate>Thu, 07 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-07-gpt-5-becomes-the-default-chatgpt-model</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>ChatGPT search quality upgrade</title>
+<link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+<description>OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.
+
+Dates: 2025-06-13
+Platforms: chatgpt
+Search types: ai-assistant
+Category: retrieval-change
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes</description>
+<pubDate>Fri, 13 Jun 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-06-13-chatgpt-search-quality-upgrade</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>OpenAI o3 and o4-mini</title>
+<link>https://openai.com/index/introducing-o3-and-o4-mini/</link>
+<description>OpenAI released o3 and o4-mini, reasoning models that can search the web several times while working on one answer.
+
+Dates: 2025-04-16
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-o3-and-o4-mini/</description>
+<pubDate>Wed, 16 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-16-openai-o3-and-o4-mini</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Web search tool in the OpenAI API</title>
+<link>https://openai.com/index/new-tools-for-building-agents/</link>
+<description>OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.
+
+Dates: 2025-03-11
+Platforms: chatgpt
+Search types: developer-api
+Category: retrieval-change
+Products: openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/new-tools-for-building-agents/</description>
+<pubDate>Tue, 11 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-11-web-search-tool-in-the-openai-api</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">developer-api</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>ChatGPT search available without an account</title>
+<link>https://openai.com/index/introducing-chatgpt-search/</link>
+<description>OpenAI made ChatGPT search available to everyone in supported regions, with no sign-up required.
+
+Dates: 2025-02-05
+Platforms: chatgpt
+Search types: ai-assistant
+Category: availability-expansion
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-search/</description>
+<pubDate>Wed, 05 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-05-chatgpt-search-available-without-an-account</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>ChatGPT search opens to all logged-in users</title>
+<link>https://openai.com/index/introducing-chatgpt-search/</link>
+<description>OpenAI made ChatGPT search available to all logged-in users, including the free plan.
+
+Dates: 2024-12-16
+Platforms: chatgpt
+Search types: ai-assistant
+Category: availability-expansion
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-search/</description>
+<pubDate>Mon, 16 Dec 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-12-16-chatgpt-search-opens-to-all-logged-in-users</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>ChatGPT search launches for paid users</title>
+<link>https://openai.com/index/introducing-chatgpt-search/</link>
+<description>OpenAI added web search to ChatGPT for paid plans, with answers that link to the sources used.
+
+Dates: 2024-10-31
+Platforms: chatgpt
+Search types: ai-assistant
+Category: search-feature
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-search/</description>
+<pubDate>Thu, 31 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-31-chatgpt-search-launches-for-paid-users</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>OpenAI o1-preview reasoning model</title>
+<link>https://openai.com/index/learning-to-reason-with-llms/</link>
+<description>OpenAI released o1-preview and o1-mini, its first models that reason before answering, to paid ChatGPT users.
+
+Dates: 2024-09-12
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/learning-to-reason-with-llms/</description>
+<pubDate>Thu, 12 Sep 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-09-12-openai-o1-preview-reasoning-model</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>SearchGPT prototype</title>
+<link>https://openai.com/index/searchgpt-prototype/</link>
+<description>OpenAI opened a waitlist for SearchGPT, a prototype search product with cited answers, and described the OAI-SearchBot crawler.
+
+Dates: 2024-07-25
+Platforms: chatgpt
+Search types: ai-assistant
+Category: search-feature
+Products: chatgpt
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/searchgpt-prototype/</description>
+<pubDate>Thu, 25 Jul 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-07-25-searchgpt-prototype</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>GPT-4o mini replaces GPT-3.5 in ChatGPT</title>
+<link>https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/</link>
+<description>OpenAI released GPT-4o mini and made it the model for free users in place of GPT-3.5.
+
+Dates: 2024-07-18
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/</description>
+<pubDate>Thu, 18 Jul 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-07-18-gpt-4o-mini-replaces-gpt-3-5-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-4o released, with browsing for free users</title>
+<link>https://openai.com/index/hello-gpt-4o/</link>
+<description>OpenAI released GPT-4o and gave free ChatGPT users access to it, including answers that browse the web.
+
+Dates: 2024-05-13
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/hello-gpt-4o/</description>
+<pubDate>Mon, 13 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-13-gpt-4o-released-with-browsing-for-free-users</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>GPT-4 Turbo with newer knowledge in ChatGPT</title>
+<link>https://openai.com/index/new-models-and-developer-products-announced-at-devday/</link>
+<description>OpenAI announced GPT-4 Turbo with knowledge through April 2023 and combined browsing, image generation and analysis into one GPT-4 model in ChatGPT.
+
+Dates: 2023-11-06
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/new-models-and-developer-products-announced-at-devday/</description>
+<pubDate>Mon, 06 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-06-gpt-4-turbo-with-newer-knowledge-in-chatgpt</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Bing becomes the default search engine in ChatGPT</title>
+<link>https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/</link>
+<description>Microsoft announced that Bing would power web browsing in ChatGPT for paid users, with free users to follow.
+
+Dates: 2023-05-23
+Platforms: bing, chatgpt
+Search types: traditional-search, ai-assistant
+Category: retrieval-change
+Products: bing, chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/</description>
+<pubDate>Tue, 23 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-23-bing-becomes-the-default-search-engine-in-chatgpt</guid>
+<category domain="platform">bing</category>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">traditional-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>ChatGPT plugins and web browsing alpha</title>
+<link>https://openai.com/index/chatgpt-plugins/</link>
+<description>OpenAI added plugins to ChatGPT, including a browsing plugin that searched the web through the Bing API, for a small group of users.
+
+Dates: 2023-03-23
+Platforms: chatgpt
+Search types: ai-assistant
+Category: retrieval-change
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/chatgpt-plugins/</description>
+<pubDate>Thu, 23 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-23-chatgpt-plugins-and-web-browsing-alpha</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>GPT-4 released</title>
+<link>https://openai.com/index/gpt-4-research/</link>
+<description>OpenAI released GPT-4 to ChatGPT Plus subscribers and to developers through a waitlist.
+
+Dates: 2023-03-14
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-4-research/</description>
+<pubDate>Tue, 14 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-14-gpt-4-released</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>ChatGPT launches</title>
+<link>https://openai.com/index/chatgpt/</link>
+<description>OpenAI released ChatGPT as a free research preview.
+
+Dates: 2022-11-30
+Platforms: chatgpt
+Search types: ai-assistant
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/chatgpt/</description>
+<pubDate>Wed, 30 Nov 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-11-30-chatgpt-launches</guid>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+</channel>
+</rss>

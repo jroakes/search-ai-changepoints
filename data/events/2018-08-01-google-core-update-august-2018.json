@@ -1,0 +1,32 @@
+{
+  "id": "2018-08-01-google-core-update-august-2018",
+  "title": "Google core update (August 2018)",
+  "summary": "Google released a broad core update to its ranking systems. Health and finance sites saw some of the largest changes.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2018-08-01",
+  "end": null,
+  "announced": "2018-08-01",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://x.com/searchliaison/status/1024691872025833472",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

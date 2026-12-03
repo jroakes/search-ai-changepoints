@@ -3,9 +3,14 @@
   "title": "Gemini 4 Argon generally available",
   "summary": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.",
   "company": "Google",
+  "platforms": [
+    "gemini"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "gemini-app",
-    "gemini-api"
+    "gemini-app"
   ],
   "category": "model-release",
   "start": "2026-10-13",

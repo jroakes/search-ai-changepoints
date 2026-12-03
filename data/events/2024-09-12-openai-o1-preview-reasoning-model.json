@@ -3,9 +3,14 @@
   "title": "OpenAI o1-preview reasoning model",
   "summary": "OpenAI released o1-preview and o1-mini, its first models that reason before answering, to paid ChatGPT users.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2024-09-12",

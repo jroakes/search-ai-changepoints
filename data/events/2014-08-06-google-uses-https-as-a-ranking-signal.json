@@ -1,0 +1,32 @@
+{
+  "id": "2014-08-06-google-uses-https-as-a-ranking-signal",
+  "title": "Google uses HTTPS as a ranking signal",
+  "summary": "Google began using HTTPS as a light ranking signal. Google said it affected fewer than 1% of queries at launch.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2014-08-06",
+  "end": null,
+  "announced": "2014-08-06",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

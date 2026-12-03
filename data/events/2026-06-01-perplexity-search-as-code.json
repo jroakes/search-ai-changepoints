@@ -3,6 +3,13 @@
   "title": "Perplexity Search as Code",
   "summary": "Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search",
+    "developer-api"
+  ],
   "products": [
     "perplexity",
     "perplexity-api"

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints: copilot</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-copilot.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>GPT-5 in Copilot</title>
+<link>https://news.microsoft.com/source/features/ai/openai-gpt-5/</link>
+<description>Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.
+
+Dates: 2025-08-07
+Platforms: copilot
+Search types: ai-assistant
+Category: model-release
+Products: copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://news.microsoft.com/source/features/ai/openai-gpt-5/</description>
+<pubDate>Thu, 07 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-07-gpt-5-in-copilot</guid>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Copilot Search in Bing</title>
+<link>https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</link>
+<description>Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.
+
+Dates: 2025-04-04
+Platforms: bing, copilot
+Search types: ai-search, ai-assistant
+Category: search-feature
+Products: bing-ai-search, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</description>
+<pubDate>Fri, 04 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-04-copilot-search-in-bing</guid>
+<category domain="platform">bing</category>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Bing Chat renamed Copilot</title>
+<link>https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/</link>
+<description>Microsoft renamed Bing Chat and Bing Chat Enterprise to Copilot, with its own site at copilot.microsoft.com.
+
+Dates: 2023-11-15
+Platforms: copilot
+Search types: ai-assistant
+Category: measurement
+Products: copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/</description>
+<pubDate>Wed, 15 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-15-bing-chat-renamed-copilot</guid>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">measurement</category>
+</item>
+<item>
+<title>Bing Chat opens to everyone</title>
+<link>https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/</link>
+<description>Microsoft removed the waitlist for Bing Chat and opened it to anyone signed in with a Microsoft account.
+
+Dates: 2023-05-04
+Platforms: copilot
+Search types: ai-assistant
+Category: availability-expansion
+Products: copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/</description>
+<pubDate>Thu, 04 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-04-bing-chat-opens-to-everyone</guid>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>New Bing with AI chat answers</title>
+<link>https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/</link>
+<description>Microsoft announced a new Bing with chat answers built on an OpenAI model and opened a limited preview with a waitlist.
+
+Dates: 2023-02-07
+Platforms: bing, copilot
+Search types: ai-search, ai-assistant
+Category: search-feature
+Products: bing-ai-search, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/</description>
+<pubDate>Tue, 07 Feb 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-02-07-new-bing-with-ai-chat-answers</guid>
+<category domain="platform">bing</category>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+</channel>
+</rss>

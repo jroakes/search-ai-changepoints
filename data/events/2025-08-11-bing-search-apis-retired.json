@@ -3,8 +3,14 @@
   "title": "Bing Search APIs retired",
   "summary": "Microsoft retired the Bing Search APIs, which many third-party tools and AI products had used to retrieve web results.",
   "company": "Microsoft",
-  "products": [
+  "platforms": [
     "bing"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
+  "products": [
+    "bing-api"
   ],
   "category": "retrieval-change",
   "start": "2025-08-11",

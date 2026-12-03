@@ -3,6 +3,12 @@
   "title": "Gemini 3 Flash becomes the default model in AI Mode",
   "summary": "Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-mode"
   ],

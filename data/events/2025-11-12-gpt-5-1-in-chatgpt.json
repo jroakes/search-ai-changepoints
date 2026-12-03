@@ -3,6 +3,12 @@
   "title": "GPT-5.1 in ChatGPT",
   "summary": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

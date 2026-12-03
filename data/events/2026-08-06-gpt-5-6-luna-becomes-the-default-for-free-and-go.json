@@ -3,6 +3,12 @@
   "title": "GPT-5.6 Luna becomes the default for Free and Go",
   "summary": "OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

@@ -3,6 +3,12 @@
   "title": "Google News indexing issue",
   "summary": "Google reported a problem indexing content for Google News that lasted more than three weeks.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

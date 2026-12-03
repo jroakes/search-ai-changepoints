@@ -1,0 +1,32 @@
+{
+  "id": "2012-10-09-google-page-layout-algorithm-refresh",
+  "title": "Google page layout algorithm refresh",
+  "summary": "Google refreshed the page layout algorithm that lowers rankings for pages with too many ads above the fold.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-10-09",
+  "end": null,
+  "announced": "2012-10-09",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2019-06-06-google-site-diversity-update",
+  "title": "Google site diversity update",
+  "summary": "Google changed results so that one site usually shows no more than two results in the top listings for a query.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2019-06-06",
+  "end": null,
+  "announced": "2019-06-06",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

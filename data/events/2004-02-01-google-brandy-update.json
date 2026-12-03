@@ -1,0 +1,32 @@
+{
+  "id": "2004-02-01-google-brandy-update",
+  "title": "Google Brandy update",
+  "summary": "Google expanded its index and changed how it weighs anchor text and the relevance of linking pages.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2004-02-01",
+  "end": null,
+  "announced": "2004-02-01",
+  "date_precision": "month",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

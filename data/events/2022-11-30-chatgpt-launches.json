@@ -3,6 +3,12 @@
   "title": "ChatGPT launches",
   "summary": "OpenAI released ChatGPT as a free research preview.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

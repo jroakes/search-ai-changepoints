@@ -3,6 +3,12 @@
   "title": "ChatGPT search launches for paid users",
   "summary": "OpenAI added web search to ChatGPT for paid plans, with answers that link to the sources used.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

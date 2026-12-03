@@ -1,0 +1,32 @@
+{
+  "id": "2017-01-10-google-intrusive-interstitials-signal",
+  "title": "Google intrusive interstitials signal",
+  "summary": "Google began lowering mobile rankings for pages that show intrusive pop-ups or interstitials when a visitor arrives from search.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2017-01-10",
+  "end": null,
+  "announced": "2016-08-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

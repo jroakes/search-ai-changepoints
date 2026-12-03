@@ -3,6 +3,13 @@
   "title": "Favorites replaces Preferred Sources and Discover follows",
   "summary": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search",
+    "ai-search"
+  ],
   "products": [
     "google-search",
     "google-discover",

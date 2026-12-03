@@ -1,0 +1,32 @@
+{
+  "id": "2013-07-18-google-panda-update-softens-earlier-demotions",
+  "title": "Google Panda update softens earlier demotions",
+  "summary": "Google released a Panda update that relaxed some earlier demotions, and some sites recovered traffic.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2013-07-18",
+  "end": null,
+  "announced": "2013-07-18",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

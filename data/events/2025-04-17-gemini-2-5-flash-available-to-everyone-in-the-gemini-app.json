@@ -3,9 +3,14 @@
   "title": "Gemini 2.5 Flash available to everyone in the Gemini app",
   "summary": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.",
   "company": "Google",
+  "platforms": [
+    "gemini"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "gemini-app",
-    "gemini-api"
+    "gemini-app"
   ],
   "category": "model-release",
   "start": "2025-04-17",

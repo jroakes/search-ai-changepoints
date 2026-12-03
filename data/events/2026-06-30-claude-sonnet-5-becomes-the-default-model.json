@@ -3,9 +3,14 @@
   "title": "Claude Sonnet 5 becomes the default model",
   "summary": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2026-06-30",

@@ -3,6 +3,12 @@
   "title": "AI Mode adds more than 35 languages and 40 countries",
   "summary": "Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-mode"
   ],

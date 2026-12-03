@@ -3,6 +3,12 @@
   "title": "New Sonar becomes Perplexity's default model",
   "summary": "Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

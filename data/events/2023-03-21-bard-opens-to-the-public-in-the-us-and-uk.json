@@ -3,6 +3,12 @@
   "title": "Bard opens to the public in the US and UK",
   "summary": "Google opened Bard, its chat assistant, to adults in the US and UK through a waitlist.",
   "company": "Google",
+  "platforms": [
+    "gemini"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "gemini-app"
   ],

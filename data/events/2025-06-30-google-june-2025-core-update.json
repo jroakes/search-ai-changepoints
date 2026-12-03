@@ -3,6 +3,12 @@
   "title": "Google June 2025 core update",
   "summary": "Google released the June 2025 core update, a broad change to its core ranking systems. The rollout took about 17 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

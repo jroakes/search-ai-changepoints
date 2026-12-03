@@ -3,6 +3,12 @@
   "title": "Google December 2024 core update",
   "summary": "Google released the December 2024 core update, a broad change to its core ranking systems. The rollout took about 6 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

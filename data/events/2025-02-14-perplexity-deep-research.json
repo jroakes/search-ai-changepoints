@@ -3,6 +3,12 @@
   "title": "Perplexity Deep Research",
   "summary": "Perplexity launched Deep Research, a free mode that runs many searches, reads the sources and writes a report.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

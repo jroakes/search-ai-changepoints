@@ -3,6 +3,12 @@
   "title": "Google supports a robots.txt rule for opting out of AI training",
   "summary": "Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

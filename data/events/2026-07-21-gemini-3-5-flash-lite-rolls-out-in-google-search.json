@@ -3,8 +3,16 @@
   "title": "Gemini 3.5 Flash-Lite rolls out in Google Search",
   "summary": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.",
   "company": "Google",
+  "platforms": [
+    "google",
+    "gemini"
+  ],
+  "search_types": [
+    "ai-search",
+    "ai-assistant"
+  ],
   "products": [
-    "google-search",
+    "google-ai-mode",
     "gemini-app"
   ],
   "category": "model-release",

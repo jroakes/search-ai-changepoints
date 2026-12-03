@@ -3,6 +3,12 @@
   "title": "SGE opt-in test expands to more than 120 countries",
   "summary": "Google expanded the Search Generative Experience test in Search Labs to more than 120 countries and territories and added four languages.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-sge"
   ],

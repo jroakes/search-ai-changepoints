@@ -3,6 +3,12 @@
   "title": "Perplexity Check Sources and sources panel",
   "summary": "Perplexity added Check Sources, which checks an answer's claims against the cited pages, and a side panel that lists an answer's sources.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

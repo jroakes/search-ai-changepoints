@@ -3,8 +3,16 @@
   "title": "Copilot Search in Bing",
   "summary": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.",
   "company": "Microsoft",
-  "products": [
+  "platforms": [
     "bing",
+    "copilot"
+  ],
+  "search_types": [
+    "ai-search",
+    "ai-assistant"
+  ],
+  "products": [
+    "bing-ai-search",
     "copilot"
   ],
   "category": "search-feature",

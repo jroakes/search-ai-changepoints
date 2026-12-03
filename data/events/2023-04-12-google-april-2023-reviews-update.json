@@ -3,6 +3,12 @@
   "title": "Google April 2023 reviews update",
   "summary": "Google released the April 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 13 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

@@ -3,9 +3,14 @@
   "title": "Claude Opus 5",
   "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2026-07-24",

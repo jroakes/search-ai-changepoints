@@ -3,9 +3,14 @@
   "title": "Claude 2 and the claude.ai public beta",
   "summary": "Anthropic released Claude 2 and opened claude.ai to the public in the US and UK.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2023-07-11",

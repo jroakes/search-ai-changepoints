@@ -1,0 +1,3319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints: google</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Favorites replaces Preferred Sources and Discover follows</title>
+<link>https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</link>
+<description>Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.
+
+Dates: 2026-12-01
+Platforms: google
+Search types: traditional-search, ai-search
+Category: search-feature
+Products: google-search, google-discover, google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</description>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-12-01-favorites-replaces-preferred-sources-and-discover-follows</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Gemini 4 Hydrogen becomes the model behind AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</link>
+<description>Google released Gemini 4 Hydrogen in Google Search, the Gemini app and the Gemini API. Google said the Search upgrade runs simultaneous queries across subtopics and returns more visual answers.
+
+Dates: 2026-11-12
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: google-ai-mode, gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</description>
+<pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-12-gemini-4-hydrogen-becomes-the-model-behind-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Google November 2026 core update</title>
+<link>https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc</link>
+<description>Google released the November 2026 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2026-11-10 to 2026-11-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc</description>
+<pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-10-google-november-2026-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google supports a robots.txt rule for opting out of AI training</title>
+<link>https://developers.google.com/search/blog/2026/10/ai-training-control</link>
+<description>Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.
+
+Dates: 2026-10-30
+Platforms: google
+Search types: traditional-search
+Category: publisher-controls
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2026/10/ai-training-control</description>
+<pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-30-google-supports-a-robots-txt-rule-for-opting-out-of-ai-train</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">publisher-controls</category>
+</item>
+<item>
+<title>Ads in AI Mode expand to ten more countries</title>
+<link>https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</link>
+<description>Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.
+
+Dates: 2026-10-28
+Platforms: google
+Search types: ai-search
+Category: ads
+Products: google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</description>
+<pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-28-ads-in-ai-mode-expand-to-ten-more-countries</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">ads</category>
+</item>
+<item>
+<title>More and higher-placed links in AI Mode and AI Overviews</title>
+<link>https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/</link>
+<description>Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.
+
+Dates: 2026-10-15
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/</description>
+<pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-15-more-and-higher-placed-links-in-ai-mode-and-ai-overviews</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google September 2026 spam update</title>
+<link>https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu</link>
+<description>Google released the September 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 14 days.
+
+Dates: 2026-09-24 to 2026-10-08
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu</description>
+<pubDate>Thu, 24 Sep 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-09-24-google-september-2026-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google August 2026 spam update</title>
+<link>https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE</link>
+<description>Google released the August 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 3 days.
+
+Dates: 2026-08-18 to 2026-08-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE</description>
+<pubDate>Tue, 18 Aug 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-08-18-google-august-2026-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Gemini 3.5 Flash-Lite rolls out in Google Search</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</link>
+<description>Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.
+
+Dates: 2026-07-21
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: google-ai-mode, gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</description>
+<pubDate>Tue, 21 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-21-gemini-3-5-flash-lite-rolls-out-in-google-search</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Google June 2026 spam update</title>
+<link>https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ</link>
+<description>Google released the June 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.
+
+Dates: 2026-06-24 to 2026-06-26
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ</description>
+<pubDate>Wed, 24 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-24-google-june-2026-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Search Console control to opt out of generative AI features</title>
+<link>https://blog.google/products-and-platforms/products/search/new-controls-website-owners/</link>
+<description>Google began testing a Search Console setting that lets site owners keep their content out of AI Overviews and AI Mode, and added generative AI performance reports to Search Console.
+
+Dates: 2026-06-03
+Platforms: google
+Search types: ai-search
+Category: publisher-controls
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/new-controls-website-owners/</description>
+<pubDate>Wed, 03 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-03-search-console-control-to-opt-out-of-generative-ai-features</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">publisher-controls</category>
+</item>
+<item>
+<title>Preferred Sources come to AI Overviews and AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/original-high-quality-content-search/</link>
+<description>Google began marking links from a person's preferred sources inside AI Overviews and AI Mode and added a Highly Cited label to more article links in search results.
+
+Dates: 2026-05-27
+Platforms: google
+Search types: traditional-search, ai-search
+Category: search-feature
+Products: google-ai-overviews, google-ai-mode, google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/original-high-quality-content-search/</description>
+<pubDate>Wed, 27 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-27-preferred-sources-come-to-ai-overviews-and-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google May 2026 core update</title>
+<link>https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE</link>
+<description>Google released the May 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.
+
+Dates: 2026-05-21 to 2026-06-02
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE</description>
+<pubDate>Thu, 21 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-21-google-may-2026-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Gemini 3.5 Flash becomes the default model in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/search-io-2026/</link>
+<description>At Google I/O 2026, Google made Gemini 3.5 Flash the default model in AI Mode for everyone, redesigned the Search box and added follow-up conversations from AI Overviews.
+
+Dates: 2026-05-19
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: google-ai-mode, google-ai-overviews, gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/search-io-2026/</description>
+<pubDate>Tue, 19 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-19-gemini-3-5-flash-becomes-the-default-model-in-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>More links and link previews in AI Mode and AI Overviews</title>
+<link>https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search/</link>
+<description>Google began adding more inline links, desktop link previews, suggested next articles and labels for news subscriptions to AI Mode and AI Overviews.
+
+Dates: 2026-05-06
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search/</description>
+<pubDate>Wed, 06 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-06-more-links-and-link-previews-in-ai-mode-and-ai-overviews</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google March 2026 core update</title>
+<link>https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y</link>
+<description>Google released the March 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.
+
+Dates: 2026-03-27 to 2026-04-08
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y</description>
+<pubDate>Fri, 27 Mar 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-03-27-google-march-2026-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google March 2026 spam update</title>
+<link>https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD</link>
+<description>Google released the March 2026 spam update, which improves how its systems detect and demote spam.
+
+Dates: 2026-03-24 to 2026-03-25
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD</description>
+<pubDate>Tue, 24 Mar 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-03-24-google-march-2026-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google February 2026 Discover update</title>
+<link>https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</link>
+<description>Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.
+
+Dates: 2026-02-05 to 2026-02-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-discover
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</description>
+<pubDate>Thu, 05 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-05-google-february-2026-discover-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Gemini 3 becomes the default model for AI Overviews</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/</link>
+<description>Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.
+
+Dates: 2026-01-27
+Platforms: google
+Search types: ai-search
+Category: model-release
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/</description>
+<pubDate>Tue, 27 Jan 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-01-27-gemini-3-becomes-the-default-model-for-ai-overviews</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 3 Flash becomes the default model in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
+<description>Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.
+
+Dates: 2025-12-17
+Platforms: google
+Search types: ai-search
+Category: model-release
+Products: google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</description>
+<pubDate>Wed, 17 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-model-in-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Google December 2025 core update</title>
+<link>https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv</link>
+<description>Google released the December 2025 core update, a broad change to its core ranking systems. The rollout took about 18 days.
+
+Dates: 2025-12-11 to 2025-12-29
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv</description>
+<pubDate>Thu, 11 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-11-google-december-2025-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Gemini 3 Pro in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/</link>
+<description>Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.
+
+Dates: 2025-11-18
+Platforms: google
+Search types: ai-search
+Category: model-release
+Products: google-ai-mode
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/</description>
+<pubDate>Tue, 18 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-18-gemini-3-pro-in-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>AI Mode adds more than 35 languages and 40 countries</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/</link>
+<description>Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.
+
+Dates: 2025-10-07
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/</description>
+<pubDate>Tue, 07 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-07-ai-mode-adds-more-than-35-languages-and-40-countries</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Serving issue in Google Search</title>
+<link>https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w</link>
+<description>Google reported a problem serving search results that lasted about three days.
+
+Dates: 2025-10-03 to 2025-10-06
+Platforms: google
+Search types: traditional-search
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w</description>
+<pubDate>Fri, 03 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-03-serving-issue-in-google-search</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">outage</category>
+</item>
+<item>
+<title>Google August 2025 spam update</title>
+<link>https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt</link>
+<description>Google released the August 2025 spam update, which improves how its systems detect and demote spam. The rollout took about 27 days.
+
+Dates: 2025-08-26 to 2025-09-22
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt</description>
+<pubDate>Tue, 26 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-26-google-august-2025-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>AI Mode expands to more than 180 countries in English</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/</link>
+<description>Google opened AI Mode in English in more than 180 new countries and territories.
+
+Dates: 2025-08-21
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/</description>
+<pubDate>Thu, 21 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-21-ai-mode-expands-to-more-than-180-countries-in-english</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>AI Mode launches in the UK</title>
+<link>https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/</link>
+<description>Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.
+
+Dates: 2025-07-28
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-ai-mode
+Regions: UK
+Impact: medium
+Evidence: announced
+Source: https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/</description>
+<pubDate>Mon, 28 Jul 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-07-28-ai-mode-launches-in-the-uk</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Google June 2025 core update</title>
+<link>https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT</link>
+<description>Google released the June 2025 core update, a broad change to its core ranking systems. The rollout took about 17 days.
+
+Dates: 2025-06-30 to 2025-07-17
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT</description>
+<pubDate>Mon, 30 Jun 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-06-30-google-june-2025-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Ads in AI Overviews on desktop and ads tests in AI Mode</title>
+<link>https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/</link>
+<description>Google expanded Search and Shopping ads inside AI Overviews to desktop in the US and began testing ads in AI Mode.
+
+Dates: 2025-05-21
+Platforms: google
+Search types: ai-search
+Category: ads
+Products: google-ai-overviews, google-ai-mode
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/</description>
+<pubDate>Wed, 21 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-21-ads-in-ai-overviews-on-desktop-and-ads-tests-in-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">ads</category>
+</item>
+<item>
+<title>AI Overviews expand to more than 200 countries and 40 languages</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/</link>
+<description>Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.
+
+Dates: 2025-05-20
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-ai-overviews
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/</description>
+<pubDate>Tue, 20 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-20-ai-overviews-expand-to-more-than-200-countries-and-40-langua</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>AI Mode opens to everyone in the US</title>
+<link>https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/</link>
+<description>Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.
+
+Dates: 2025-05-20
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-ai-mode, google-ai-overviews
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/</description>
+<pubDate>Tue, 20 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-20-ai-mode-opens-to-everyone-in-the-us</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google March 2025 core update</title>
+<link>https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx</link>
+<description>Google released the March 2025 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2025-03-13 to 2025-03-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx</description>
+<pubDate>Thu, 13 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-13-google-march-2025-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>AI Overviews move to Gemini 2.0 and AI Mode testing begins</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-search/</link>
+<description>Google moved US AI Overviews to a Gemini 2.0 model, showed them to signed-out users and teens, and began testing AI Mode in Search Labs.
+
+Dates: 2025-03-05
+Platforms: google
+Search types: ai-search
+Category: model-release
+Products: google-ai-overviews, google-ai-mode
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-search/</description>
+<pubDate>Wed, 05 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-05-ai-overviews-move-to-gemini-2-0-and-ai-mode-testing-begins</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Google December 2024 spam update</title>
+<link>https://status.search.google.com/incidents/UUq2WSouY7PhSm8zvtD1</link>
+<description>Google released the December 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.
+
+Dates: 2024-12-19 to 2024-12-26
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/UUq2WSouY7PhSm8zvtD1</description>
+<pubDate>Thu, 19 Dec 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-12-19-google-december-2024-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google December 2024 core update</title>
+<link>https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA</link>
+<description>Google released the December 2024 core update, a broad change to its core ranking systems. The rollout took about 6 days.
+
+Dates: 2024-12-12 to 2024-12-18
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA</description>
+<pubDate>Thu, 12 Dec 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-12-12-google-december-2024-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google widens its site reputation abuse policy</title>
+<link>https://developers.google.com/search/blog/2024/11/site-reputation-abuse</link>
+<description>Google updated its site reputation abuse policy to cover third-party content on a site even when the site owner is involved in producing it.
+
+Dates: 2024-11-19
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2024/11/site-reputation-abuse</description>
+<pubDate>Tue, 19 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-19-google-widens-its-site-reputation-abuse-policy</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google November 2024 core update</title>
+<link>https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3</link>
+<description>Google released the November 2024 core update, a broad change to its core ranking systems. The rollout took about 24 days.
+
+Dates: 2024-11-11 to 2024-12-05
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3</description>
+<pubDate>Mon, 11 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-11-google-november-2024-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>AI Overviews expand to more than 100 countries</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/</link>
+<description>Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.
+
+Dates: 2024-10-28
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-ai-overviews
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/</description>
+<pubDate>Mon, 28 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-28-ai-overviews-expand-to-more-than-100-countries</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Ranking issue in Google Search</title>
+<link>https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S</link>
+<description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
+
+Dates: 2024-08-15 to 2024-08-19
+Platforms: google
+Search types: traditional-search
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S</description>
+<pubDate>Thu, 15 Aug 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-08-15-ranking-issue-in-google-search</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">outage</category>
+</item>
+<item>
+<title>Google August 2024 core update</title>
+<link>https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy</link>
+<description>Google released the August 2024 core update, a broad change to its core ranking systems. The rollout took about 19 days.
+
+Dates: 2024-08-15 to 2024-09-03
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy</description>
+<pubDate>Thu, 15 Aug 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-08-15-google-august-2024-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>AI Overviews expand to six more countries with new link display</title>
+<link>https://blog.google/products/search/new-ways-to-connect-to-the-web-with-ai-overviews/</link>
+<description>Google brought AI Overviews to the UK, India, Japan, Indonesia, Mexico and Brazil and added a right-hand link display on desktop in all launched countries.
+
+Dates: 2024-08-15
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-ai-overviews
+Regions: UK, IN, JP, ID, MX, BR
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/search/new-ways-to-connect-to-the-web-with-ai-overviews/</description>
+<pubDate>Thu, 15 Aug 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-08-15-ai-overviews-expand-to-six-more-countries-with-new-link-disp</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Google ends continuous scroll on desktop search results</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google stopped loading more results automatically as people scroll on desktop and returned to numbered result pages, which reduced impressions recorded for results beyond the first page.
+
+Dates: 2024-06-25
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 25 Jun 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-06-25-google-ends-continuous-scroll-on-desktop</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google June 2024 spam update</title>
+<link>https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD</link>
+<description>Google released the June 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.
+
+Dates: 2024-06-20 to 2024-06-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD</description>
+<pubDate>Thu, 20 Jun 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-06-20-google-june-2024-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google narrows when AI Overviews appear</title>
+<link>https://blog.google/products/search/ai-overviews-update-may-2024/</link>
+<description>After widely shared errors, Google said it had limited AI Overviews for nonsensical queries, satire and humor content and some health queries, and reduced its use of user-generated content in answers.
+
+Dates: 2024-05-30
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-ai-overviews
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/search/ai-overviews-update-may-2024/</description>
+<pubDate>Thu, 30 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-30-google-narrows-when-ai-overviews-appear</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>AI Overviews launch for everyone in the US</title>
+<link>https://blog.google/products/search/generative-ai-google-search-may-2024/</link>
+<description>Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.
+
+Dates: 2024-05-14
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-ai-overviews
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/search/generative-ai-google-search-may-2024/</description>
+<pubDate>Tue, 14 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-14-ai-overviews-launch-for-everyone-in-the-us</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google begins enforcing its site reputation abuse policy</title>
+<link>https://developers.google.com/search/blog/2024/03/core-update-spam-policies</link>
+<description>Google began taking action against third-party content published on established sites to benefit from their ranking signals, under a spam policy it announced in March 2024.
+
+Dates: 2024-05-06
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2024/03/core-update-spam-policies</description>
+<pubDate>Mon, 06 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-06-google-begins-enforcing-site-reputation-abuse-policy</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google March 2024 spam update</title>
+<link>https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE</link>
+<description>Google released the March 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 15 days.
+
+Dates: 2024-03-05 to 2024-03-20
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE</description>
+<pubDate>Tue, 05 Mar 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-03-05-google-march-2024-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google March 2024 core update</title>
+<link>https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</link>
+<description>Google released the March 2024 core update, a broad change to its core ranking systems. The rollout took about 45 days.
+
+Dates: 2024-03-05 to 2024-04-19
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</description>
+<pubDate>Tue, 05 Mar 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-03-05-google-march-2024-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Indexing issue in Google Search</title>
+<link>https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm</link>
+<description>Google reported a problem indexing new content in Google Search that lasted about a week.
+
+Dates: 2024-01-31 to 2024-02-08
+Platforms: google
+Search types: traditional-search
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm</description>
+<pubDate>Wed, 31 Jan 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-01-31-indexing-issue-in-google-search</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">outage</category>
+</item>
+<item>
+<title>SGE opt-in test expands to more than 120 countries</title>
+<link>https://blog.google/products/search/google-search-generative-ai-international-expansion/</link>
+<description>Google expanded the Search Generative Experience test in Search Labs to more than 120 countries and territories and added four languages.
+
+Dates: 2023-11-08
+Platforms: google
+Search types: ai-search
+Category: availability-expansion
+Products: google-sge
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/search/google-search-generative-ai-international-expansion/</description>
+<pubDate>Wed, 08 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-08-sge-opt-in-test-expands-to-more-than-120-countries</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Google November 2023 reviews update</title>
+<link>https://status.search.google.com/incidents/VqRTcmyQCwfpuYeaVNfn</link>
+<description>Google released the November 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 29 days.
+
+Dates: 2023-11-08 to 2023-12-07
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/VqRTcmyQCwfpuYeaVNfn</description>
+<pubDate>Wed, 08 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-08-google-november-2023-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google November 2023 core update</title>
+<link>https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk</link>
+<description>Google released the November 2023 core update, a broad change to its core ranking systems. The rollout took about 26 days.
+
+Dates: 2023-11-02 to 2023-11-28
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk</description>
+<pubDate>Thu, 02 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-02-google-november-2023-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Ranking issue in Google Search</title>
+<link>https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj</link>
+<description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
+
+Dates: 2023-10-05 to 2023-10-31
+Platforms: google
+Search types: traditional-search
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj</description>
+<pubDate>Thu, 05 Oct 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-10-05-ranking-issue-in-google-search</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">outage</category>
+</item>
+<item>
+<title>Google October 2023 core update</title>
+<link>https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk</link>
+<description>Google released the October 2023 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2023-10-05 to 2023-10-19
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk</description>
+<pubDate>Thu, 05 Oct 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-10-05-google-october-2023-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google October 2023 spam update</title>
+<link>https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL</link>
+<description>Google released the October 2023 spam update, which improves how its systems detect and demote spam. The rollout took about 16 days.
+
+Dates: 2023-10-04 to 2023-10-20
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL</description>
+<pubDate>Wed, 04 Oct 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-10-04-google-october-2023-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google September 2023 helpful content update</title>
+<link>https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p</link>
+<description>Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 13 days.
+
+Dates: 2023-09-14 to 2023-09-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p</description>
+<pubDate>Thu, 14 Sep 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-09-14-google-september-2023-helpful-content-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google August 2023 core update</title>
+<link>https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX</link>
+<description>Google released the August 2023 core update, a broad change to its core ranking systems. The rollout took about 16 days.
+
+Dates: 2023-08-22 to 2023-09-07
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX</description>
+<pubDate>Tue, 22 Aug 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-08-22-google-august-2023-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google limits How-to and FAQ rich results</title>
+<link>https://developers.google.com/search/blog/2023/08/howto-faq-changes</link>
+<description>Google stopped showing How-to rich results and limited FAQ rich results to well-known government and health sites, which reduced the space some pages took up in search results.
+
+Dates: 2023-08-08
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2023/08/howto-faq-changes</description>
+<pubDate>Tue, 08 Aug 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-08-08-google-limits-how-to-and-faq-rich-results</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google News indexing issue</title>
+<link>https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</link>
+<description>Google reported a problem indexing content for Google News that lasted more than three weeks.
+
+Dates: 2023-06-21 to 2023-07-15
+Platforms: google
+Search types: traditional-search
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</description>
+<pubDate>Wed, 21 Jun 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-06-21-google-news-indexing-issue</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">outage</category>
+</item>
+<item>
+<title>Search Generative Experience (SGE) announced in Search Labs</title>
+<link>https://blog.google/products/search/generative-ai-search/</link>
+<description>Google announced the Search Generative Experience, AI answers at the top of search results, as an opt-in test in Search Labs for US English users. Access through the waitlist began in late May 2023.
+
+Dates: 2023-05-10
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-sge
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/search/generative-ai-search/</description>
+<pubDate>Wed, 10 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-10-search-generative-experience-sge-announced-in-search-labs</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google April 2023 reviews update</title>
+<link>https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR</link>
+<description>Google released the April 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 13 days.
+
+Dates: 2023-04-12 to 2023-04-25
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR</description>
+<pubDate>Wed, 12 Apr 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-04-12-google-april-2023-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google March 2023 core update</title>
+<link>https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG</link>
+<description>Google released the March 2023 core update, a broad change to its core ranking systems. The rollout took about 13 days.
+
+Dates: 2023-03-15 to 2023-03-28
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG</description>
+<pubDate>Wed, 15 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-15-google-march-2023-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google February 2023 product reviews update</title>
+<link>https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN</link>
+<description>Google released the February 2023 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.
+
+Dates: 2023-02-21 to 2023-03-07
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN</description>
+<pubDate>Tue, 21 Feb 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-02-21-google-february-2023-product-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google December 2022 link spam update</title>
+<link>https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR</link>
+<description>Google released the December 2022 link spam update, which discounts links that exist to manipulate rankings. The rollout took about 29 days.
+
+Dates: 2022-12-14 to 2023-01-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR</description>
+<pubDate>Wed, 14 Dec 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-12-14-google-december-2022-link-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google December 2022 helpful content update</title>
+<link>https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn</link>
+<description>Google released the December 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 38 days.
+
+Dates: 2022-12-05 to 2023-01-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn</description>
+<pubDate>Mon, 05 Dec 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-12-05-google-december-2022-helpful-content-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google October 2022 spam update</title>
+<link>https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr</link>
+<description>Google released the October 2022 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.
+
+Dates: 2022-10-19 to 2022-10-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr</description>
+<pubDate>Wed, 19 Oct 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-10-19-google-october-2022-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google September 2022 product reviews update</title>
+<link>https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM</link>
+<description>Google released the September 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.
+
+Dates: 2022-09-20 to 2022-09-26
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM</description>
+<pubDate>Tue, 20 Sep 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-09-20-google-september-2022-product-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google September 2022 core update</title>
+<link>https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt</link>
+<description>Google released the September 2022 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2022-09-12 to 2022-09-26
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt</description>
+<pubDate>Mon, 12 Sep 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-09-12-google-september-2022-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google August 2022 helpful content update</title>
+<link>https://status.search.google.com/incidents/sbKc4YSptrSxcUZFDKwU</link>
+<description>Google released the August 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 15 days.
+
+Dates: 2022-08-25 to 2022-09-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/sbKc4YSptrSxcUZFDKwU</description>
+<pubDate>Thu, 25 Aug 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-08-25-google-august-2022-helpful-content-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google July 2022 product reviews update</title>
+<link>https://status.search.google.com/incidents/Xiid524od7fpCak86sNS</link>
+<description>Google released the July 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.
+
+Dates: 2022-07-27 to 2022-08-02
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/Xiid524od7fpCak86sNS</description>
+<pubDate>Wed, 27 Jul 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-07-27-google-july-2022-product-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google May 2022 core update</title>
+<link>https://status.search.google.com/incidents/GHwLLtDS64a7nDng8xhD</link>
+<description>Google released the May 2022 core update, a broad change to its core ranking systems. The rollout took about 15 days.
+
+Dates: 2022-05-25 to 2022-06-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/GHwLLtDS64a7nDng8xhD</description>
+<pubDate>Wed, 25 May 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-05-25-google-may-2022-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google March 2022 product reviews update</title>
+<link>https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv</link>
+<description>Google released the March 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.
+
+Dates: 2022-03-23 to 2022-04-06
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv</description>
+<pubDate>Wed, 23 Mar 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-03-23-google-march-2022-product-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google page experience update for desktop</title>
+<link>https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN</link>
+<description>Google extended page experience signals, including Core Web Vitals, to desktop ranking. The rollout took about 9 days.
+
+Dates: 2022-02-22 to 2022-03-03
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN</description>
+<pubDate>Tue, 22 Feb 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-02-22-google-page-experience-update-for-desktop</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google December 2021 product reviews update</title>
+<link>https://developers.google.com/search/blog/2021/12/product-reviews-update-and-your-site</link>
+<description>Google released a second product reviews update that rewards in-depth reviews over thin review content, for English searches.
+
+Dates: 2021-12-01 to 2021-12-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/12/product-reviews-update-and-your-site</description>
+<pubDate>Wed, 01 Dec 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-12-01-google-december-2021-product-reviews-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google November 2021 core update</title>
+<link>https://x.com/googlesearchc/status/1460970568128385031</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2021-11-17 to 2021-11-30
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/googlesearchc/status/1460970568128385031</description>
+<pubDate>Wed, 17 Nov 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-11-17-google-november-2021-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google November 2021 spam update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google released a spam update ahead of the November 2021 core update.
+
+Dates: 2021-11-03 to 2021-11-11
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 03 Nov 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-11-03-google-november-2021-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google changes how page titles are generated</title>
+<link>https://developers.google.com/search/blog/2021/08/update-to-generating-page-titles</link>
+<description>Google began rewriting many page titles in search results, using text such as headings instead of the title tag more often.
+
+Dates: 2021-08-16
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/08/update-to-generating-page-titles</description>
+<pubDate>Mon, 16 Aug 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-08-16-google-changes-how-page-titles-are-generated</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google link spam update (July 2021)</title>
+<link>https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update</link>
+<description>Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.
+
+Dates: 2021-07-26 to 2021-08-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update</description>
+<pubDate>Mon, 26 Jul 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-07-26-google-link-spam-update-july-2021</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google July 2021 core update</title>
+<link>https://support.google.com/webmasters/thread/112125942</link>
+<description>Google released a broad core update to its ranking systems. It completed changes that Google had held back from the June 2021 core update.
+
+Dates: 2021-07-01 to 2021-07-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://support.google.com/webmasters/thread/112125942</description>
+<pubDate>Thu, 01 Jul 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-07-01-google-july-2021-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google June 2021 spam updates</title>
+<link>https://x.com/searchliaison/status/1407745802798178305</link>
+<description>Google released two spam updates in late June, one on June 23 and a second on June 28.
+
+Dates: 2021-06-23 to 2021-06-29
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://x.com/searchliaison/status/1407745802798178305</description>
+<pubDate>Wed, 23 Jun 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-06-23-google-june-2021-spam-updates</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google page experience update for mobile</title>
+<link>https://developers.google.com/search/blog/2021/04/more-details-page-experience</link>
+<description>Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from mid-June through the end of August 2021.
+
+Dates: 2021-06-15 to 2021-08-31
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/04/more-details-page-experience</description>
+<pubDate>Tue, 15 Jun 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-06-15-google-page-experience-update-for-mobile</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google June 2021 core update</title>
+<link>https://support.google.com/webmasters/thread/112125942</link>
+<description>Google released a broad core update to its ranking systems. Google said some of the planned changes would follow in a July update.
+
+Dates: 2021-06-02 to 2021-06-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://support.google.com/webmasters/thread/112125942</description>
+<pubDate>Wed, 02 Jun 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-06-02-google-june-2021-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google product reviews update (April 2021)</title>
+<link>https://developers.google.com/search/blog/2021/04/product-reviews-update</link>
+<description>Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.
+
+Dates: 2021-04-08
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/04/product-reviews-update</description>
+<pubDate>Thu, 08 Apr 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-04-08-google-product-reviews-update-april-2021</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google passage ranking</title>
+<link>https://blog.google/products-and-platforms/products/search/search-on/</link>
+<description>Google began ranking individual passages within pages for US English queries. Google said it would affect about 7% of queries.
+
+Dates: 2021-02-10
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/search-on/</description>
+<pubDate>Wed, 10 Feb 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-02-10-google-passage-ranking</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google December 2020 core update</title>
+<link>https://x.com/searchliaison/status/1334521448074006530</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2020-12-03 to 2020-12-16
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1334521448074006530</description>
+<pubDate>Thu, 03 Dec 2020 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2020-12-03-google-december-2020-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google May 2020 core update</title>
+<link>https://x.com/searchliaison/status/1257376879172038656</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2020-05-04 to 2020-05-18
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1257376879172038656</description>
+<pubDate>Mon, 04 May 2020 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2020-05-04-google-may-2020-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google removes duplicate listings for featured snippets</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google stopped showing a page in the regular results when the same page appears in the featured snippet, which changed rankings and click-through rates for many pages.
+
+Dates: 2020-01-22
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: global
+Impact: high
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 22 Jan 2020 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2020-01-22-google-removes-duplicate-listings-for-featured-snippets</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google January 2020 core update</title>
+<link>https://x.com/searchliaison/status/1216752087515586560</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2020-01-13 to 2020-01-16
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1216752087515586560</description>
+<pubDate>Mon, 13 Jan 2020 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2020-01-13-google-january-2020-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google BERT expands to more than 70 languages</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google expanded its use of BERT language models in Search to more than 70 languages.
+
+Dates: 2019-12-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 09 Dec 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-12-09-google-bert-expands-to-more-than-70-languages</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google uses BERT language models in Search</title>
+<link>https://blog.google/products/search/search-language-understanding-bert/</link>
+<description>Google began using BERT language models to understand search queries. Google said the change affected about 1 in 10 English searches in the US.
+
+Dates: 2019-10-25
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/search/search-language-understanding-bert/</description>
+<pubDate>Fri, 25 Oct 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-10-25-google-uses-bert-language-models-in-search</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google September 2019 core update</title>
+<link>https://x.com/searchliaison/status/1176473923833225221</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2019-09-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1176473923833225221</description>
+<pubDate>Tue, 24 Sep 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-09-24-google-september-2019-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google site diversity update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google changed results so that one site usually shows no more than two results in the top listings for a query.
+
+Dates: 2019-06-06
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 06 Jun 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-06-06-google-site-diversity-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google June 2019 core update</title>
+<link>https://x.com/searchliaison/status/1135275028834947073</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2019-06-03
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1135275028834947073</description>
+<pubDate>Mon, 03 Jun 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-06-03-google-june-2019-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google deindexing bug</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>A Google bug removed a large number of pages from its index for several days before Google restored them.
+
+Dates: 2019-04-05 to 2019-04-11
+Platforms: google
+Search types: traditional-search
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 05 Apr 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-04-05-google-deindexing-bug</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">outage</category>
+</item>
+<item>
+<title>Google March 2019 core update</title>
+<link>https://x.com/searchliaison/status/1105842166788587520</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2019-03-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1105842166788587520</description>
+<pubDate>Tue, 12 Mar 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-03-12-google-march-2019-core-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google core update (August 2018)</title>
+<link>https://x.com/searchliaison/status/1024691872025833472</link>
+<description>Google released a broad core update to its ranking systems. Health and finance sites saw some of the largest changes.
+
+Dates: 2018-08-01
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/1024691872025833472</description>
+<pubDate>Wed, 01 Aug 2018 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2018-08-01-google-core-update-august-2018</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google speed update for mobile</title>
+<link>https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search</link>
+<description>Google began using page speed as a ranking factor in mobile search. Google said it would affect only the slowest pages and a small share of queries.
+
+Dates: 2018-07-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search</description>
+<pubDate>Mon, 09 Jul 2018 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2018-07-09-google-speed-update-for-mobile</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google core update (April 2018)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2018-04-17
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 17 Apr 2018 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2018-04-17-google-core-update-april-2018</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google begins mobile-first indexing</title>
+<link>https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing</link>
+<description>Google began moving sites to mobile-first indexing, which means it uses the mobile version of a page for indexing and ranking. The move continued site by site over several years.
+
+Dates: 2018-03-26
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing</description>
+<pubDate>Mon, 26 Mar 2018 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2018-03-26-google-begins-mobile-first-indexing</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google core update (March 2018)</title>
+<link>https://x.com/searchliaison/status/973241543636148225</link>
+<description>Google released a broad core update to its ranking systems.
+
+Dates: 2018-03-08
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://x.com/searchliaison/status/973241543636148225</description>
+<pubDate>Thu, 08 Mar 2018 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2018-03-08-google-core-update-march-2018</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google for Jobs</title>
+<link>https://developers.google.com/search/blog/2017/06/connect-to-job-seekers-with-google</link>
+<description>Google began showing job listings from many sites in a jobs box in US search results.
+
+Dates: 2017-06-20
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2017/06/connect-to-job-seekers-with-google</description>
+<pubDate>Tue, 20 Jun 2017 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2017-06-20-google-for-jobs</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google intrusive interstitials signal</title>
+<link>https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on</link>
+<description>Google began lowering mobile rankings for pages that show intrusive pop-ups or interstitials when a visitor arrives from search.
+
+Dates: 2017-01-10
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on</description>
+<pubDate>Tue, 10 Jan 2017 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2017-01-10-google-intrusive-interstitials-signal</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin becomes part of the core algorithm</title>
+<link>https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core</link>
+<description>Google made Penguin run in real time as part of its core ranking systems, so link spam signals update as pages are recrawled instead of in periodic refreshes.
+
+Dates: 2016-09-23
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core</description>
+<pubDate>Fri, 23 Sep 2016 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2016-09-23-google-penguin-becomes-part-of-the-core-algorithm</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google mobile-friendly signal strengthened</title>
+<link>https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile</link>
+<description>Google increased the effect of mobile-friendliness on mobile search rankings.
+
+Dates: 2016-05-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile</description>
+<pubDate>Thu, 12 May 2016 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2016-05-12-google-mobile-friendly-signal-strengthened</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google RankBrain</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google said it had been using RankBrain, a machine-learning system, to help interpret search queries, especially ones it had not seen before.
+
+Dates: 2015-10-26
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 26 Oct 2015 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2015-10-26-google-rankbrain</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda 4.2</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. Google said this rollout would take several months.
+
+Dates: 2015-07-17
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 17 Jul 2015 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2015-07-17-google-panda-4-2</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google quality update (May 2015)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google confirmed a change to how its core ranking systems assess page quality.
+
+Dates: 2015-05-03
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sun, 03 May 2015 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2015-05-03-google-quality-update-may-2015</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google mobile-friendly ranking update</title>
+<link>https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update</link>
+<description>Google began using whether a page works well on phones as a ranking signal in mobile search results, in all languages worldwide.
+
+Dates: 2015-04-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update</description>
+<pubDate>Tue, 21 Apr 2015 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2015-04-21-google-mobile-friendly-ranking-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Pigeon local update expands to the UK, Canada and Australia</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google expanded the Pigeon local search changes to English-language results in the UK, Canada and Australia.
+
+Dates: 2014-12-22
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: UK, CA, AU
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 22 Dec 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-12-22-google-pigeon-local-update-expands-to-the-uk-canada-and-aust</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin 3.0</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.
+
+Dates: 2014-10-17
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 17 Oct 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-10-17-google-penguin-3-0</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda 4.1</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2014-09-23
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 23 Sep 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-09-23-google-panda-4-1</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google uses HTTPS as a ranking signal</title>
+<link>https://developers.google.com/search/blog/2014/08/https-as-ranking-signal</link>
+<description>Google began using HTTPS as a light ranking signal. Google said it affected fewer than 1% of queries at launch.
+
+Dates: 2014-08-06
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2014/08/https-as-ranking-signal</description>
+<pubDate>Wed, 06 Aug 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-08-06-google-uses-https-as-a-ranking-signal</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Pigeon local search update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google changed local search ranking to rely more on its web ranking signals, which shifted local results and map packs in the US.
+
+Dates: 2014-07-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: US
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 24 Jul 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-07-24-google-pigeon-local-search-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda 4.0</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google released a major Panda update, which lowers rankings for low-quality and thin content.
+
+Dates: 2014-05-19
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 19 May 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-05-19-google-panda-4-0</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google page layout algorithm refresh (3)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the page layout algorithm that lowers rankings for pages with too many ads above the fold.
+
+Dates: 2014-02-06
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 06 Feb 2014 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2014-02-06-google-page-layout-algorithm-refresh-3</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin 2.1</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.
+
+Dates: 2013-10-04
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 04 Oct 2013 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2013-10-04-google-penguin-2-1</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Hummingbird</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google replaced its core search algorithm with Hummingbird, which interprets the meaning of whole queries rather than matching individual words.
+
+Dates: 2013-08-20
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 20 Aug 2013 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2013-08-20-google-hummingbird</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda update softens earlier demotions</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google released a Panda update that relaxed some earlier demotions, and some sites recovered traffic.
+
+Dates: 2013-07-18
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 18 Jul 2013 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2013-07-18-google-panda-update-softens-earlier-demotions</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin 2.0</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google released a new generation of the Penguin algorithm that looks deeper into a site's links. Google said it affected about 2.3% of English queries.
+
+Dates: 2013-05-22
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 22 May 2013 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2013-05-22-google-penguin-2-0</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 24)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2013-01-22
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 22 Jan 2013 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2013-01-22-google-panda-refresh-panda-24</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 23)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-12-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 21 Dec 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-12-21-google-panda-refresh-panda-23</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 22)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-11-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 21 Nov 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-11-21-google-panda-refresh-panda-22</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 21)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-11-05
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 05 Nov 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-11-05-google-panda-refresh-panda-21</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google page layout algorithm refresh</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the page layout algorithm that lowers rankings for pages with too many ads above the fold.
+
+Dates: 2012-10-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 09 Oct 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-10-09-google-page-layout-algorithm-refresh</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin refresh (Penguin 3)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.
+
+Dates: 2012-10-05
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 05 Oct 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-10-05-google-penguin-refresh-penguin-3</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda update (Panda 20)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. This was a larger update than the refreshes before it.
+
+Dates: 2012-09-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 27 Sep 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-09-27-google-panda-update-panda-20</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google exact-match domain update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google lowered rankings for low-quality sites whose domain names match search queries exactly.
+
+Dates: 2012-09-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 27 Sep 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-09-27-google-exact-match-domain-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.9.2)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-09-18
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 18 Sep 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-09-18-google-panda-refresh-panda-3-9-2</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.9.1)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-08-20
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 20 Aug 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-08-20-google-panda-refresh-panda-3-9-1</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google DMCA takedown signal (Pirate)</title>
+<link>https://search.googleblog.com/2012/08/an-update-to-our-search-algorithms.html</link>
+<description>Google began lowering rankings for sites that receive many valid copyright removal notices.
+
+Dates: 2012-08-10
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://search.googleblog.com/2012/08/an-update-to-our-search-algorithms.html</description>
+<pubDate>Fri, 10 Aug 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-08-10-google-dmca-takedown-signal-pirate</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.9)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-07-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 24 Jul 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-07-24-google-panda-refresh-panda-3-9</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.8)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-06-25
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 25 Jun 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-06-25-google-panda-refresh-panda-3-8</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.7)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-06-08
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 08 Jun 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-06-08-google-panda-refresh-panda-3-7</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin refresh (Penguin 1.1)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.
+
+Dates: 2012-05-25
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 25 May 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-05-25-google-penguin-refresh-penguin-1-1</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Knowledge Graph</title>
+<link>https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/</link>
+<description>Google began showing Knowledge Graph panels with facts about people, places and things next to search results, starting in US English.
+
+Dates: 2012-05-16
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/</description>
+<pubDate>Wed, 16 May 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-05-16-google-knowledge-graph</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.6)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-04-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 27 Apr 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-04-27-google-panda-refresh-panda-3-6</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Penguin webspam update</title>
+<link>https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality</link>
+<description>Google released a ranking change aimed at sites that break its quality guidelines, such as keyword stuffing and link schemes. Google said it affected about 3.1% of English queries.
+
+Dates: 2012-04-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality</description>
+<pubDate>Tue, 24 Apr 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-04-24-google-penguin-webspam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.5)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-04-19
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 19 Apr 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-04-19-google-panda-refresh-panda-3-5</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.4)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-03-23
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 23 Mar 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-03-23-google-panda-refresh-panda-3-4</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Venice local results update</title>
+<link>https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html</link>
+<description>Google began showing results based on a person's location more often for general queries, which raised the visibility of local businesses.
+
+Dates: 2012-02-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html</description>
+<pubDate>Mon, 27 Feb 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-02-27-google-venice-local-results-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.3)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-02-27
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 27 Feb 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-02-27-google-panda-refresh-panda-3-3</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google page layout algorithm</title>
+<link>https://search.googleblog.com/2012/01/page-layout-algorithm-improvement.html</link>
+<description>Google began lowering rankings for pages with too many ads above the fold and little content visible on load. Google said it affected less than 1% of searches.
+
+Dates: 2012-01-19
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://search.googleblog.com/2012/01/page-layout-algorithm-improvement.html</description>
+<pubDate>Thu, 19 Jan 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-01-19-google-page-layout-algorithm</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.2)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2012-01-18
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 18 Jan 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-01-18-google-panda-refresh-panda-3-2</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Search plus Your World</title>
+<link>https://googleblog.blogspot.com/2012/01/search-plus-your-world.html</link>
+<description>Google began adding Google+ posts, photos and profiles from a signed-in person's network to their search results.
+
+Dates: 2012-01-10
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://googleblog.blogspot.com/2012/01/search-plus-your-world.html</description>
+<pubDate>Tue, 10 Jan 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-01-10-google-search-plus-your-world</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 3.1)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2011-11-18
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Fri, 18 Nov 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-11-18-google-panda-refresh-panda-3-1</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google freshness update</title>
+<link>https://googleblog.blogspot.com/2011/11/giving-you-fresher-more-recent-search.html</link>
+<description>Google changed ranking to favor more recent results for time-sensitive searches. Google said the change noticeably affected about 35% of searches.
+
+Dates: 2011-11-03
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://googleblog.blogspot.com/2011/11/giving-you-fresher-more-recent-search.html</description>
+<pubDate>Thu, 03 Nov 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-11-03-google-freshness-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google encrypts searches for signed-in users</title>
+<link>https://googleblog.blogspot.com/2011/10/making-search-more-secure.html</link>
+<description>Google began encrypting searches for signed-in users on google.com, which removed the search query from the referrer passed to websites. Analytics tools began reporting these keywords as "(not provided)".
+
+Dates: 2011-10-18
+Platforms: google
+Search types: traditional-search
+Category: measurement
+Products: google-search
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://googleblog.blogspot.com/2011/10/making-search-more-secure.html</description>
+<pubDate>Tue, 18 Oct 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-10-18-google-encrypts-searches-for-signed-in-users</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">measurement</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda flux)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. Google said several smaller Panda changes would follow in the next weeks.
+
+Dates: 2011-10-05
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 05 Oct 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-10-05-google-panda-refresh-panda-flux</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 2.5)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2011-09-28
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Wed, 28 Sep 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-09-28-google-panda-refresh-panda-2-5</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda expands to more languages (Panda 2.4)</title>
+<link>https://developers.google.com/search/blog/2011/08/high-quality-sites-algorithm-launched</link>
+<description>Google rolled out the Panda quality algorithm to all languages except Chinese, Japanese and Korean.
+
+Dates: 2011-08-12
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://developers.google.com/search/blog/2011/08/high-quality-sites-algorithm-launched</description>
+<pubDate>Fri, 12 Aug 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-08-12-google-panda-expands-to-more-languages-panda-2-4</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 2.3)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2011-07-23
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sat, 23 Jul 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-07-23-google-panda-refresh-panda-2-3</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 2.2)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2011-06-21
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Tue, 21 Jun 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-06-21-google-panda-refresh-panda-2-2</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda refresh (Panda 2.1)</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.
+
+Dates: 2011-05-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Mon, 09 May 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-05-09-google-panda-refresh-panda-2-1</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda expands to all English queries</title>
+<link>https://developers.google.com/search/blog/2011/04/high-quality-sites-algorithm-goes</link>
+<description>Google rolled out the Panda quality algorithm to all English-language queries worldwide and added signals from users who block sites.
+
+Dates: 2011-04-11
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://developers.google.com/search/blog/2011/04/high-quality-sites-algorithm-goes</description>
+<pubDate>Mon, 11 Apr 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-04-11-google-panda-expands-to-all-english-queries</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Panda quality update</title>
+<link>https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html</link>
+<description>Google changed its ranking to lower low-quality sites and raise sites with original, useful content. Google said the change noticeably affected about 11.8% of US queries.
+
+Dates: 2011-02-24
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html</description>
+<pubDate>Thu, 24 Feb 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-02-24-google-panda-quality-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Instant results while typing</title>
+<link>https://googleblog.blogspot.com/2010/09/search-now-faster-than-speed-of-type.html</link>
+<description>Google began showing results that update as a person types a query, starting in the US and six other countries.
+
+Dates: 2010-09-08
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: US, UK, DE, FR, IT, ES, RU
+Impact: medium
+Evidence: announced
+Source: https://googleblog.blogspot.com/2010/09/search-now-faster-than-speed-of-type.html</description>
+<pubDate>Wed, 08 Sep 2010 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2010-09-08-google-instant-results-while-typing</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google Caffeine indexing system</title>
+<link>https://googleblog.blogspot.com/2010/06/our-new-search-index-caffeine.html</link>
+<description>Google finished moving to Caffeine, a new indexing system that Google said returned 50% fresher results.
+
+Dates: 2010-06-08
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://googleblog.blogspot.com/2010/06/our-new-search-index-caffeine.html</description>
+<pubDate>Tue, 08 Jun 2010 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2010-06-08-google-caffeine-indexing-system</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google May Day update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google changed ranking for long-tail queries, which lowered traffic to sites with many thin pages.
+
+Dates: 2010-05-01
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sat, 01 May 2010 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2010-05-01-google-may-day-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Universal Search</title>
+<link>https://googleblog.blogspot.com/2007/05/universal-search-best-answer-is-still.html</link>
+<description>Google began mixing news, video, images, local and book results into its main search results page.
+
+Dates: 2007-05-16
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://googleblog.blogspot.com/2007/05/universal-search-best-answer-is-still.html</description>
+<pubDate>Wed, 16 May 2007 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2007-05-16-google-universal-search</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google Big Daddy infrastructure update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google rolled out new crawling and indexing infrastructure that changed how it handles redirects and canonical URLs.
+
+Dates: 2005-12-01
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Thu, 01 Dec 2005 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2005-12-01-google-big-daddy-infrastructure-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Jagger update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google rolled out a multi-stage update aimed at low-quality links, including reciprocal links, link farms and paid links.
+
+Dates: 2005-10-01
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sat, 01 Oct 2005 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2005-10-01-google-jagger-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google personalized search for signed-in users</title>
+<link>https://googleblog.blogspot.com/2005/06/search-gets-personal.html</link>
+<description>Google began using a signed-in person's search history to adjust their results.
+
+Dates: 2005-06-28
+Platforms: google
+Search types: traditional-search
+Category: search-feature
+Products: google-search
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://googleblog.blogspot.com/2005/06/search-gets-personal.html</description>
+<pubDate>Tue, 28 Jun 2005 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2005-06-28-google-personalized-search-for-signed-in-users</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Google Bourbon update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google rolled out a set of quality changes, including changes to how duplicate content and canonical versions of pages are handled.
+
+Dates: 2005-05-01
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sun, 01 May 2005 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2005-05-01-google-bourbon-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Brandy update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google expanded its index and changed how it weighs anchor text and the relevance of linking pages.
+
+Dates: 2004-02-01
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sun, 01 Feb 2004 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2004-02-01-google-brandy-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+<item>
+<title>Google Florida update</title>
+<link>https://moz.com/google-algorithm-change</link>
+<description>Google made a large ranking change aimed at keyword-stuffed and low-value commercial pages shortly before the holiday shopping season. It is widely regarded as the first major Google ranking update.
+
+Dates: 2003-11-16
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: curated
+Source: https://moz.com/google-algorithm-change</description>
+<pubDate>Sun, 16 Nov 2003 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2003-11-16-google-florida-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+</channel>
+</rss>

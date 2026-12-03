@@ -3,6 +3,12 @@
   "title": "ChatGPT search opens to all logged-in users",
   "summary": "OpenAI made ChatGPT search available to all logged-in users, including the free plan.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

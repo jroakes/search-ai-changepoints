@@ -3,9 +3,14 @@
   "title": "GPT-5.2 in ChatGPT",
   "summary": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2025-12-11",

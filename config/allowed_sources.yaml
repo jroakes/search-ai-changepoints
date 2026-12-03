@@ -25,6 +25,22 @@ official:
     - claude.com
     - claude.ai
 
+# Official vendor accounts on social networks, matched by URL prefix. Allowed only for
+# announcements the vendor made there and not on its own site (for example, Google core
+# updates from 2018 to 2021, which Google announced from these accounts). All other
+# social media links stay blocked.
+official_accounts:
+  - https://x.com/searchliaison/status/
+  - https://x.com/googlesearchc/status/
+  - https://x.com/googlewmc/status/
+
+# Human-curated Google update histories, matched by URL prefix. Used as the source link only
+# for Google ranking updates and outages that Google confirmed but announced nowhere that
+# can be linked (evidence "curated"). Always prefer Google's own page when one exists.
+curated_histories:
+  - https://moz.com/google-algorithm-change
+  - https://www.searchenginejournal.com/google-algorithm-history
+
 # Standards bodies, courts and government sites. Any event may link here when the
 # document is the primary record of the change.
 primary_records:
@@ -57,7 +73,6 @@ blocked:
   - seroundtable.com
   - searchenginejournal.com
   - searchengineworld.com
-  - moz.com
   - semrush.com
   - ahrefs.com
   - sistrix.com

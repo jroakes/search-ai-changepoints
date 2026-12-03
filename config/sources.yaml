@@ -1,6 +1,8 @@
 # Sources the update job checks on every run.
 #
 # role: official  - the vendor's own announcement channel. Items found here can be linked.
+# role: curated   - a human-curated Google update history. Used to find confirmed Google updates;
+#                   linked only when Google published no page about the update.
 # role: lead      - a third-party tracker used only to notice events. Its URLs are never linked;
 #                   the agent must find the vendor's own page before an event is accepted.
 #
@@ -124,6 +126,20 @@ sources:
     role: official
     kind: page
     url: https://platform.claude.com/docs/en/release-notes/overview
+
+  # ---------------- Google update histories (curated by people) ----------------
+  # Read on every run to catch confirmed Google updates. Link Google's own page when one
+  # exists; these pages may be linked only for confirmed Google updates with no Google page.
+  - id: history-moz
+    company: Google
+    role: curated
+    kind: page
+    url: https://moz.com/google-algorithm-change
+  - id: history-sej
+    company: Google
+    role: curated
+    kind: page
+    url: https://www.searchenginejournal.com/google-algorithm-history/
 
   # ---------------- Leads (never linked) ----------------
   - id: lead-momentic

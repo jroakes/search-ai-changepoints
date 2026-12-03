@@ -1,0 +1,32 @@
+{
+  "id": "2019-03-12-google-march-2019-core-update",
+  "title": "Google March 2019 core update",
+  "summary": "Google released a broad core update to its ranking systems.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2019-03-12",
+  "end": null,
+  "announced": "2019-03-13",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://x.com/searchliaison/status/1105842166788587520",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

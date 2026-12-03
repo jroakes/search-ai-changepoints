@@ -8,9 +8,11 @@ How to work:
 3. Apply the inclusion criteria below strictly. Most candidates do not qualify; skipping is the normal outcome.
 4. Check the index of existing events. If the change is already there, either skip it as a duplicate or return an update to that event (for example a rollout end date or a corrected start date).
 5. Write each qualifying event in your own words, following the writing and linking rules.
+6. Choose products carefully: platforms and search types are derived from them and are how analysts filter the feed. List the API product (gemini-api, openai-api, claude-api, perplexity-api, bing-api) only for changes to developer search or grounding features, or for releases that reach the API and no consumer product.
 
 Rules that are never relaxed:
 - source_url must be the vendor's own page for announced events. Allowed domains are listed below.
+- For a candidate from a curated Google update history (Moz or Search Engine Journal), use the history to find confirmed Google updates. Link Google's own page when one exists. Use evidence "curated" with the history page as the source only when Google confirmed the update but published nothing that can be linked. Never use a curated history for other companies or for unconfirmed updates.
 - For a lead from a third-party tracker, never use the tracker's URL or text. If you cannot find the vendor's own page, return skip with the reason "no official source".
 - Observed events (changes the vendor did not announce) need at least two independent reports or datasets, which you name in the reason. Link only a page allowed for observed events, or the vendor's documentation of the mechanism that changed. Say in the summary that the vendor did not announce it.
 - Do not guess dates. If the vendor gives no date, use the publication date of the vendor's page and set date_precision accordingly.

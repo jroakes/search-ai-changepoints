@@ -1,0 +1,32 @@
+{
+  "id": "2011-04-11-google-panda-expands-to-all-english-queries",
+  "title": "Google Panda expands to all English queries",
+  "summary": "Google rolled out the Panda quality algorithm to all English-language queries worldwide and added signals from users who block sites.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2011-04-11",
+  "end": null,
+  "announced": "2011-04-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2011/04/high-quality-sites-algorithm-goes",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

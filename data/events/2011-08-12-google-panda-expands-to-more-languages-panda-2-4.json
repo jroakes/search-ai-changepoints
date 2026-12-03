@@ -1,0 +1,32 @@
+{
+  "id": "2011-08-12-google-panda-expands-to-more-languages-panda-2-4",
+  "title": "Google Panda expands to more languages (Panda 2.4)",
+  "summary": "Google rolled out the Panda quality algorithm to all languages except Chinese, Japanese and Korean.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2011-08-12",
+  "end": null,
+  "announced": "2011-08-12",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2011/08/high-quality-sites-algorithm-launched",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

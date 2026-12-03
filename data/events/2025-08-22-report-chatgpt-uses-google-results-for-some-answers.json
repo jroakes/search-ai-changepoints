@@ -3,6 +3,12 @@
   "title": "Report: ChatGPT uses Google results for some answers",
   "summary": "The Information reported that OpenAI had been using Google search results, obtained through the scraping service SerpApi, to answer some ChatGPT questions about current events such as news and sports. OpenAI did not announce this.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

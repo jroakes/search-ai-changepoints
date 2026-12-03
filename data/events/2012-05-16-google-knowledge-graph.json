@@ -1,0 +1,32 @@
+{
+  "id": "2012-05-16-google-knowledge-graph",
+  "title": "Google Knowledge Graph",
+  "summary": "Google began showing Knowledge Graph panels with facts about people, places and things next to search results, starting in US English.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2012-05-16",
+  "end": null,
+  "announced": "2012-05-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

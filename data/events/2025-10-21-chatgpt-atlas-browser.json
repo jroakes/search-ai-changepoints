@@ -3,6 +3,12 @@
   "title": "ChatGPT Atlas browser",
   "summary": "OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

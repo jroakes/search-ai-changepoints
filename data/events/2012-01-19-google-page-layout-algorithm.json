@@ -1,0 +1,32 @@
+{
+  "id": "2012-01-19-google-page-layout-algorithm",
+  "title": "Google page layout algorithm",
+  "summary": "Google began lowering rankings for pages with too many ads above the fold and little content visible on load. Google said it affected less than 1% of searches.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-01-19",
+  "end": null,
+  "announced": "2012-01-19",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://search.googleblog.com/2012/01/page-layout-algorithm-improvement.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

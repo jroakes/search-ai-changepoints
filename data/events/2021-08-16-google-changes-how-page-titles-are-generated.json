@@ -1,0 +1,32 @@
+{
+  "id": "2021-08-16-google-changes-how-page-titles-are-generated",
+  "title": "Google changes how page titles are generated",
+  "summary": "Google began rewriting many page titles in search results, using text such as headings instead of the title tag more often.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2021-08-16",
+  "end": null,
+  "announced": "2021-08-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2021/08/update-to-generating-page-titles",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -3,6 +3,12 @@
   "title": "Gemini 3 Pro in AI Mode",
   "summary": "Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-mode"
   ],

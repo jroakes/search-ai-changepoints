@@ -3,6 +3,12 @@
   "title": "Perplexity shopping for Pro users",
   "summary": "Perplexity added product cards and one-click checkout to answers for US Pro subscribers.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

@@ -1,0 +1,32 @@
+{
+  "id": "2012-01-10-google-search-plus-your-world",
+  "title": "Google Search plus Your World",
+  "summary": "Google began adding Google+ posts, photos and profiles from a signed-in person's network to their search results.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2012-01-10",
+  "end": null,
+  "announced": "2012-01-10",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2012/01/search-plus-your-world.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

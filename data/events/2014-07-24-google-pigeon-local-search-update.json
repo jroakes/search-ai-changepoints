@@ -1,0 +1,32 @@
+{
+  "id": "2014-07-24-google-pigeon-local-search-update",
+  "title": "Google Pigeon local search update",
+  "summary": "Google changed local search ranking to rely more on its web ranking signals, which shifted local results and map packs in the US.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2014-07-24",
+  "end": null,
+  "announced": "2014-07-24",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -3,6 +3,12 @@
   "title": "Google February 2026 Discover update",
   "summary": "Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-discover"
   ],

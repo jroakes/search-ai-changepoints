@@ -3,9 +3,14 @@
   "title": "Claude 4 models",
   "summary": "Anthropic released Claude Opus 4 and Claude Sonnet 4, which can use tools such as web search while they reason.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2025-05-22",

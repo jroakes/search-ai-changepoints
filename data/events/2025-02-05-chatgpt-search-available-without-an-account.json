@@ -3,6 +3,12 @@
   "title": "ChatGPT search available without an account",
   "summary": "OpenAI made ChatGPT search available to everyone in supported regions, with no sign-up required.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

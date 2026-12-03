@@ -3,6 +3,12 @@
   "title": "Google begins mobile-first indexing",
   "summary": "Google began moving sites to mobile-first indexing, which means it uses the mobile version of a page for indexing and ranking. The move continued site by site over several years.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

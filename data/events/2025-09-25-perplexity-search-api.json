@@ -3,6 +3,12 @@
   "title": "Perplexity Search API",
   "summary": "Perplexity opened its search index to developers through a Search API that returns ranked web results.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
   "products": [
     "perplexity-api"
   ],

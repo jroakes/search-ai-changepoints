@@ -1,0 +1,32 @@
+{
+  "id": "2018-07-09-google-speed-update-for-mobile",
+  "title": "Google speed update for mobile",
+  "summary": "Google began using page speed as a ranking factor in mobile search. Google said it would affect only the slowest pages and a small share of queries.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2018-07-09",
+  "end": null,
+  "announced": "2018-01-17",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

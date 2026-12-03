@@ -3,6 +3,12 @@
   "title": "Web search tool in the OpenAI API",
   "summary": "OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
   "products": [
     "openai-api"
   ],

@@ -1,0 +1,32 @@
+{
+  "id": "2024-06-25-google-ends-continuous-scroll-on-desktop",
+  "title": "Google ends continuous scroll on desktop search results",
+  "summary": "Google stopped loading more results automatically as people scroll on desktop and returned to numbered result pages, which reduced impressions recorded for results beyond the first page.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2024-06-25",
+  "end": null,
+  "announced": "2024-06-25",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

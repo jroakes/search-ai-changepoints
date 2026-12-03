@@ -1,0 +1,32 @@
+{
+  "id": "2016-05-12-google-mobile-friendly-signal-strengthened",
+  "title": "Google mobile-friendly signal strengthened",
+  "summary": "Google increased the effect of mobile-friendliness on mobile search rankings.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2016-05-12",
+  "end": null,
+  "announced": "2016-05-12",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

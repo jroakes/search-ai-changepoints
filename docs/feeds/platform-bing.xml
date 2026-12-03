@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints: bing</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Bing Search APIs retired</title>
+<link>https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement</link>
+<description>Microsoft retired the Bing Search APIs, which many third-party tools and AI products had used to retrieve web results.
+
+Dates: 2025-08-11
+Platforms: bing
+Search types: developer-api
+Category: retrieval-change
+Products: bing-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement</description>
+<pubDate>Mon, 11 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-11-bing-search-apis-retired</guid>
+<category domain="platform">bing</category>
+<category domain="search_type">developer-api</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>Copilot Search in Bing</title>
+<link>https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</link>
+<description>Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.
+
+Dates: 2025-04-04
+Platforms: bing, copilot
+Search types: ai-search, ai-assistant
+Category: search-feature
+Products: bing-ai-search, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</description>
+<pubDate>Fri, 04 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-04-copilot-search-in-bing</guid>
+<category domain="platform">bing</category>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Bing generative search rolls out in the US</title>
+<link>https://blogs.bing.com/search/October-2024/The-next-step-in-Bing-generative-search</link>
+<description>Microsoft began showing Bing generative search for informational queries to US users and added a Deep search button to trigger it.
+
+Dates: 2024-10-01
+Platforms: bing
+Search types: ai-search
+Category: search-feature
+Products: bing-ai-search
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/October-2024/The-next-step-in-Bing-generative-search</description>
+<pubDate>Tue, 01 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-01-bing-generative-search-rolls-out-in-the-us</guid>
+<category domain="platform">bing</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Bing generative search preview</title>
+<link>https://blogs.bing.com/search/July-2024/generativesearch</link>
+<description>Microsoft began showing AI-generated search result layouts to a small share of Bing queries.
+
+Dates: 2024-07-24
+Platforms: bing
+Search types: ai-search
+Category: search-feature
+Products: bing-ai-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/July-2024/generativesearch</description>
+<pubDate>Wed, 24 Jul 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-07-24-bing-generative-search-preview</guid>
+<category domain="platform">bing</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Bing becomes the default search engine in ChatGPT</title>
+<link>https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/</link>
+<description>Microsoft announced that Bing would power web browsing in ChatGPT for paid users, with free users to follow.
+
+Dates: 2023-05-23
+Platforms: bing, chatgpt
+Search types: traditional-search, ai-assistant
+Category: retrieval-change
+Products: bing, chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/</description>
+<pubDate>Tue, 23 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-23-bing-becomes-the-default-search-engine-in-chatgpt</guid>
+<category domain="platform">bing</category>
+<category domain="platform">chatgpt</category>
+<category domain="search_type">traditional-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>New Bing with AI chat answers</title>
+<link>https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/</link>
+<description>Microsoft announced a new Bing with chat answers built on an OpenAI model and opened a limited preview with a waitlist.
+
+Dates: 2023-02-07
+Platforms: bing, copilot
+Search types: ai-search, ai-assistant
+Category: search-feature
+Products: bing-ai-search, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/</description>
+<pubDate>Tue, 07 Feb 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-02-07-new-bing-with-ai-chat-answers</guid>
+<category domain="platform">bing</category>
+<category domain="platform">copilot</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Bing uses BERT-style language models for ranking</title>
+<link>https://azure.microsoft.com/en-us/blog/bing-delivers-its-largest-improvement-in-search-experience-using-azure-gpus/</link>
+<description>Microsoft said Bing had applied transformer language models to its search results worldwide, which it called its largest improvement in search quality that year.
+
+Dates: 2019-11-18
+Platforms: bing
+Search types: traditional-search
+Category: ranking-update
+Products: bing
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://azure.microsoft.com/en-us/blog/bing-delivers-its-largest-improvement-in-search-experience-using-azure-gpus/</description>
+<pubDate>Mon, 18 Nov 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-11-18-bing-uses-bert-style-language-models-for-ranking</guid>
+<category domain="platform">bing</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
+</item>
+</channel>
+</rss>

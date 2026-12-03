@@ -3,9 +3,14 @@
   "title": "GPT-5.6 released in three tiers",
   "summary": "OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2026-07-09",

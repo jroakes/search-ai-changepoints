@@ -3,9 +3,16 @@
   "title": "Gemini 4 Hydrogen becomes the model behind AI Mode",
   "summary": "Google released Gemini 4 Hydrogen in Google Search, the Gemini app and the Gemini API. Google said the Search upgrade runs simultaneous queries across subtopics and returns more visual answers.",
   "company": "Google",
+  "platforms": [
+    "google",
+    "gemini"
+  ],
+  "search_types": [
+    "ai-search",
+    "ai-assistant"
+  ],
   "products": [
     "google-ai-mode",
-    "google-search",
     "gemini-app"
   ],
   "category": "model-release",

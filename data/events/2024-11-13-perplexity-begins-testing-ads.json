@@ -3,6 +3,12 @@
   "title": "Perplexity begins testing ads",
   "summary": "Perplexity began testing sponsored follow-up questions in answers for US users.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

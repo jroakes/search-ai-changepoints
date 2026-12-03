@@ -3,8 +3,16 @@
   "title": "New Bing with AI chat answers",
   "summary": "Microsoft announced a new Bing with chat answers built on an OpenAI model and opened a limited preview with a waitlist.",
   "company": "Microsoft",
-  "products": [
+  "platforms": [
     "bing",
+    "copilot"
+  ],
+  "search_types": [
+    "ai-search",
+    "ai-assistant"
+  ],
+  "products": [
+    "bing-ai-search",
     "copilot"
   ],
   "category": "search-feature",

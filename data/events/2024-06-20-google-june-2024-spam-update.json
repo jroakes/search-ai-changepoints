@@ -3,6 +3,12 @@
   "title": "Google June 2024 spam update",
   "summary": "Google released the June 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

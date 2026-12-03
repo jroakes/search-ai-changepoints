@@ -3,6 +3,12 @@
   "title": "Google narrows when AI Overviews appear",
   "summary": "After widely shared errors, Google said it had limited AI Overviews for nonsensical queries, satire and humor content and some health queries, and reduced its use of user-generated content in answers.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews"
   ],

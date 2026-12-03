@@ -1,0 +1,32 @@
+{
+  "id": "2015-10-26-google-rankbrain",
+  "title": "Google RankBrain",
+  "summary": "Google said it had been using RankBrain, a machine-learning system, to help interpret search queries, especially ones it had not seen before.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2015-10-26",
+  "end": null,
+  "announced": "2015-10-26",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

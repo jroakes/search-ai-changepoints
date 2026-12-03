@@ -1,0 +1,34 @@
+{
+  "id": "2021-06-02-google-june-2021-core-update",
+  "title": "Google June 2021 core update",
+  "summary": "Google released a broad core update to its ranking systems. Google said some of the planned changes would follow in a July update.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2021-06-02",
+  "end": "2021-06-12",
+  "announced": "2021-06-02",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://support.google.com/webmasters/thread/112125942",
+    "publisher": "Google"
+  },
+  "additional_sources": [
+    "https://x.com/searchliaison/status/1400135428909371398"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

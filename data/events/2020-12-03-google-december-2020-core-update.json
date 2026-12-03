@@ -1,0 +1,32 @@
+{
+  "id": "2020-12-03-google-december-2020-core-update",
+  "title": "Google December 2020 core update",
+  "summary": "Google released a broad core update to its ranking systems.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2020-12-03",
+  "end": "2020-12-16",
+  "announced": "2020-12-03",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://x.com/searchliaison/status/1334521448074006530",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

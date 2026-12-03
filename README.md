@@ -4,7 +4,7 @@ When organic or referral traffic shifts, the first question is usually whether s
 
 The feed covers Google Search (including Discover, SGE, AI Overviews, AI Mode and the Gemini models behind them), Bing and Copilot, ChatGPT, Perplexity and Claude. It records ranking updates, changes to search and retrieval, model releases that change what most users get, ads launches, and changes to how AI referrals are tracked. Minor features and small tests are left out on purpose; the rules are in [specs/02-inclusion-criteria.md](specs/02-inclusion-criteria.md).
 
-Every event links to the vendor's own announcement (blog post, changelog, release notes, help center page or status dashboard). We never link to competitors, marketing agencies, SEO tool vendors or general marketing blogs. A small number of events the vendor never announced are included with `"evidence": "observed"` and link to primary reporting or the vendor's documentation of what changed.
+Every event links to the vendor's own announcement (blog post, changelog, release notes, help center page, status dashboard, or for some older Google updates the official Google Search accounts on X). We do not link to competitors, marketing agencies or general marketing blogs. Two exceptions are labeled in the data: Google updates that Google confirmed but never published a page about link to the Moz or Search Engine Journal update history (`"evidence": "curated"`), and changes a vendor never announced link to primary reporting or the vendor's documentation of what changed (`"evidence": "observed"`).
 
 ## Feeds
 
@@ -14,9 +14,36 @@ Every event links to the vendor's own announcement (blog post, changelog, releas
 | RSS 2.0 | https://jroakes.github.io/search-ai-changepoints/feed.xml | Feed readers, Slack and email alerts |
 | CSV | https://jroakes.github.io/search-ai-changepoints/events.csv | Spreadsheets and Looker Studio |
 | JSON array | https://jroakes.github.io/search-ai-changepoints/events.json | Notebooks and dashboards |
-| Web page | https://jroakes.github.io/search-ai-changepoints/ | Browsing; each event has an anchor |
+| Web page | https://jroakes.github.io/search-ai-changepoints/ | Browsing with platform, search type and impact filters |
 
-The backfill runs from February 2011 (Google Panda) to today, with full coverage of Google ranking, indexing and serving updates from February 2022, when the Google Search Status Dashboard history begins.
+### Feeds filtered by platform or search type
+
+Each platform and search type has its own JSON Feed and RSS feed, so a dashboard or feed reader can subscribe to only the changes that matter for the traffic it shows.
+
+| Filter | JSON Feed | RSS |
+|---|---|---|
+| Google | [platform-google.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.json) | [platform-google.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.xml) |
+| Bing | [platform-bing.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.json) | [platform-bing.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.xml) |
+| Gemini | [platform-gemini.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.json) | [platform-gemini.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.xml) |
+| Copilot | [platform-copilot.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-copilot.json) | [platform-copilot.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-copilot.xml) |
+| ChatGPT | [platform-chatgpt.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.json) | [platform-chatgpt.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.xml) |
+| Perplexity | [platform-perplexity.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.json) | [platform-perplexity.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.xml) |
+| Claude | [platform-claude.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.json) | [platform-claude.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.xml) |
+| Traditional search | [type-traditional-search.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.json) | [type-traditional-search.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.xml) |
+| AI search | [type-ai-search.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.json) | [type-ai-search.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.xml) |
+| AI assistant | [type-ai-assistant.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-assistant.json) | [type-ai-assistant.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-assistant.xml) |
+| Developer API | [type-developer-api.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.json) | [type-developer-api.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.xml) |
+
+The search types are:
+
+- **Traditional search:** ranked results in Google and Bing, including Google Discover.
+- **AI search:** AI answers inside a search engine or answer engine (SGE, AI Overviews, AI Mode, Bing generative search, Copilot Search, Perplexity).
+- **AI assistant:** chat assistants (ChatGPT, the Gemini app, Copilot, Claude).
+- **Developer API:** search and grounding features in developer APIs.
+
+### Coverage
+
+The backfill runs from November 2003 (the Google Florida update) to today. Google ranking updates come from the Moz update history (confirmed updates only) and the Google Search Status Dashboard, which covers ranking, indexing and serving incidents from February 2022.
 
 ## Event fields
 
@@ -27,11 +54,13 @@ Each event is one file in [data/events/](data/events/), checked against [schema/
 | `start`, `end` | First and last day of the change. `end` is set for rollouts and outages and null for permanent changes. |
 | `announced` | The day the vendor first described the change. |
 | `date_precision` | `day`, `week` or `month`. |
-| `company`, `products` | Who made the change and which products it affects (for example `google-ai-overviews`, `chatgpt`). |
+| `platforms` | Where the traffic comes from: `google`, `bing`, `gemini`, `copilot`, `chatgpt`, `perplexity`, `claude`. |
+| `search_types` | `traditional-search`, `ai-search`, `ai-assistant` or `developer-api`. |
+| `company`, `products` | Who made the change and which products it affects (for example `google-ai-overviews`, `chatgpt`). `platforms` and `search_types` are derived from `products`. |
 | `category` | `ranking-update`, `search-feature`, `retrieval-change`, `model-release`, `availability-expansion`, `ads`, `measurement`, `publisher-controls` or `outage`. |
 | `impact` | `high` when the change is likely to move traffic for many sites, otherwise `medium`. |
 | `regions` | `global`, `EU`, or two-letter country codes. |
-| `evidence` | `announced` by the vendor, or `observed` when the vendor did not announce it. |
+| `evidence` | `announced` by the vendor; `curated` for confirmed Google updates sourced from the Moz or Search Engine Journal history; `observed` when the vendor did not announce the change. |
 | `source`, `additional_sources` | The vendor's announcement and any other official pages. |
 
 ## Overlaying changepoints on a traffic chart
@@ -46,9 +75,11 @@ traffic = pd.read_csv("ga4_daily_sessions.csv", parse_dates=["date"])
 events = pd.read_csv("https://jroakes.github.io/search-ai-changepoints/events.csv",
                      parse_dates=["start", "end"])
 
-# Keep high-impact events inside the chart's date range.
+# Keep high-impact traditional search events inside the chart's date range.
 lo, hi = traffic["date"].min(), traffic["date"].max()
-events = events[(events["impact"] == "high") & events["start"].between(lo, hi)]
+events = events[(events["impact"] == "high")
+                & events["search_types"].str.contains("traditional-search")
+                & events["start"].between(lo, hi)]
 
 fig, ax = plt.subplots(figsize=(14, 5))
 ax.plot(traffic["date"], traffic["sessions"], color="#333")
@@ -64,7 +95,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-Filter by `products` or `company` to match the traffic source you are charting (for example `chatgpt` events against ChatGPT referral sessions). A changepoint on the same date as a traffic shift is a lead to investigate, not proof that the change caused it.
+Filter on `platforms` or `search_types` to match the traffic you are charting: `traditional-search` events against Google organic sessions, `chatgpt` events against ChatGPT referral sessions, and so on. Both columns hold semicolon-separated values in the CSV. A changepoint on the same date as a traffic shift is a lead to investigate, not proof that the change caused it.
 
 ## How the feed stays current
 
@@ -101,7 +132,7 @@ python scripts/build_feeds.py      # rebuild docs/
 
 ## Limits
 
-- Google core updates from 2018 to 2021 are missing because Google announced them on social media rather than on its own sites, and the Status Dashboard history starts in 2022.
+- Google updates before 2022 depend on the Moz history and Google's own posts. Updates Google never confirmed are left out, even when many sites saw ranking changes.
 - Vendors sometimes change things without saying so. The weekly search for unannounced changes catches some of these, but not all.
 - Dates are the vendor's dates. A rollout can reach a given country or site days after the stated start.
 

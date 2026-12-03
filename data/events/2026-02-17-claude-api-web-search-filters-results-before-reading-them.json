@@ -3,6 +3,12 @@
   "title": "Claude API web search filters results before reading them",
   "summary": "Anthropic updated the web search and web fetch tools in its API so Claude can run code that filters search results before they are added to its answer context.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
   "products": [
     "claude-api"
   ],

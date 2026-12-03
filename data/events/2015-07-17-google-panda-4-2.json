@@ -1,0 +1,32 @@
+{
+  "id": "2015-07-17-google-panda-4-2",
+  "title": "Google Panda 4.2",
+  "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. Google said this rollout would take several months.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2015-07-17",
+  "end": null,
+  "announced": "2015-07-17",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

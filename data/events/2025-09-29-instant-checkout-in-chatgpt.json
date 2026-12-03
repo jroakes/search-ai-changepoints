@@ -3,6 +3,12 @@
   "title": "Instant Checkout in ChatGPT",
   "summary": "OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

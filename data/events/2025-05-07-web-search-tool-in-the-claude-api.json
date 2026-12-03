@@ -3,6 +3,12 @@
   "title": "Web search tool in the Claude API",
   "summary": "Anthropic released a web search tool in its API, letting developer apps ground Claude's answers in live web results with citations.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
   "products": [
     "claude-api"
   ],

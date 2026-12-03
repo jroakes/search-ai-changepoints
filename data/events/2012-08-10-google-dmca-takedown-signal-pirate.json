@@ -1,0 +1,32 @@
+{
+  "id": "2012-08-10-google-dmca-takedown-signal-pirate",
+  "title": "Google DMCA takedown signal (Pirate)",
+  "summary": "Google began lowering rankings for sites that receive many valid copyright removal notices.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-08-10",
+  "end": null,
+  "announced": "2012-08-10",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://search.googleblog.com/2012/08/an-update-to-our-search-algorithms.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2013-05-22-google-penguin-2-0",
+  "title": "Google Penguin 2.0",
+  "summary": "Google released a new generation of the Penguin algorithm that looks deeper into a site's links. Google said it affected about 2.3% of English queries.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2013-05-22",
+  "end": null,
+  "announced": "2013-05-22",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2007-05-16-google-universal-search",
+  "title": "Google Universal Search",
+  "summary": "Google began mixing news, video, images, local and book results into its main search results page.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2007-05-16",
+  "end": null,
+  "announced": "2007-05-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2007/05/universal-search-best-answer-is-still.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

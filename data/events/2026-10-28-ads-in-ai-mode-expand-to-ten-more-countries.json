@@ -3,6 +3,12 @@
   "title": "Ads in AI Mode expand to ten more countries",
   "summary": "Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-mode"
   ],

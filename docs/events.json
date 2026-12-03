@@ -1,9 +1,341 @@
 [
   {
+    "id": "2003-11-16-google-florida-update",
+    "title": "Google Florida update",
+    "summary": "Google made a large ranking change aimed at keyword-stuffed and low-value commercial pages shortly before the holiday shopping season. It is widely regarded as the first major Google ranking update.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2003-11-16",
+    "end": null,
+    "announced": "2003-11-16",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2004-02-01-google-brandy-update",
+    "title": "Google Brandy update",
+    "summary": "Google expanded its index and changed how it weighs anchor text and the relevance of linking pages.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2004-02-01",
+    "end": null,
+    "announced": "2004-02-01",
+    "date_precision": "month",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2005-05-01-google-bourbon-update",
+    "title": "Google Bourbon update",
+    "summary": "Google rolled out a set of quality changes, including changes to how duplicate content and canonical versions of pages are handled.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2005-05-01",
+    "end": null,
+    "announced": "2005-05-01",
+    "date_precision": "month",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2005-06-28-google-personalized-search-for-signed-in-users",
+    "title": "Google personalized search for signed-in users",
+    "summary": "Google began using a signed-in person's search history to adjust their results.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2005-06-28",
+    "end": null,
+    "announced": "2005-06-28",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2005/06/search-gets-personal.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2005-10-01-google-jagger-update",
+    "title": "Google Jagger update",
+    "summary": "Google rolled out a multi-stage update aimed at low-quality links, including reciprocal links, link farms and paid links.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2005-10-01",
+    "end": null,
+    "announced": "2005-10-01",
+    "date_precision": "month",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2005-12-01-google-big-daddy-infrastructure-update",
+    "title": "Google Big Daddy infrastructure update",
+    "summary": "Google rolled out new crawling and indexing infrastructure that changed how it handles redirects and canonical URLs.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2005-12-01",
+    "end": null,
+    "announced": "2005-12-01",
+    "date_precision": "month",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2007-05-16-google-universal-search",
+    "title": "Google Universal Search",
+    "summary": "Google began mixing news, video, images, local and book results into its main search results page.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2007-05-16",
+    "end": null,
+    "announced": "2007-05-16",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2007/05/universal-search-best-answer-is-still.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2010-05-01-google-may-day-update",
+    "title": "Google May Day update",
+    "summary": "Google changed ranking for long-tail queries, which lowered traffic to sites with many thin pages.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2010-05-01",
+    "end": null,
+    "announced": "2010-05-01",
+    "date_precision": "month",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2010-06-08-google-caffeine-indexing-system",
+    "title": "Google Caffeine indexing system",
+    "summary": "Google finished moving to Caffeine, a new indexing system that Google said returned 50% fresher results.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2010-06-08",
+    "end": null,
+    "announced": "2010-06-08",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2010/06/our-new-search-index-caffeine.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2010-09-08-google-instant-results-while-typing",
+    "title": "Google Instant results while typing",
+    "summary": "Google began showing results that update as a person types a query, starting in the US and six other countries.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2010-09-08",
+    "end": null,
+    "announced": "2010-09-08",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "US",
+      "UK",
+      "DE",
+      "FR",
+      "IT",
+      "ES",
+      "RU"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2010/09/search-now-faster-than-speed-of-type.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2011-02-24-google-panda-quality-update",
     "title": "Google Panda quality update",
     "summary": "Google changed its ranking to lower low-quality sites and raise sites with original, useful content. Google said the change noticeably affected about 11.8% of US queries.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -26,10 +358,560 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2011-04-11-google-panda-expands-to-all-english-queries",
+    "title": "Google Panda expands to all English queries",
+    "summary": "Google rolled out the Panda quality algorithm to all English-language queries worldwide and added signals from users who block sites.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-04-11",
+    "end": null,
+    "announced": "2011-04-11",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2011/04/high-quality-sites-algorithm-goes",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-05-09-google-panda-refresh-panda-2-1",
+    "title": "Google Panda refresh (Panda 2.1)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-05-09",
+    "end": null,
+    "announced": "2011-05-09",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-06-21-google-panda-refresh-panda-2-2",
+    "title": "Google Panda refresh (Panda 2.2)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-06-21",
+    "end": null,
+    "announced": "2011-06-21",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-07-23-google-panda-refresh-panda-2-3",
+    "title": "Google Panda refresh (Panda 2.3)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-07-23",
+    "end": null,
+    "announced": "2011-07-23",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-08-12-google-panda-expands-to-more-languages-panda-2-4",
+    "title": "Google Panda expands to more languages (Panda 2.4)",
+    "summary": "Google rolled out the Panda quality algorithm to all languages except Chinese, Japanese and Korean.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-08-12",
+    "end": null,
+    "announced": "2011-08-12",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2011/08/high-quality-sites-algorithm-launched",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-09-28-google-panda-refresh-panda-2-5",
+    "title": "Google Panda refresh (Panda 2.5)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-09-28",
+    "end": null,
+    "announced": "2011-09-28",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-10-05-google-panda-refresh-panda-flux",
+    "title": "Google Panda refresh (Panda flux)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. Google said several smaller Panda changes would follow in the next weeks.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-10-05",
+    "end": null,
+    "announced": "2011-10-05",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-10-18-google-encrypts-searches-for-signed-in-users",
+    "title": "Google encrypts searches for signed-in users",
+    "summary": "Google began encrypting searches for signed-in users on google.com, which removed the search query from the referrer passed to websites. Analytics tools began reporting these keywords as \"(not provided)\".",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "measurement",
+    "start": "2011-10-18",
+    "end": null,
+    "announced": "2011-10-18",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2011/10/making-search-more-secure.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-11-03-google-freshness-update",
+    "title": "Google freshness update",
+    "summary": "Google changed ranking to favor more recent results for time-sensitive searches. Google said the change noticeably affected about 35% of searches.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-11-03",
+    "end": null,
+    "announced": "2011-11-03",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2011/11/giving-you-fresher-more-recent-search.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2011-11-18-google-panda-refresh-panda-3-1",
+    "title": "Google Panda refresh (Panda 3.1)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2011-11-18",
+    "end": null,
+    "announced": "2011-11-18",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-01-10-google-search-plus-your-world",
+    "title": "Google Search plus Your World",
+    "summary": "Google began adding Google+ posts, photos and profiles from a signed-in person's network to their search results.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2012-01-10",
+    "end": null,
+    "announced": "2012-01-10",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://googleblog.blogspot.com/2012/01/search-plus-your-world.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-01-18-google-panda-refresh-panda-3-2",
+    "title": "Google Panda refresh (Panda 3.2)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-01-18",
+    "end": null,
+    "announced": "2012-01-18",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-01-19-google-page-layout-algorithm",
+    "title": "Google page layout algorithm",
+    "summary": "Google began lowering rankings for pages with too many ads above the fold and little content visible on load. Google said it affected less than 1% of searches.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-01-19",
+    "end": null,
+    "announced": "2012-01-19",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://search.googleblog.com/2012/01/page-layout-algorithm-improvement.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-02-27-google-panda-refresh-panda-3-3",
+    "title": "Google Panda refresh (Panda 3.3)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-02-27",
+    "end": null,
+    "announced": "2012-02-27",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-02-27-google-venice-local-results-update",
+    "title": "Google Venice local results update",
+    "summary": "Google began showing results based on a person's location more often for general queries, which raised the visibility of local businesses.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-02-27",
+    "end": null,
+    "announced": "2012-02-27",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-03-23-google-panda-refresh-panda-3-4",
+    "title": "Google Panda refresh (Panda 3.4)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-03-23",
+    "end": null,
+    "announced": "2012-03-23",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-04-19-google-panda-refresh-panda-3-5",
+    "title": "Google Panda refresh (Panda 3.5)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-04-19",
+    "end": null,
+    "announced": "2012-04-19",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2012-04-24-google-penguin-webspam-update",
     "title": "Google Penguin webspam update",
     "summary": "Google released a ranking change aimed at sites that break its quality guidelines, such as keyword stuffing and link schemes. Google said it affected about 3.1% of English queries.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -52,10 +934,914 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2012-04-27-google-panda-refresh-panda-3-6",
+    "title": "Google Panda refresh (Panda 3.6)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-04-27",
+    "end": null,
+    "announced": "2012-04-27",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-05-16-google-knowledge-graph",
+    "title": "Google Knowledge Graph",
+    "summary": "Google began showing Knowledge Graph panels with facts about people, places and things next to search results, starting in US English.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2012-05-16",
+    "end": null,
+    "announced": "2012-05-16",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-05-25-google-penguin-refresh-penguin-1-1",
+    "title": "Google Penguin refresh (Penguin 1.1)",
+    "summary": "Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-05-25",
+    "end": null,
+    "announced": "2012-05-25",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-06-08-google-panda-refresh-panda-3-7",
+    "title": "Google Panda refresh (Panda 3.7)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-06-08",
+    "end": null,
+    "announced": "2012-06-08",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-06-25-google-panda-refresh-panda-3-8",
+    "title": "Google Panda refresh (Panda 3.8)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-06-25",
+    "end": null,
+    "announced": "2012-06-25",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-07-24-google-panda-refresh-panda-3-9",
+    "title": "Google Panda refresh (Panda 3.9)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-07-24",
+    "end": null,
+    "announced": "2012-07-24",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-08-10-google-dmca-takedown-signal-pirate",
+    "title": "Google DMCA takedown signal (Pirate)",
+    "summary": "Google began lowering rankings for sites that receive many valid copyright removal notices.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-08-10",
+    "end": null,
+    "announced": "2012-08-10",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://search.googleblog.com/2012/08/an-update-to-our-search-algorithms.html",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-08-20-google-panda-refresh-panda-3-9-1",
+    "title": "Google Panda refresh (Panda 3.9.1)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-08-20",
+    "end": null,
+    "announced": "2012-08-20",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-09-18-google-panda-refresh-panda-3-9-2",
+    "title": "Google Panda refresh (Panda 3.9.2)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-09-18",
+    "end": null,
+    "announced": "2012-09-18",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-09-27-google-exact-match-domain-update",
+    "title": "Google exact-match domain update",
+    "summary": "Google lowered rankings for low-quality sites whose domain names match search queries exactly.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-09-27",
+    "end": null,
+    "announced": "2012-09-27",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-09-27-google-panda-update-panda-20",
+    "title": "Google Panda update (Panda 20)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. This was a larger update than the refreshes before it.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-09-27",
+    "end": null,
+    "announced": "2012-09-27",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-10-05-google-penguin-refresh-penguin-3",
+    "title": "Google Penguin refresh (Penguin 3)",
+    "summary": "Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-10-05",
+    "end": null,
+    "announced": "2012-10-05",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-10-09-google-page-layout-algorithm-refresh",
+    "title": "Google page layout algorithm refresh",
+    "summary": "Google refreshed the page layout algorithm that lowers rankings for pages with too many ads above the fold.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-10-09",
+    "end": null,
+    "announced": "2012-10-09",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-11-05-google-panda-refresh-panda-21",
+    "title": "Google Panda refresh (Panda 21)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-11-05",
+    "end": null,
+    "announced": "2012-11-05",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-11-21-google-panda-refresh-panda-22",
+    "title": "Google Panda refresh (Panda 22)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-11-21",
+    "end": null,
+    "announced": "2012-11-21",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2012-12-21-google-panda-refresh-panda-23",
+    "title": "Google Panda refresh (Panda 23)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2012-12-21",
+    "end": null,
+    "announced": "2012-12-21",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2013-01-22-google-panda-refresh-panda-24",
+    "title": "Google Panda refresh (Panda 24)",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2013-01-22",
+    "end": null,
+    "announced": "2013-01-22",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2013-05-22-google-penguin-2-0",
+    "title": "Google Penguin 2.0",
+    "summary": "Google released a new generation of the Penguin algorithm that looks deeper into a site's links. Google said it affected about 2.3% of English queries.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2013-05-22",
+    "end": null,
+    "announced": "2013-05-22",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2013-07-18-google-panda-update-softens-earlier-demotions",
+    "title": "Google Panda update softens earlier demotions",
+    "summary": "Google released a Panda update that relaxed some earlier demotions, and some sites recovered traffic.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2013-07-18",
+    "end": null,
+    "announced": "2013-07-18",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2013-08-20-google-hummingbird",
+    "title": "Google Hummingbird",
+    "summary": "Google replaced its core search algorithm with Hummingbird, which interprets the meaning of whole queries rather than matching individual words.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2013-08-20",
+    "end": null,
+    "announced": "2013-08-20",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2013-10-04-google-penguin-2-1",
+    "title": "Google Penguin 2.1",
+    "summary": "Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2013-10-04",
+    "end": null,
+    "announced": "2013-10-04",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-02-06-google-page-layout-algorithm-refresh-3",
+    "title": "Google page layout algorithm refresh (3)",
+    "summary": "Google refreshed the page layout algorithm that lowers rankings for pages with too many ads above the fold.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-02-06",
+    "end": null,
+    "announced": "2014-02-06",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-05-19-google-panda-4-0",
+    "title": "Google Panda 4.0",
+    "summary": "Google released a major Panda update, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-05-19",
+    "end": null,
+    "announced": "2014-05-19",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-07-24-google-pigeon-local-search-update",
+    "title": "Google Pigeon local search update",
+    "summary": "Google changed local search ranking to rely more on its web ranking signals, which shifted local results and map packs in the US.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-07-24",
+    "end": null,
+    "announced": "2014-07-24",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-08-06-google-uses-https-as-a-ranking-signal",
+    "title": "Google uses HTTPS as a ranking signal",
+    "summary": "Google began using HTTPS as a light ranking signal. Google said it affected fewer than 1% of queries at launch.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-08-06",
+    "end": null,
+    "announced": "2014-08-06",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-09-23-google-panda-4-1",
+    "title": "Google Panda 4.1",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-09-23",
+    "end": null,
+    "announced": "2014-09-23",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-10-17-google-penguin-3-0",
+    "title": "Google Penguin 3.0",
+    "summary": "Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-10-17",
+    "end": null,
+    "announced": "2014-10-17",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2014-12-22-google-pigeon-local-update-expands-to-the-uk-canada-and-aust",
+    "title": "Google Pigeon local update expands to the UK, Canada and Australia",
+    "summary": "Google expanded the Pigeon local search changes to English-language results in the UK, Canada and Australia.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2014-12-22",
+    "end": null,
+    "announced": "2014-12-22",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "UK",
+      "CA",
+      "AU"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2015-04-21-google-mobile-friendly-ranking-update",
     "title": "Google mobile-friendly ranking update",
     "summary": "Google began using whether a page works well on phones as a ranking signal in mobile search results, in all languages worldwide.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -80,10 +1866,144 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2015-05-03-google-quality-update-may-2015",
+    "title": "Google quality update (May 2015)",
+    "summary": "Google confirmed a change to how its core ranking systems assess page quality.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2015-05-03",
+    "end": null,
+    "announced": "2015-05-03",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2015-07-17-google-panda-4-2",
+    "title": "Google Panda 4.2",
+    "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content. Google said this rollout would take several months.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2015-07-17",
+    "end": null,
+    "announced": "2015-07-17",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2015-10-26-google-rankbrain",
+    "title": "Google RankBrain",
+    "summary": "Google said it had been using RankBrain, a machine-learning system, to help interpret search queries, especially ones it had not seen before.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2015-10-26",
+    "end": null,
+    "announced": "2015-10-26",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2016-05-12-google-mobile-friendly-signal-strengthened",
+    "title": "Google mobile-friendly signal strengthened",
+    "summary": "Google increased the effect of mobile-friendliness on mobile search rankings.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2016-05-12",
+    "end": null,
+    "announced": "2016-05-12",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2016-09-23-google-penguin-becomes-part-of-the-core-algorithm",
     "title": "Google Penguin becomes part of the core algorithm",
     "summary": "Google made Penguin run in real time as part of its core ranking systems, so link spam signals update as pages are recrawled instead of in periodic refreshes.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -106,10 +2026,112 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2017-01-10-google-intrusive-interstitials-signal",
+    "title": "Google intrusive interstitials signal",
+    "summary": "Google began lowering mobile rankings for pages that show intrusive pop-ups or interstitials when a visitor arrives from search.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2017-01-10",
+    "end": null,
+    "announced": "2016-08-23",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2017-06-20-google-for-jobs",
+    "title": "Google for Jobs",
+    "summary": "Google began showing job listings from many sites in a jobs box in US search results.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2017-06-20",
+    "end": null,
+    "announced": "2017-06-20",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2017/06/connect-to-job-seekers-with-google",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2018-03-08-google-core-update-march-2018",
+    "title": "Google core update (March 2018)",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2018-03-08",
+    "end": null,
+    "announced": "2018-03-12",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/973241543636148225",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2018-03-26-google-begins-mobile-first-indexing",
     "title": "Google begins mobile-first indexing",
     "summary": "Google began moving sites to mobile-first indexing, which means it uses the mobile version of a page for indexing and ranking. The move continued site by site over several years.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -132,10 +2154,272 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2018-04-17-google-core-update-april-2018",
+    "title": "Google core update (April 2018)",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2018-04-17",
+    "end": null,
+    "announced": "2018-04-17",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2018-07-09-google-speed-update-for-mobile",
+    "title": "Google speed update for mobile",
+    "summary": "Google began using page speed as a ranking factor in mobile search. Google said it would affect only the slowest pages and a small share of queries.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2018-07-09",
+    "end": null,
+    "announced": "2018-01-17",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2018-08-01-google-core-update-august-2018",
+    "title": "Google core update (August 2018)",
+    "summary": "Google released a broad core update to its ranking systems. Health and finance sites saw some of the largest changes.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2018-08-01",
+    "end": null,
+    "announced": "2018-08-01",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1024691872025833472",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2019-03-12-google-march-2019-core-update",
+    "title": "Google March 2019 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2019-03-12",
+    "end": null,
+    "announced": "2019-03-13",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1105842166788587520",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2019-04-05-google-deindexing-bug",
+    "title": "Google deindexing bug",
+    "summary": "A Google bug removed a large number of pages from its index for several days before Google restored them.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "outage",
+    "start": "2019-04-05",
+    "end": "2019-04-11",
+    "announced": "2019-04-05",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2019-06-03-google-june-2019-core-update",
+    "title": "Google June 2019 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2019-06-03",
+    "end": null,
+    "announced": "2019-06-02",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1135275028834947073",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2019-06-06-google-site-diversity-update",
+    "title": "Google site diversity update",
+    "summary": "Google changed results so that one site usually shows no more than two results in the top listings for a query.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2019-06-06",
+    "end": null,
+    "announced": "2019-06-06",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2019-09-24-google-september-2019-core-update",
+    "title": "Google September 2019 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2019-09-24",
+    "end": null,
+    "announced": "2019-09-24",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1176473923833225221",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2019-10-25-google-uses-bert-language-models-in-search",
     "title": "Google uses BERT language models in Search",
     "summary": "Google began using BERT language models to understand search queries. Google said the change affected about 1 in 10 English searches in the US.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -162,6 +2446,12 @@
     "title": "Bing uses BERT-style language models for ranking",
     "summary": "Microsoft said Bing had applied transformer language models to its search results worldwide, which it called its largest improvement in search quality that year.",
     "company": "Microsoft",
+    "platforms": [
+      "bing"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "bing"
     ],
@@ -184,10 +2474,212 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2019-12-09-google-bert-expands-to-more-than-70-languages",
+    "title": "Google BERT expands to more than 70 languages",
+    "summary": "Google expanded its use of BERT language models in Search to more than 70 languages.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2019-12-09",
+    "end": null,
+    "announced": "2019-12-09",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2020-01-13-google-january-2020-core-update",
+    "title": "Google January 2020 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2020-01-13",
+    "end": "2020-01-16",
+    "announced": "2020-01-13",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1216752087515586560",
+      "publisher": "Google"
+    },
+    "additional_sources": [
+      "https://x.com/searchliaison/status/1217813393689673728"
+    ],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2020-01-22-google-removes-duplicate-listings-for-featured-snippets",
+    "title": "Google removes duplicate listings for featured snippets",
+    "summary": "Google stopped showing a page in the regular results when the same page appears in the featured snippet, which changed rankings and click-through rates for many pages.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2020-01-22",
+    "end": null,
+    "announced": "2020-01-22",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2020-05-04-google-may-2020-core-update",
+    "title": "Google May 2020 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2020-05-04",
+    "end": "2020-05-18",
+    "announced": "2020-05-04",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1257376879172038656",
+      "publisher": "Google"
+    },
+    "additional_sources": [
+      "https://x.com/searchliaison/status/1262422181515980801"
+    ],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2020-12-03-google-december-2020-core-update",
+    "title": "Google December 2020 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2020-12-03",
+    "end": "2020-12-16",
+    "announced": "2020-12-03",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1334521448074006530",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2021-02-10-google-passage-ranking",
+    "title": "Google passage ranking",
+    "summary": "Google began ranking individual passages within pages for US English queries. Google said it would affect about 7% of queries.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-02-10",
+    "end": null,
+    "announced": "2020-10-15",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "US"
+    ],
+    "source": {
+      "url": "https://blog.google/products-and-platforms/products/search/search-on/",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2021-04-08-google-product-reviews-update-april-2021",
     "title": "Google product reviews update (April 2021)",
     "summary": "Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -210,10 +2702,50 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2021-06-02-google-june-2021-core-update",
+    "title": "Google June 2021 core update",
+    "summary": "Google released a broad core update to its ranking systems. Google said some of the planned changes would follow in a July update.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-06-02",
+    "end": "2021-06-12",
+    "announced": "2021-06-02",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://support.google.com/webmasters/thread/112125942",
+      "publisher": "Google"
+    },
+    "additional_sources": [
+      "https://x.com/searchliaison/status/1400135428909371398"
+    ],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2021-06-15-google-page-experience-update-for-mobile",
     "title": "Google page experience update for mobile",
     "summary": "Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from mid-June through the end of August 2021.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -236,10 +2768,82 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2021-06-23-google-june-2021-spam-updates",
+    "title": "Google June 2021 spam updates",
+    "summary": "Google released two spam updates in late June, one on June 23 and a second on June 28.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-06-23",
+    "end": "2021-06-29",
+    "announced": "2021-06-23",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/searchliaison/status/1407745802798178305",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2021-07-01-google-july-2021-core-update",
+    "title": "Google July 2021 core update",
+    "summary": "Google released a broad core update to its ranking systems. It completed changes that Google had held back from the June 2021 core update.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-07-01",
+    "end": "2021-07-12",
+    "announced": "2021-06-02",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://support.google.com/webmasters/thread/112125942",
+      "publisher": "Google"
+    },
+    "additional_sources": [
+      "https://x.com/searchliaison/status/1410629484911349761"
+    ],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2021-07-26-google-link-spam-update-july-2021",
     "title": "Google link spam update (July 2021)",
     "summary": "Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -262,10 +2866,146 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2021-08-16-google-changes-how-page-titles-are-generated",
+    "title": "Google changes how page titles are generated",
+    "summary": "Google began rewriting many page titles in search results, using text such as headings instead of the title tag more often.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2021-08-16",
+    "end": null,
+    "announced": "2021-08-16",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2021/08/update-to-generating-page-titles",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2021-11-03-google-november-2021-spam-update",
+    "title": "Google November 2021 spam update",
+    "summary": "Google released a spam update ahead of the November 2021 core update.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-11-03",
+    "end": "2021-11-11",
+    "announced": "2021-11-03",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2021-11-17-google-november-2021-core-update",
+    "title": "Google November 2021 core update",
+    "summary": "Google released a broad core update to its ranking systems.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-11-17",
+    "end": "2021-11-30",
+    "announced": "2021-11-17",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "high",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://x.com/googlesearchc/status/1460970568128385031",
+      "publisher": "Google"
+    },
+    "additional_sources": [
+      "https://x.com/googlesearchc/status/1465725102117593091"
+    ],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "2021-12-01-google-december-2021-product-reviews-update",
+    "title": "Google December 2021 product reviews update",
+    "summary": "Google released a second product reviews update that rewards in-depth reviews over thin review content, for English searches.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2021-12-01",
+    "end": "2021-12-21",
+    "announced": "2021-12-01",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2021/12/product-reviews-update-and-your-site",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2022-02-22-google-page-experience-update-for-desktop",
     "title": "Google page experience update for desktop",
     "summary": "Google extended page experience signals, including Core Web Vitals, to desktop ranking. The rollout took about 9 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -292,6 +3032,12 @@
     "title": "Google March 2022 product reviews update",
     "summary": "Google released the March 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -318,6 +3064,12 @@
     "title": "Google May 2022 core update",
     "summary": "Google released the May 2022 core update, a broad change to its core ranking systems. The rollout took about 15 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -344,6 +3096,12 @@
     "title": "Google July 2022 product reviews update",
     "summary": "Google released the July 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -370,6 +3128,12 @@
     "title": "Google August 2022 helpful content update",
     "summary": "Google released the August 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 15 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -398,6 +3162,12 @@
     "title": "Google September 2022 core update",
     "summary": "Google released the September 2022 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -424,6 +3194,12 @@
     "title": "Google September 2022 product reviews update",
     "summary": "Google released the September 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -450,6 +3226,12 @@
     "title": "Google October 2022 spam update",
     "summary": "Google released the October 2022 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -476,6 +3258,12 @@
     "title": "ChatGPT launches",
     "summary": "OpenAI released ChatGPT as a free research preview.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -502,6 +3290,12 @@
     "title": "Google December 2022 helpful content update",
     "summary": "Google released the December 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 38 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -528,6 +3322,12 @@
     "title": "Google December 2022 link spam update",
     "summary": "Google released the December 2022 link spam update, which discounts links that exist to manipulate rankings. The rollout took about 29 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -554,8 +3354,16 @@
     "title": "New Bing with AI chat answers",
     "summary": "Microsoft announced a new Bing with chat answers built on an OpenAI model and opened a limited preview with a waitlist.",
     "company": "Microsoft",
-    "products": [
+    "platforms": [
       "bing",
+      "copilot"
+    ],
+    "search_types": [
+      "ai-search",
+      "ai-assistant"
+    ],
+    "products": [
+      "bing-ai-search",
       "copilot"
     ],
     "category": "search-feature",
@@ -581,6 +3389,12 @@
     "title": "Google February 2023 product reviews update",
     "summary": "Google released the February 2023 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -607,6 +3421,12 @@
     "title": "Claude introduced",
     "summary": "Anthropic released Claude and Claude Instant to businesses and developers through its API.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
     "products": [
       "claude-api"
     ],
@@ -633,9 +3453,14 @@
     "title": "GPT-4 released",
     "summary": "OpenAI released GPT-4 to ChatGPT Plus subscribers and to developers through a waitlist.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2023-03-14",
@@ -660,6 +3485,12 @@
     "title": "Google March 2023 core update",
     "summary": "Google released the March 2023 core update, a broad change to its core ranking systems. The rollout took about 13 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -686,6 +3517,12 @@
     "title": "Bard opens to the public in the US and UK",
     "summary": "Google opened Bard, its chat assistant, to adults in the US and UK through a waitlist.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "gemini-app"
     ],
@@ -713,6 +3550,12 @@
     "title": "ChatGPT plugins and web browsing alpha",
     "summary": "OpenAI added plugins to ChatGPT, including a browsing plugin that searched the web through the Bing API, for a small group of users.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -739,6 +3582,12 @@
     "title": "Google April 2023 reviews update",
     "summary": "Google released the April 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 13 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -765,8 +3614,13 @@
     "title": "Bing Chat opens to everyone",
     "summary": "Microsoft removed the waitlist for Bing Chat and opened it to anyone signed in with a Microsoft account.",
     "company": "Microsoft",
+    "platforms": [
+      "copilot"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "bing",
       "copilot"
     ],
     "category": "availability-expansion",
@@ -792,6 +3646,12 @@
     "title": "Search Generative Experience (SGE) announced in Search Labs",
     "summary": "Google announced the Search Generative Experience, AI answers at the top of search results, as an opt-in test in Search Labs for US English users. Access through the waitlist began in late May 2023.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-sge"
     ],
@@ -818,6 +3678,14 @@
     "title": "Bing becomes the default search engine in ChatGPT",
     "summary": "Microsoft announced that Bing would power web browsing in ChatGPT for paid users, with free users to follow.",
     "company": "Microsoft",
+    "platforms": [
+      "bing",
+      "chatgpt"
+    ],
+    "search_types": [
+      "traditional-search",
+      "ai-assistant"
+    ],
     "products": [
       "bing",
       "chatgpt"
@@ -845,6 +3713,12 @@
     "title": "Google News indexing issue",
     "summary": "Google reported a problem indexing content for Google News that lasted more than three weeks.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -871,9 +3745,14 @@
     "title": "Claude 2 and the claude.ai public beta",
     "summary": "Anthropic released Claude 2 and opened claude.ai to the public in the US and UK.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2023-07-11",
@@ -895,10 +3774,48 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2023-08-08-google-limits-how-to-and-faq-rich-results",
+    "title": "Google limits How-to and FAQ rich results",
+    "summary": "Google stopped showing How-to rich results and limited FAQ rich results to well-known government and health sites, which reduced the space some pages took up in search results.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2023-08-08",
+    "end": null,
+    "announced": "2023-08-08",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2023/08/howto-faq-changes",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2023-08-22-google-august-2023-core-update",
     "title": "Google August 2023 core update",
     "summary": "Google released the August 2023 core update, a broad change to its core ranking systems. The rollout took about 16 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -925,6 +3842,12 @@
     "title": "Google September 2023 helpful content update",
     "summary": "Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 13 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -951,6 +3874,12 @@
     "title": "Google October 2023 spam update",
     "summary": "Google released the October 2023 spam update, which improves how its systems detect and demote spam. The rollout took about 16 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -977,6 +3906,12 @@
     "title": "Google October 2023 core update",
     "summary": "Google released the October 2023 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1003,6 +3938,12 @@
     "title": "Ranking issue in Google Search",
     "summary": "Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1029,6 +3970,12 @@
     "title": "Google November 2023 core update",
     "summary": "Google released the November 2023 core update, a broad change to its core ranking systems. The rollout took about 26 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1055,9 +4002,14 @@
     "title": "GPT-4 Turbo with newer knowledge in ChatGPT",
     "summary": "OpenAI announced GPT-4 Turbo with knowledge through April 2023 and combined browsing, image generation and analysis into one GPT-4 model in ChatGPT.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2023-11-06",
@@ -1082,6 +4034,12 @@
     "title": "Google November 2023 reviews update",
     "summary": "Google released the November 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 29 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1108,6 +4066,12 @@
     "title": "SGE opt-in test expands to more than 120 countries",
     "summary": "Google expanded the Search Generative Experience test in Search Labs to more than 120 countries and territories and added four languages.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-sge"
     ],
@@ -1134,9 +4098,14 @@
     "title": "Bing Chat renamed Copilot",
     "summary": "Microsoft renamed Bing Chat and Bing Chat Enterprise to Copilot, with its own site at copilot.microsoft.com.",
     "company": "Microsoft",
+    "platforms": [
+      "copilot"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "copilot",
-      "bing"
+      "copilot"
     ],
     "category": "measurement",
     "start": "2023-11-15",
@@ -1161,9 +4130,14 @@
     "title": "Gemini 1.0 models and Bard with Gemini Pro",
     "summary": "Google introduced the Gemini 1.0 model family and moved Bard to Gemini Pro in English in more than 170 countries and territories.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "gemini-app",
-      "gemini-api"
+      "gemini-app"
     ],
     "category": "model-release",
     "start": "2023-12-06",
@@ -1188,6 +4162,12 @@
     "title": "Indexing issue in Google Search",
     "summary": "Google reported a problem indexing new content in Google Search that lasted about a week.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1214,6 +4194,12 @@
     "title": "Bard renamed Gemini and Gemini Advanced launched",
     "summary": "Google renamed Bard to Gemini, released Gemini mobile apps and added Gemini Advanced, a paid tier on the Ultra 1.0 model.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "gemini-app"
     ],
@@ -1240,9 +4226,14 @@
     "title": "Claude 3 model family",
     "summary": "Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2024-03-04",
@@ -1267,6 +4258,12 @@
     "title": "Google March 2024 core update",
     "summary": "Google released the March 2024 core update, a broad change to its core ranking systems. The rollout took about 45 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1295,6 +4292,12 @@
     "title": "Google March 2024 spam update",
     "summary": "Google released the March 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 15 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1317,13 +4320,50 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2024-05-06-google-begins-enforcing-site-reputation-abuse-policy",
+    "title": "Google begins enforcing its site reputation abuse policy",
+    "summary": "Google began taking action against third-party content published on established sites to benefit from their ranking signals, under a spam policy it announced in March 2024.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2024-05-06",
+    "end": null,
+    "announced": "2024-03-05",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2024-05-13-gpt-4o-released-with-browsing-for-free-users",
     "title": "GPT-4o released, with browsing for free users",
     "summary": "OpenAI released GPT-4o and gave free ChatGPT users access to it, including answers that browse the web.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2024-05-13",
@@ -1348,6 +4388,12 @@
     "title": "AI Overviews launch for everyone in the US",
     "summary": "Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews"
     ],
@@ -1374,6 +4420,12 @@
     "title": "Google narrows when AI Overviews appear",
     "summary": "After widely shared errors, Google said it had limited AI Overviews for nonsensical queries, satire and humor content and some health queries, and reduced its use of user-generated content in answers.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews"
     ],
@@ -1400,9 +4452,14 @@
     "title": "Claude 3.5 Sonnet",
     "summary": "Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2024-06-20",
@@ -1427,6 +4484,12 @@
     "title": "Google June 2024 spam update",
     "summary": "Google released the June 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1449,13 +4512,50 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2024-06-25-google-ends-continuous-scroll-on-desktop",
+    "title": "Google ends continuous scroll on desktop search results",
+    "summary": "Google stopped loading more results automatically as people scroll on desktop and returned to numbered result pages, which reduced impressions recorded for results beyond the first page.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "search-feature",
+    "start": "2024-06-25",
+    "end": null,
+    "announced": "2024-06-25",
+    "date_precision": "day",
+    "evidence": "curated",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://moz.com/google-algorithm-change",
+      "publisher": "Moz Google Algorithm Update History"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2024-07-18-gpt-4o-mini-replaces-gpt-3-5-in-chatgpt",
     "title": "GPT-4o mini replaces GPT-3.5 in ChatGPT",
     "summary": "OpenAI released GPT-4o mini and made it the model for free users in place of GPT-3.5.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2024-07-18",
@@ -1480,8 +4580,14 @@
     "title": "Bing generative search preview",
     "summary": "Microsoft began showing AI-generated search result layouts to a small share of Bing queries.",
     "company": "Microsoft",
-    "products": [
+    "platforms": [
       "bing"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
+    "products": [
+      "bing-ai-search"
     ],
     "category": "search-feature",
     "start": "2024-07-24",
@@ -1506,6 +4612,12 @@
     "title": "SearchGPT prototype",
     "summary": "OpenAI opened a waitlist for SearchGPT, a prototype search product with cited answers, and described the OAI-SearchBot crawler.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -1532,6 +4644,12 @@
     "title": "AI Overviews expand to six more countries with new link display",
     "summary": "Google brought AI Overviews to the UK, India, Japan, Indonesia, Mexico and Brazil and added a right-hand link display on desktop in all launched countries.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews"
     ],
@@ -1563,6 +4681,12 @@
     "title": "Google August 2024 core update",
     "summary": "Google released the August 2024 core update, a broad change to its core ranking systems. The rollout took about 19 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1589,6 +4713,12 @@
     "title": "Ranking issue in Google Search",
     "summary": "Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1615,9 +4745,14 @@
     "title": "OpenAI o1-preview reasoning model",
     "summary": "OpenAI released o1-preview and o1-mini, its first models that reason before answering, to paid ChatGPT users.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2024-09-12",
@@ -1642,8 +4777,14 @@
     "title": "Bing generative search rolls out in the US",
     "summary": "Microsoft began showing Bing generative search for informational queries to US users and added a Deep search button to trigger it.",
     "company": "Microsoft",
-    "products": [
+    "platforms": [
       "bing"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
+    "products": [
+      "bing-ai-search"
     ],
     "category": "search-feature",
     "start": "2024-10-01",
@@ -1668,9 +4809,14 @@
     "title": "Upgraded Claude 3.5 Sonnet and computer use",
     "summary": "Anthropic released an upgraded Claude 3.5 Sonnet and a public beta of computer use in the API.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2024-10-22",
@@ -1695,6 +4841,12 @@
     "title": "AI Overviews expand to more than 100 countries",
     "summary": "Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews"
     ],
@@ -1721,6 +4873,12 @@
     "title": "ChatGPT search launches for paid users",
     "summary": "OpenAI added web search to ChatGPT for paid plans, with answers that link to the sources used.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -1747,6 +4905,12 @@
     "title": "Google November 2024 core update",
     "summary": "Google released the November 2024 core update, a broad change to its core ranking systems. The rollout took about 24 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1773,6 +4937,12 @@
     "title": "Perplexity begins testing ads",
     "summary": "Perplexity began testing sponsored follow-up questions in answers for US users.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -1799,6 +4969,12 @@
     "title": "Perplexity shopping for Pro users",
     "summary": "Perplexity added product cards and one-click checkout to answers for US Pro subscribers.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -1821,10 +4997,48 @@
     "last_verified": "2026-12-03"
   },
   {
+    "id": "2024-11-19-google-widens-its-site-reputation-abuse-policy",
+    "title": "Google widens its site reputation abuse policy",
+    "summary": "Google updated its site reputation abuse policy to cover third-party content on a site even when the site owner is involved in producing it.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "start": "2024-11-19",
+    "end": null,
+    "announced": "2024-11-19",
+    "date_precision": "day",
+    "evidence": "announced",
+    "impact": "medium",
+    "regions": [
+      "global"
+    ],
+    "source": {
+      "url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse",
+      "publisher": "Google"
+    },
+    "additional_sources": [],
+    "added": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  {
     "id": "2024-12-12-google-december-2024-core-update",
     "title": "Google December 2024 core update",
     "summary": "Google released the December 2024 core update, a broad change to its core ranking systems. The rollout took about 6 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1851,6 +5065,12 @@
     "title": "ChatGPT search opens to all logged-in users",
     "summary": "OpenAI made ChatGPT search available to all logged-in users, including the free plan.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -1877,6 +5097,12 @@
     "title": "Google December 2024 spam update",
     "summary": "Google released the December 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -1903,6 +5129,12 @@
     "title": "Perplexity Sonar API",
     "summary": "Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
     "products": [
       "perplexity-api"
     ],
@@ -1929,6 +5161,12 @@
     "title": "Gemini 2.0 Flash becomes the default in the Gemini app",
     "summary": "Google moved the Gemini app to Gemini 2.0 Flash as its default model on web and mobile.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "gemini-app"
     ],
@@ -1955,6 +5193,12 @@
     "title": "ChatGPT search available without an account",
     "summary": "OpenAI made ChatGPT search available to everyone in supported regions, with no sign-up required.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -1981,6 +5225,12 @@
     "title": "New Sonar becomes Perplexity's default model",
     "summary": "Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -2007,6 +5257,12 @@
     "title": "Perplexity Deep Research",
     "summary": "Perplexity launched Deep Research, a free mode that runs many searches, reads the sources and writes a report.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -2033,9 +5289,14 @@
     "title": "Claude 3.7 Sonnet",
     "summary": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2025-02-24",
@@ -2060,6 +5321,12 @@
     "title": "AI Overviews move to Gemini 2.0 and AI Mode testing begins",
     "summary": "Google moved US AI Overviews to a Gemini 2.0 model, showed them to signed-out users and teens, and began testing AI Mode in Search Labs.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode"
@@ -2087,6 +5354,12 @@
     "title": "Web search tool in the OpenAI API",
     "summary": "OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
     "products": [
       "openai-api"
     ],
@@ -2113,6 +5386,12 @@
     "title": "Google March 2025 core update",
     "summary": "Google released the March 2025 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -2139,6 +5418,12 @@
     "title": "Web search in Claude",
     "summary": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "claude"
     ],
@@ -2167,9 +5452,14 @@
     "title": "Gemini 2.5 Pro released",
     "summary": "Google released Gemini 2.5 Pro, its first 2.5 model with built-in reasoning, to paid users and opened it to free Gemini app users days later.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "gemini-app",
-      "gemini-api"
+      "gemini-app"
     ],
     "category": "model-release",
     "start": "2025-03-25",
@@ -2194,8 +5484,16 @@
     "title": "Copilot Search in Bing",
     "summary": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.",
     "company": "Microsoft",
-    "products": [
+    "platforms": [
       "bing",
+      "copilot"
+    ],
+    "search_types": [
+      "ai-search",
+      "ai-assistant"
+    ],
+    "products": [
+      "bing-ai-search",
       "copilot"
     ],
     "category": "search-feature",
@@ -2221,9 +5519,14 @@
     "title": "OpenAI o3 and o4-mini",
     "summary": "OpenAI released o3 and o4-mini, reasoning models that can search the web several times while working on one answer.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2025-04-16",
@@ -2248,9 +5551,14 @@
     "title": "Gemini 2.5 Flash available to everyone in the Gemini app",
     "summary": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "gemini-app",
-      "gemini-api"
+      "gemini-app"
     ],
     "category": "model-release",
     "start": "2025-04-17",
@@ -2275,6 +5583,12 @@
     "title": "Web search tool in the Claude API",
     "summary": "Anthropic released a web search tool in its API, letting developer apps ground Claude's answers in live web results with citations.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
     "products": [
       "claude-api"
     ],
@@ -2301,6 +5615,12 @@
     "title": "AI Mode opens to everyone in the US",
     "summary": "Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode",
       "google-ai-overviews"
@@ -2328,6 +5648,12 @@
     "title": "AI Overviews expand to more than 200 countries and 40 languages",
     "summary": "Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews"
     ],
@@ -2354,6 +5680,12 @@
     "title": "Ads in AI Overviews on desktop and ads tests in AI Mode",
     "summary": "Google expanded Search and Shopping ads inside AI Overviews to desktop in the US and began testing ads in AI Mode.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode"
@@ -2381,9 +5713,14 @@
     "title": "Claude 4 models",
     "summary": "Anthropic released Claude Opus 4 and Claude Sonnet 4, which can use tools such as web search while they reason.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2025-05-22",
@@ -2408,6 +5745,12 @@
     "title": "ChatGPT search quality upgrade",
     "summary": "OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -2434,6 +5777,12 @@
     "title": "Google June 2025 core update",
     "summary": "Google released the June 2025 core update, a broad change to its core ranking systems. The rollout took about 17 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -2460,6 +5809,12 @@
     "title": "AI Mode launches in the UK",
     "summary": "Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode"
     ],
@@ -2486,9 +5841,14 @@
     "title": "GPT-5 becomes the default ChatGPT model",
     "summary": "OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2025-08-07",
@@ -2513,6 +5873,12 @@
     "title": "GPT-5 in Copilot",
     "summary": "Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.",
     "company": "Microsoft",
+    "platforms": [
+      "copilot"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "copilot"
     ],
@@ -2539,8 +5905,14 @@
     "title": "Bing Search APIs retired",
     "summary": "Microsoft retired the Bing Search APIs, which many third-party tools and AI products had used to retrieve web results.",
     "company": "Microsoft",
-    "products": [
+    "platforms": [
       "bing"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
+    "products": [
+      "bing-api"
     ],
     "category": "retrieval-change",
     "start": "2025-08-11",
@@ -2565,6 +5937,12 @@
     "title": "AI Mode expands to more than 180 countries in English",
     "summary": "Google opened AI Mode in English in more than 180 new countries and territories.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode"
     ],
@@ -2591,6 +5969,12 @@
     "title": "Report: ChatGPT uses Google results for some answers",
     "summary": "The Information reported that OpenAI had been using Google search results, obtained through the scraping service SerpApi, to answer some ChatGPT questions about current events such as news and sports. OpenAI did not announce this.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -2617,6 +6001,12 @@
     "title": "Google August 2025 spam update",
     "summary": "Google released the August 2025 spam update, which improves how its systems detect and demote spam. The rollout took about 27 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -2643,6 +6033,12 @@
     "title": "Perplexity Search API",
     "summary": "Perplexity opened its search index to developers through a Search API that returns ranked web results.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
     "products": [
       "perplexity-api"
     ],
@@ -2669,9 +6065,14 @@
     "title": "Claude Sonnet 4.5",
     "summary": "Anthropic released Claude Sonnet 4.5 in Claude apps and the API.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2025-09-29",
@@ -2696,6 +6097,12 @@
     "title": "Instant Checkout in ChatGPT",
     "summary": "OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -2722,6 +6129,12 @@
     "title": "Comet browser free for everyone",
     "summary": "Perplexity made its Comet browser a free download for everyone worldwide.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -2748,6 +6161,12 @@
     "title": "Serving issue in Google Search",
     "summary": "Google reported a problem serving search results that lasted about three days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -2774,6 +6193,12 @@
     "title": "AI Mode adds more than 35 languages and 40 countries",
     "summary": "Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode"
     ],
@@ -2800,6 +6225,12 @@
     "title": "ChatGPT Atlas browser",
     "summary": "OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -2826,6 +6257,12 @@
     "title": "GPT-5.1 in ChatGPT",
     "summary": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -2852,6 +6289,12 @@
     "title": "Gemini 3 Pro in AI Mode",
     "summary": "Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode"
     ],
@@ -2878,9 +6321,14 @@
     "title": "Gemini 3 Pro released",
     "summary": "Google released Gemini 3 Pro across the Gemini app, Search and its developer platforms.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "gemini-app",
-      "gemini-api"
+      "gemini-app"
     ],
     "category": "model-release",
     "start": "2025-11-18",
@@ -2905,9 +6353,14 @@
     "title": "Claude Opus 4.5",
     "summary": "Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2025-11-24",
@@ -2932,6 +6385,12 @@
     "title": "Free shopping in Perplexity with PayPal checkout",
     "summary": "Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -2958,6 +6417,12 @@
     "title": "Google December 2025 core update",
     "summary": "Google released the December 2025 core update, a broad change to its core ranking systems. The rollout took about 18 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -2984,9 +6449,14 @@
     "title": "GPT-5.2 in ChatGPT",
     "summary": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2025-12-11",
@@ -3011,6 +6481,12 @@
     "title": "Perplexity answers link straight to websites",
     "summary": "Perplexity added actionable answers that send people directly to a website from answers about tools, apps or companies, in the US.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -3037,6 +6513,12 @@
     "title": "Gemini 3 Flash becomes the default in the Gemini app",
     "summary": "Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "gemini-app"
     ],
@@ -3063,6 +6545,12 @@
     "title": "Gemini 3 Flash becomes the default model in AI Mode",
     "summary": "Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode"
     ],
@@ -3089,6 +6577,12 @@
     "title": "Gemini 3 becomes the default model for AI Overviews",
     "summary": "Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode"
@@ -3116,9 +6610,14 @@
     "title": "Claude Opus 4.6",
     "summary": "Anthropic released Claude Opus 4.6 in Claude apps and the API.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-02-05",
@@ -3143,6 +6642,12 @@
     "title": "Google February 2026 Discover update",
     "summary": "Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-discover"
     ],
@@ -3169,6 +6674,12 @@
     "title": "Ads test begins in ChatGPT",
     "summary": "OpenAI began testing ads in ChatGPT for signed-in adults on the Free and Go plans in the US, labeled as sponsored and shown apart from answers.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -3197,6 +6708,12 @@
     "title": "Claude API web search filters results before reading them",
     "summary": "Anthropic updated the web search and web fetch tools in its API so Claude can run code that filters search results before they are added to its answer context.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "developer-api"
+    ],
     "products": [
       "claude-api"
     ],
@@ -3223,9 +6740,14 @@
     "title": "Claude Sonnet 4.6 becomes the default model",
     "summary": "Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-02-17",
@@ -3250,9 +6772,14 @@
     "title": "Gemini 3.1 Pro released",
     "summary": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "gemini-app",
-      "gemini-api"
+      "gemini-app"
     ],
     "category": "model-release",
     "start": "2026-02-19",
@@ -3277,6 +6804,12 @@
     "title": "GPT-5.3 Instant becomes the default ChatGPT model",
     "summary": "OpenAI made GPT-5.3 Instant the default ChatGPT model and said it gives better answers when it searches the web.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -3303,6 +6836,12 @@
     "title": "Google March 2026 spam update",
     "summary": "Google released the March 2026 spam update, which improves how its systems detect and demote spam.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -3329,6 +6868,12 @@
     "title": "Google March 2026 core update",
     "summary": "Google released the March 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -3355,9 +6900,14 @@
     "title": "Claude Opus 4.7",
     "summary": "Anthropic released Claude Opus 4.7 across Claude products and the API.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-04-16",
@@ -3382,9 +6932,14 @@
     "title": "GPT-5.5 released",
     "summary": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2026-04-23",
@@ -3409,6 +6964,12 @@
     "title": "GPT-5.5 Instant becomes the default ChatGPT model",
     "summary": "OpenAI made GPT-5.5 Instant the default model for all ChatGPT users, replacing GPT-5.3 Instant.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -3435,6 +6996,12 @@
     "title": "More links and link previews in AI Mode and AI Overviews",
     "summary": "Google began adding more inline links, desktop link previews, suggested next articles and labels for news subscriptions to AI Mode and AI Overviews.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode"
@@ -3462,6 +7029,14 @@
     "title": "Gemini 3.5 Flash becomes the default model in AI Mode",
     "summary": "At Google I/O 2026, Google made Gemini 3.5 Flash the default model in AI Mode for everyone, redesigned the Search box and added follow-up conversations from AI Overviews.",
     "company": "Google",
+    "platforms": [
+      "google",
+      "gemini"
+    ],
+    "search_types": [
+      "ai-search",
+      "ai-assistant"
+    ],
     "products": [
       "google-ai-mode",
       "google-ai-overviews",
@@ -3492,6 +7067,12 @@
     "title": "Google May 2026 core update",
     "summary": "Google released the May 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -3518,6 +7099,13 @@
     "title": "Preferred Sources come to AI Overviews and AI Mode",
     "summary": "Google began marking links from a person's preferred sources inside AI Overviews and AI Mode and added a Highly Cited label to more article links in search results.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search",
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode",
@@ -3546,9 +7134,14 @@
     "title": "Claude Opus 4.8",
     "summary": "Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-05-28",
@@ -3573,6 +7166,13 @@
     "title": "Perplexity Search as Code",
     "summary": "Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search",
+      "developer-api"
+    ],
     "products": [
       "perplexity",
       "perplexity-api"
@@ -3600,6 +7200,12 @@
     "title": "Search Console control to opt out of generative AI features",
     "summary": "Google began testing a Search Console setting that lets site owners keep their content out of AI Overviews and AI Mode, and added generative AI performance reports to Search Console.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode"
@@ -3629,9 +7235,14 @@
     "title": "Claude Fable 5 released",
     "summary": "Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-06-09",
@@ -3656,6 +7267,13 @@
     "title": "Claude Fable 5 and Mythos 5 suspended",
     "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant",
+      "developer-api"
+    ],
     "products": [
       "claude",
       "claude-api"
@@ -3683,6 +7301,12 @@
     "title": "Google June 2026 spam update",
     "summary": "Google released the June 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -3709,9 +7333,14 @@
     "title": "Claude Sonnet 5 becomes the default model",
     "summary": "Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-06-30",
@@ -3736,9 +7365,14 @@
     "title": "GPT-5.6 released in three tiers",
     "summary": "OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "chatgpt",
-      "openai-api"
+      "chatgpt"
     ],
     "category": "model-release",
     "start": "2026-07-09",
@@ -3763,8 +7397,16 @@
     "title": "Gemini 3.5 Flash-Lite rolls out in Google Search",
     "summary": "Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.",
     "company": "Google",
+    "platforms": [
+      "google",
+      "gemini"
+    ],
+    "search_types": [
+      "ai-search",
+      "ai-assistant"
+    ],
     "products": [
-      "google-search",
+      "google-ai-mode",
       "gemini-app"
     ],
     "category": "model-release",
@@ -3790,9 +7432,14 @@
     "title": "Claude Opus 5",
     "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-07-24",
@@ -3817,6 +7464,12 @@
     "title": "Perplexity Check Sources and sources panel",
     "summary": "Perplexity added Check Sources, which checks an answer's claims against the cited pages, and a side panel that lists an answer's sources.",
     "company": "Perplexity",
+    "platforms": [
+      "perplexity"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "perplexity"
     ],
@@ -3843,6 +7496,12 @@
     "title": "GPT-5.6 Luna becomes the default for Free and Go",
     "summary": "OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -3869,6 +7528,12 @@
     "title": "Google August 2026 spam update",
     "summary": "Google released the August 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 3 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -3895,6 +7560,12 @@
     "title": "ChatGPT ads expand to Europe",
     "summary": "OpenAI expanded ChatGPT ads to 31 European countries for Free and Go users.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -3921,9 +7592,14 @@
     "title": "Claude Fable 5.1",
     "summary": "Anthropic released Claude Fable 5.1 for general use and Claude Mythos 5.1 for its access programs.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-09-01",
@@ -3948,9 +7624,14 @@
     "title": "Claude Opus 5.5",
     "summary": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-09-22",
@@ -3975,6 +7656,12 @@
     "title": "Google September 2026 spam update",
     "summary": "Google released the September 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -4001,9 +7688,14 @@
     "title": "Claude Sonnet 5.5",
     "summary": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-09-28",
@@ -4028,6 +7720,12 @@
     "title": "GPT-6 becomes the default in ChatGPT",
     "summary": "OpenAI made GPT-6 the default in ChatGPT for everyone, with GPT-6 Sol on paid plans and GPT-6 Luna on Free and Go, and introduced answers that mix text with visual and interactive parts.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -4054,6 +7752,12 @@
     "title": "ChatGPT links stop carrying referral tags",
     "summary": "Links in ChatGPT answers stopped carrying the utm_source=chatgpt.com tag and opened without a referrer, so visits from ChatGPT were counted as direct traffic in analytics tools. The tag returned around October 16. OpenAI did not announce the change; its publisher documentation states that ChatGPT adds the tag.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -4080,9 +7784,14 @@
     "title": "Gemini 4 Argon generally available",
     "summary": "Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.",
     "company": "Google",
+    "platforms": [
+      "gemini"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "gemini-app",
-      "gemini-api"
+      "gemini-app"
     ],
     "category": "model-release",
     "start": "2026-10-13",
@@ -4107,6 +7816,12 @@
     "title": "More and higher-placed links in AI Mode and AI Overviews",
     "summary": "Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-overviews",
       "google-ai-mode"
@@ -4134,6 +7849,12 @@
     "title": "ChatGPT ads expand to 26 more countries",
     "summary": "OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -4160,6 +7881,12 @@
     "title": "Ads in AI Mode expand to ten more countries",
     "summary": "Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
     "products": [
       "google-ai-mode"
     ],
@@ -4186,6 +7913,12 @@
     "title": "Google supports a robots.txt rule for opting out of AI training",
     "summary": "Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -4212,9 +7945,14 @@
     "title": "Claude Fable 5.2",
     "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.",
     "company": "Anthropic",
+    "platforms": [
+      "claude"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
-      "claude",
-      "claude-api"
+      "claude"
     ],
     "category": "model-release",
     "start": "2026-11-09",
@@ -4239,6 +7977,12 @@
     "title": "Businesses in ChatGPT",
     "summary": "OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -4265,6 +8009,12 @@
     "title": "Google November 2026 core update",
     "summary": "Google released the November 2026 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
     "products": [
       "google-search"
     ],
@@ -4291,9 +8041,16 @@
     "title": "Gemini 4 Hydrogen becomes the model behind AI Mode",
     "summary": "Google released Gemini 4 Hydrogen in Google Search, the Gemini app and the Gemini API. Google said the Search upgrade runs simultaneous queries across subtopics and returns more visual answers.",
     "company": "Google",
+    "platforms": [
+      "google",
+      "gemini"
+    ],
+    "search_types": [
+      "ai-search",
+      "ai-assistant"
+    ],
     "products": [
       "google-ai-mode",
-      "google-search",
       "gemini-app"
     ],
     "category": "model-release",
@@ -4321,6 +8078,12 @@
     "title": "GPT-6.2 Sol becomes the main chat model for paid plans",
     "summary": "OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. Free and Go users stayed on GPT-6 Luna.",
     "company": "OpenAI",
+    "platforms": [
+      "chatgpt"
+    ],
+    "search_types": [
+      "ai-assistant"
+    ],
     "products": [
       "chatgpt"
     ],
@@ -4349,6 +8112,13 @@
     "title": "Favorites replaces Preferred Sources and Discover follows",
     "summary": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.",
     "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search",
+      "ai-search"
+    ],
     "products": [
       "google-search",
       "google-discover",

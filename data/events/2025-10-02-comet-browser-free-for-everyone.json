@@ -3,6 +3,12 @@
   "title": "Comet browser free for everyone",
   "summary": "Perplexity made its Comet browser a free download for everyone worldwide.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

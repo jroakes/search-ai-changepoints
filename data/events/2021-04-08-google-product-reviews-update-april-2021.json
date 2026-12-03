@@ -3,6 +3,12 @@
   "title": "Google product reviews update (April 2021)",
   "summary": "Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

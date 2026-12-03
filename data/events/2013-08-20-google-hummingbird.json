@@ -1,0 +1,32 @@
+{
+  "id": "2013-08-20-google-hummingbird",
+  "title": "Google Hummingbird",
+  "summary": "Google replaced its core search algorithm with Hummingbird, which interprets the meaning of whole queries rather than matching individual words.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2013-08-20",
+  "end": null,
+  "announced": "2013-08-20",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

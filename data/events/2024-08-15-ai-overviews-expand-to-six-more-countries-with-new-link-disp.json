@@ -3,6 +3,12 @@
   "title": "AI Overviews expand to six more countries with new link display",
   "summary": "Google brought AI Overviews to the UK, India, Japan, Indonesia, Mexico and Brazil and added a right-hand link display on desktop in all launched countries.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews"
   ],

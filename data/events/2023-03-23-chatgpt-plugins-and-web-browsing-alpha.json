@@ -3,6 +3,12 @@
   "title": "ChatGPT plugins and web browsing alpha",
   "summary": "OpenAI added plugins to ChatGPT, including a browsing plugin that searched the web through the Bing API, for a small group of users.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "chatgpt"
   ],

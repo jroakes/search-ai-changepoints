@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints: gemini</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Gemini 4 Hydrogen becomes the model behind AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</link>
+<description>Google released Gemini 4 Hydrogen in Google Search, the Gemini app and the Gemini API. Google said the Search upgrade runs simultaneous queries across subtopics and returns more visual answers.
+
+Dates: 2026-11-12
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: google-ai-mode, gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</description>
+<pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-12-gemini-4-hydrogen-becomes-the-model-behind-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 4 Argon generally available</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</link>
+<description>Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.
+
+Dates: 2026-10-13
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</description>
+<pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-13-gemini-4-argon-generally-available</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 3.5 Flash-Lite rolls out in Google Search</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</link>
+<description>Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.
+
+Dates: 2026-07-21
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: google-ai-mode, gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</description>
+<pubDate>Tue, 21 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-21-gemini-3-5-flash-lite-rolls-out-in-google-search</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 3.5 Flash becomes the default model in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/search-io-2026/</link>
+<description>At Google I/O 2026, Google made Gemini 3.5 Flash the default model in AI Mode for everyone, redesigned the Search box and added follow-up conversations from AI Overviews.
+
+Dates: 2026-05-19
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: google-ai-mode, google-ai-overviews, gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/search-io-2026/</description>
+<pubDate>Tue, 19 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-19-gemini-3-5-flash-becomes-the-default-model-in-ai-mode</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 3.1 Pro released</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/</link>
+<description>Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.
+
+Dates: 2026-02-19
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/</description>
+<pubDate>Thu, 19 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-19-gemini-3-1-pro-released</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 3 Flash becomes the default in the Gemini app</title>
+<link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
+<description>Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.
+
+Dates: 2025-12-17
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</description>
+<pubDate>Wed, 17 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 3 Pro released</title>
+<link>https://blog.google/products/gemini/gemini-3/</link>
+<description>Google released Gemini 3 Pro across the Gemini app, Search and its developer platforms.
+
+Dates: 2025-11-18
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/gemini/gemini-3/</description>
+<pubDate>Tue, 18 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-18-gemini-3-pro-released</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 2.5 Flash available to everyone in the Gemini app</title>
+<link>https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/</link>
+<description>Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.
+
+Dates: 2025-04-17
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/</description>
+<pubDate>Thu, 17 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-17-gemini-2-5-flash-available-to-everyone-in-the-gemini-app</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 2.5 Pro released</title>
+<link>https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/</link>
+<description>Google released Gemini 2.5 Pro, its first 2.5 model with built-in reasoning, to paid users and opened it to free Gemini app users days later.
+
+Dates: 2025-03-25
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/</description>
+<pubDate>Tue, 25 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-25-gemini-2-5-pro-released</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 2.0 Flash becomes the default in the Gemini app</title>
+<link>https://blog.google/feed/gemini-app-model-update-january-2025/</link>
+<description>Google moved the Gemini app to Gemini 2.0 Flash as its default model on web and mobile.
+
+Dates: 2025-01-30
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/feed/gemini-app-model-update-january-2025/</description>
+<pubDate>Thu, 30 Jan 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-01-30-gemini-2-0-flash-becomes-the-default-in-the-gemini-app</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Bard renamed Gemini and Gemini Advanced launched</title>
+<link>https://blog.google/products/gemini/bard-gemini-advanced-app/</link>
+<description>Google renamed Bard to Gemini, released Gemini mobile apps and added Gemini Advanced, a paid tier on the Ultra 1.0 model.
+
+Dates: 2024-02-08
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/gemini/bard-gemini-advanced-app/</description>
+<pubDate>Thu, 08 Feb 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-02-08-bard-renamed-gemini-and-gemini-advanced-launched</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Gemini 1.0 models and Bard with Gemini Pro</title>
+<link>https://blog.google/technology/ai/google-gemini-ai/</link>
+<description>Google introduced the Gemini 1.0 model family and moved Bard to Gemini Pro in English in more than 170 countries and territories.
+
+Dates: 2023-12-06
+Platforms: gemini
+Search types: ai-assistant
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/technology/ai/google-gemini-ai/</description>
+<pubDate>Wed, 06 Dec 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-12-06-gemini-1-0-models-and-bard-with-gemini-pro</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Bard opens to the public in the US and UK</title>
+<link>https://blog.google/technology/ai/try-bard/</link>
+<description>Google opened Bard, its chat assistant, to adults in the US and UK through a waitlist.
+
+Dates: 2023-03-21
+Platforms: gemini
+Search types: ai-assistant
+Category: availability-expansion
+Products: gemini-app
+Regions: US, UK
+Impact: medium
+Evidence: announced
+Source: https://blog.google/technology/ai/try-bard/</description>
+<pubDate>Tue, 21 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-21-bard-opens-to-the-public-in-the-us-and-uk</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">availability-expansion</category>
+</item>
+</channel>
+</rss>

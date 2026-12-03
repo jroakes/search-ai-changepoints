@@ -3,6 +3,12 @@
   "title": "Perplexity answers link straight to websites",
   "summary": "Perplexity added actionable answers that send people directly to a website from answers about tools, apps or companies, in the US.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

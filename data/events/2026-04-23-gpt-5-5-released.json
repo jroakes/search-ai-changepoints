@@ -3,9 +3,14 @@
   "title": "GPT-5.5 released",
   "summary": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.",
   "company": "OpenAI",
+  "platforms": [
+    "chatgpt"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "chatgpt",
-    "openai-api"
+    "chatgpt"
   ],
   "category": "model-release",
   "start": "2026-04-23",

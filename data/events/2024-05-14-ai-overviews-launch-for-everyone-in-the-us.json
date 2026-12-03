@@ -3,6 +3,12 @@
   "title": "AI Overviews launch for everyone in the US",
   "summary": "Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-overviews"
   ],

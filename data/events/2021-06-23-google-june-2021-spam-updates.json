@@ -1,0 +1,32 @@
+{
+  "id": "2021-06-23-google-june-2021-spam-updates",
+  "title": "Google June 2021 spam updates",
+  "summary": "Google released two spam updates in late June, one on June 23 and a second on June 28.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2021-06-23",
+  "end": "2021-06-29",
+  "announced": "2021-06-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://x.com/searchliaison/status/1407745802798178305",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -3,9 +3,14 @@
   "title": "Claude Fable 5.1",
   "summary": "Anthropic released Claude Fable 5.1 for general use and Claude Mythos 5.1 for its access programs.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2026-09-01",

@@ -12,6 +12,7 @@ The `Update feed` workflow (`.github/workflows/update.yml`) runs once a day and 
    - Feeds: each entry not seen before becomes a candidate.
    - Changelog and release-notes pages: the job keeps the page text from the last run; lines that are new become one candidate.
    - Google Search Status Dashboard: new incidents become candidates. When Google closes an incident that is already in the feed, the job sets the event's `end` date directly.
+   - Google update histories (Moz and Search Engine Journal): new text becomes a candidate marked `role: curated`, so confirmed Google updates are caught even when Google posts nothing on its own site.
    - Lead trackers: new entries become candidates marked `role: lead`. They point the agent to an event but are never linked.
    - Candidates already decided in an earlier run (`state/decisions.jsonl`) are skipped.
 2. **Draft.** `scripts/agent.py` sends each candidate to the drafting agent with the inclusion criteria, the allowed source list and an index of existing events. The agent reads the vendor's page, searches the web when it needs to, and returns one of:

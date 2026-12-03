@@ -3,6 +3,12 @@
   "title": "Gemini 2.0 Flash becomes the default in the Gemini app",
   "summary": "Google moved the Gemini app to Gemini 2.0 Flash as its default model on web and mobile.",
   "company": "Google",
+  "platforms": [
+    "gemini"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "gemini-app"
   ],

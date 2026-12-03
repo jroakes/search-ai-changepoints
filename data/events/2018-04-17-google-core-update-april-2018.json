@@ -1,0 +1,32 @@
+{
+  "id": "2018-04-17-google-core-update-april-2018",
+  "title": "Google core update (April 2018)",
+  "summary": "Google released a broad core update to its ranking systems.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2018-04-17",
+  "end": null,
+  "announced": "2018-04-17",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

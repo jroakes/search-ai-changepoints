@@ -26,7 +26,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from common import (ROOT, STATE_DIR, WORK_DIR, FetchError, fetch, load_events, load_yaml,  # noqa: E402
+from common import (ROOT, STATE_DIR, WORK_DIR, FetchError, derive_filters, fetch, load_events, load_yaml,  # noqa: E402
                     today, write_event)
 from validate import check_event  # noqa: E402
 
@@ -175,11 +175,14 @@ def nearby(events: list[dict], start: str, days: int = 21) -> str:
 
 def to_event(draft: dict) -> dict:
     slug = re.sub(r"[^a-z0-9]+", "-", draft["title"].lower()).strip("-")[:60].strip("-")
+    platforms, search_types = derive_filters(draft["products"])
     return {
         "id": f"{draft['start']}-{slug}",
         "title": draft["title"].strip(),
         "summary": draft["summary"].strip(),
         "company": draft["company"],
+        "platforms": platforms,
+        "search_types": search_types,
         "products": draft["products"],
         "category": draft["category"],
         "start": draft["start"],
@@ -204,8 +207,14 @@ def log_decision(key: str, decision: str, reason: str, ids: list[str] | None = N
 
 
 def candidate_message(c: dict) -> str:
-    role = ("This candidate comes from a third-party tracker. Use it only as a pointer; find and link the "
-            "vendor's own page." if c["role"] == "lead" else "This candidate comes from the vendor's own channel.")
+    role = {
+        "lead": "This candidate comes from a third-party tracker. Use it only as a pointer; find and link the "
+                "vendor's own page.",
+        "curated": "This candidate comes from a human-curated Google update history. Include only updates the "
+                   "history marks as confirmed by Google. Link Google's own page (Search Central blog, The Keyword, "
+                   "Status Dashboard, Search Central Community or an official Google X account) when one exists; "
+                   "otherwise set evidence to curated and link the history page.",
+    }.get(c["role"], "This candidate comes from the vendor's own channel.")
     return (f"{role}\n\nSource: {c['source_id']} ({c['source_url']})\nTitle: {c['title']}\nLink: {c['link']}\n"
             f"Published: {c['published']}\n\nText:\n{c['text']}")
 
@@ -236,7 +245,7 @@ def main() -> int:
     candidates = json.loads(cpath.read_text()) if cpath.exists() else []
     if args.observed_scan:
         candidates += observed_candidates(cfg)
-    order = {"official": 0, "search": 1, "lead": 2}
+    order = {"official": 0, "curated": 1, "search": 2, "lead": 3}
     candidates.sort(key=lambda c: order.get(c["role"], 3))
     deferred = candidates[MAX_CANDIDATES:]
     candidates = candidates[:MAX_CANDIDATES]

@@ -1,0 +1,32 @@
+{
+  "id": "2010-05-01-google-may-day-update",
+  "title": "Google May Day update",
+  "summary": "Google changed ranking for long-tail queries, which lowered traffic to sites with many thin pages.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2010-05-01",
+  "end": null,
+  "announced": "2010-05-01",
+  "date_precision": "month",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2012-03-23-google-panda-refresh-panda-3-4",
+  "title": "Google Panda refresh (Panda 3.4)",
+  "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-03-23",
+  "end": null,
+  "announced": "2012-03-23",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

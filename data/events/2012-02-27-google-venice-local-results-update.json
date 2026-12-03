@@ -1,0 +1,32 @@
+{
+  "id": "2012-02-27-google-venice-local-results-update",
+  "title": "Google Venice local results update",
+  "summary": "Google began showing results based on a person's location more often for general queries, which raised the visibility of local businesses.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-02-27",
+  "end": null,
+  "announced": "2012-02-27",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

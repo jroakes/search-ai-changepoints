@@ -1,0 +1,38 @@
+{
+  "id": "2010-09-08-google-instant-results-while-typing",
+  "title": "Google Instant results while typing",
+  "summary": "Google began showing results that update as a person types a query, starting in the US and six other countries.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2010-09-08",
+  "end": null,
+  "announced": "2010-09-08",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US",
+    "UK",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "RU"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2010/09/search-now-faster-than-speed-of-type.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -3,6 +3,12 @@
   "title": "Claude introduced",
   "summary": "Anthropic released Claude and Claude Instant to businesses and developers through its API.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "developer-api"
+  ],
   "products": [
     "claude-api"
   ],

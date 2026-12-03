@@ -3,6 +3,12 @@
   "title": "Google May 2026 core update",
   "summary": "Google released the May 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

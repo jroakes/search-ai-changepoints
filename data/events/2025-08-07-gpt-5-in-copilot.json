@@ -3,6 +3,12 @@
   "title": "GPT-5 in Copilot",
   "summary": "Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.",
   "company": "Microsoft",
+  "platforms": [
+    "copilot"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
     "copilot"
   ],

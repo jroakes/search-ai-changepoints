@@ -3,6 +3,12 @@
   "title": "Free shopping in Perplexity with PayPal checkout",
   "summary": "Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.",
   "company": "Perplexity",
+  "platforms": [
+    "perplexity"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "perplexity"
   ],

@@ -1,0 +1,32 @@
+{
+  "id": "2012-09-27-google-exact-match-domain-update",
+  "title": "Google exact-match domain update",
+  "summary": "Google lowered rankings for low-quality sites whose domain names match search queries exactly.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-09-27",
+  "end": null,
+  "announced": "2012-09-27",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -50,6 +50,7 @@ The start date can be placed to the day, or at worst the week. Record `date_prec
 ### 4. It has evidence
 
 - `announced`: the vendor published the change on its own site (blog, changelog, release notes, help center, documentation or status dashboard). Link that page.
+- `curated`: for Google ranking updates only. Google confirmed the update (in a statement, a social post or to the press) but published nothing on its own site that can be linked. Use the Moz or Search Engine Journal Google update history as the source. When Google did publish a page, link that page and use `announced`.
 - `observed`: the vendor did not announce the change, and it is visible across many sites or users. At least two independent reports or datasets must show it. Link the most authoritative page available: primary reporting from a news organization or research publisher on the observed list in `config/allowed_sources.yaml`, or the vendor's own documentation of the mechanism that changed. Never link the reports used to confirm it if they come from marketing, SEO or analytics companies. The summary states that the vendor did not announce the change.
 
 ## What does not qualify
@@ -68,6 +69,29 @@ The start date can be placed to the day, or at worst the week. Record `date_prec
 - Rumors, single reports, and tests seen by only a few users.
 
 When a change is borderline, ask whether a traffic analyst seeing a shift on this date would want to know about it. If the answer is only "possibly, for a few sites," leave it out.
+
+## Platforms and search types
+
+Each event lists `products`. The validator derives two filter fields from them, so analysts can choose which events to overlay on a chart:
+
+| Product | Platform | Search type |
+|---|---|---|
+| `google-search`, `google-discover` | `google` | `traditional-search` |
+| `google-sge`, `google-ai-overviews`, `google-ai-mode` | `google` | `ai-search` |
+| `gemini-app` | `gemini` | `ai-assistant` |
+| `gemini-api` | `gemini` | `developer-api` |
+| `bing` | `bing` | `traditional-search` |
+| `bing-ai-search` | `bing` | `ai-search` |
+| `bing-api` | `bing` | `developer-api` |
+| `copilot` | `copilot` | `ai-assistant` |
+| `chatgpt` | `chatgpt` | `ai-assistant` |
+| `openai-api` | `chatgpt` | `developer-api` |
+| `perplexity` | `perplexity` | `ai-search` |
+| `perplexity-api` | `perplexity` | `developer-api` |
+| `claude` | `claude` | `ai-assistant` |
+| `claude-api` | `claude` | `developer-api` |
+
+List every product the change reaches. List an API product only for changes to developer search or grounding features, or for releases that reach the API and no consumer product, so the `developer-api` filter is not crowded with model launches.
 
 ## One event per change
 
@@ -97,6 +121,6 @@ When a change is borderline, ask whether a traffic analyst seeing a shift on thi
 
 ## Linking
 
-- Link only to the vendor's own site for announced events, or to a page allowed for observed events.
-- Never link to competitors, marketing agencies, SEO or analytics tool vendors, newsletters, social media posts, or general marketing blogs, including when they reported the change first.
+- Link only to the vendor's own site for announced events, to the Moz or Search Engine Journal Google update history for curated Google events, or to a page allowed for observed events. Official Google Search accounts on X count as Google's own channel for updates Google announced only there.
+- Never link to competitors, marketing agencies, SEO or analytics tool vendors, newsletters, other social media posts, or general marketing blogs, including when they reported the change first.
 - The main source is the page that announces this specific change. Add other official pages (a model page, a developer post) to `additional_sources` when they add dates or detail.

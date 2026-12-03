@@ -3,6 +3,12 @@
   "title": "Google December 2022 link spam update",
   "summary": "Google released the December 2022 link spam update, which discounts links that exist to manipulate rankings. The rollout took about 29 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],

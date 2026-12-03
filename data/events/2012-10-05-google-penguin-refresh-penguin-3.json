@@ -1,0 +1,32 @@
+{
+  "id": "2012-10-05-google-penguin-refresh-penguin-3",
+  "title": "Google Penguin refresh (Penguin 3)",
+  "summary": "Google refreshed the Penguin algorithm, which demotes sites that rely on manipulative links.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2012-10-05",
+  "end": null,
+  "announced": "2012-10-05",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints: perplexity</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Perplexity Check Sources and sources panel</title>
+<link>https://www.perplexity.ai/changelog/role-based-access-controls-api-credentials-and-brain-for-max</link>
+<description>Perplexity added Check Sources, which checks an answer's claims against the cited pages, and a side panel that lists an answer's sources.
+
+Dates: 2026-07-27
+Platforms: perplexity
+Search types: ai-search
+Category: search-feature
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/changelog/role-based-access-controls-api-credentials-and-brain-for-max</description>
+<pubDate>Mon, 27 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-27-perplexity-check-sources-and-sources-panel</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Perplexity Search as Code</title>
+<link>https://research.perplexity.ai/articles/rethinking-search-as-code-generation</link>
+<description>Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.
+
+Dates: 2026-06-01
+Platforms: perplexity
+Search types: ai-search, developer-api
+Category: retrieval-change
+Products: perplexity, perplexity-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://research.perplexity.ai/articles/rethinking-search-as-code-generation</description>
+<pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-01-perplexity-search-as-code</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">developer-api</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>Perplexity answers link straight to websites</title>
+<link>https://www.perplexity.ai/changelog/what-we-shipped---december-12th</link>
+<description>Perplexity added actionable answers that send people directly to a website from answers about tools, apps or companies, in the US.
+
+Dates: 2025-12-11
+Platforms: perplexity
+Search types: ai-search
+Category: search-feature
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/changelog/what-we-shipped---december-12th</description>
+<pubDate>Thu, 11 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-11-perplexity-answers-link-straight-to-websites</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Free shopping in Perplexity with PayPal checkout</title>
+<link>https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</link>
+<description>Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.
+
+Dates: 2025-11-25
+Platforms: perplexity
+Search types: ai-search
+Category: search-feature
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</description>
+<pubDate>Tue, 25 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-25-free-shopping-in-perplexity-with-paypal-checkout</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Comet browser free for everyone</title>
+<link>https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide</link>
+<description>Perplexity made its Comet browser a free download for everyone worldwide.
+
+Dates: 2025-10-02
+Platforms: perplexity
+Search types: ai-search
+Category: availability-expansion
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide</description>
+<pubDate>Thu, 02 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-02-comet-browser-free-for-everyone</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Perplexity Search API</title>
+<link>https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api</link>
+<description>Perplexity opened its search index to developers through a Search API that returns ranked web results.
+
+Dates: 2025-09-25
+Platforms: perplexity
+Search types: developer-api
+Category: retrieval-change
+Products: perplexity-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api</description>
+<pubDate>Thu, 25 Sep 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-09-25-perplexity-search-api</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">developer-api</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>Perplexity Deep Research</title>
+<link>https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research</link>
+<description>Perplexity launched Deep Research, a free mode that runs many searches, reads the sources and writes a report.
+
+Dates: 2025-02-14
+Platforms: perplexity
+Search types: ai-search
+Category: search-feature
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research</description>
+<pubDate>Fri, 14 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-14-perplexity-deep-research</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>New Sonar becomes Perplexity's default model</title>
+<link>https://www.perplexity.ai/hub/blog/meet-new-sonar</link>
+<description>Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.
+
+Dates: 2025-02-11
+Platforms: perplexity
+Search types: ai-search
+Category: model-release
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/meet-new-sonar</description>
+<pubDate>Tue, 11 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-11-new-sonar-becomes-perplexity-s-default-model</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">model-release</category>
+</item>
+<item>
+<title>Perplexity Sonar API</title>
+<link>https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api</link>
+<description>Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.
+
+Dates: 2025-01-21
+Platforms: perplexity
+Search types: developer-api
+Category: retrieval-change
+Products: perplexity-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api</description>
+<pubDate>Tue, 21 Jan 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-01-21-perplexity-sonar-api</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">developer-api</category>
+<category domain="category">retrieval-change</category>
+</item>
+<item>
+<title>Perplexity shopping for Pro users</title>
+<link>https://www.perplexity.ai/hub/blog/shop-like-a-pro</link>
+<description>Perplexity added product cards and one-click checkout to answers for US Pro subscribers.
+
+Dates: 2024-11-18
+Platforms: perplexity
+Search types: ai-search
+Category: search-feature
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/shop-like-a-pro</description>
+<pubDate>Mon, 18 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-18-perplexity-shopping-for-pro-users</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
+<item>
+<title>Perplexity begins testing ads</title>
+<link>https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising</link>
+<description>Perplexity began testing sponsored follow-up questions in answers for US users.
+
+Dates: 2024-11-13
+Platforms: perplexity
+Search types: ai-search
+Category: ads
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising</description>
+<pubDate>Wed, 13 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-13-perplexity-begins-testing-ads</guid>
+<category domain="platform">perplexity</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">ads</category>
+</item>
+</channel>
+</rss>

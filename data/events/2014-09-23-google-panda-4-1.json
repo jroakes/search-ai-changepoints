@@ -1,0 +1,32 @@
+{
+  "id": "2014-09-23-google-panda-4-1",
+  "title": "Google Panda 4.1",
+  "summary": "Google refreshed the Panda quality algorithm, which lowers rankings for low-quality and thin content.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2014-09-23",
+  "end": null,
+  "announced": "2014-09-23",
+  "date_precision": "day",
+  "evidence": "curated",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://moz.com/google-algorithm-change",
+    "publisher": "Moz Google Algorithm Update History"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

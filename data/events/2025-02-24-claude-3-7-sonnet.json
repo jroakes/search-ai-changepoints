@@ -3,9 +3,14 @@
   "title": "Claude 3.7 Sonnet",
   "summary": "Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.",
   "company": "Anthropic",
+  "platforms": [
+    "claude"
+  ],
+  "search_types": [
+    "ai-assistant"
+  ],
   "products": [
-    "claude",
-    "claude-api"
+    "claude"
   ],
   "category": "model-release",
   "start": "2025-02-24",

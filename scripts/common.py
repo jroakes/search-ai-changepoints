@@ -21,6 +21,38 @@ SITE_URL = os.environ.get("CHANGEPOINTS_SITE_URL", "https://jroakes.github.io/se
 USER_AGENT = "search-ai-changepoints/1.0 (+https://github.com/jroakes/search-ai-changepoints)"
 
 
+# Each product belongs to one platform (the brand people see in their traffic data) and one
+# search type. Events store both lists so feeds can be filtered without knowing the products.
+PRODUCT_MAP = {
+    "google-search":       ("google", "traditional-search"),
+    "google-discover":     ("google", "traditional-search"),
+    "google-sge":          ("google", "ai-search"),
+    "google-ai-overviews": ("google", "ai-search"),
+    "google-ai-mode":      ("google", "ai-search"),
+    "gemini-app":          ("gemini", "ai-assistant"),
+    "gemini-api":          ("gemini", "developer-api"),
+    "bing":                ("bing", "traditional-search"),
+    "bing-ai-search":      ("bing", "ai-search"),
+    "bing-api":            ("bing", "developer-api"),
+    "copilot":             ("copilot", "ai-assistant"),
+    "chatgpt":             ("chatgpt", "ai-assistant"),
+    "openai-api":          ("chatgpt", "developer-api"),
+    "perplexity":          ("perplexity", "ai-search"),
+    "perplexity-api":      ("perplexity", "developer-api"),
+    "claude":              ("claude", "ai-assistant"),
+    "claude-api":          ("claude", "developer-api"),
+}
+PLATFORMS = ["google", "bing", "gemini", "copilot", "chatgpt", "perplexity", "claude"]
+SEARCH_TYPES = ["traditional-search", "ai-search", "ai-assistant", "developer-api"]
+
+
+def derive_filters(products: list[str]) -> tuple[list[str], list[str]]:
+    """Return (platforms, search_types) for a list of products, in a fixed order."""
+    plats = {PRODUCT_MAP[p][0] for p in products}
+    types = {PRODUCT_MAP[p][1] for p in products}
+    return [x for x in PLATFORMS if x in plats], [x for x in SEARCH_TYPES if x in types]
+
+
 def today() -> str:
     return dt.date.today().isoformat()
 
@@ -38,8 +70,15 @@ def load_events() -> list[dict]:
     return events
 
 
+FIELD_ORDER = ["id", "title", "summary", "company", "platforms", "search_types", "products", "category",
+               "start", "end", "announced", "date_precision", "evidence", "impact", "regions", "source",
+               "additional_sources", "added", "last_verified"]
+
+
 def write_event(ev: dict) -> pathlib.Path:
     ev = {k: v for k, v in ev.items() if not k.startswith("_")}
+    ev["platforms"], ev["search_types"] = derive_filters(ev["products"])
+    ev = {k: ev[k] for k in FIELD_ORDER if k in ev}
     path = EVENTS_DIR / f"{ev['id']}.json"
     path.write_text(json.dumps(ev, indent=2, ensure_ascii=False) + "\n")
     return path
@@ -55,9 +94,13 @@ def domain_matches(hostname: str, domain: str) -> bool:
 
 
 def classify_domain(url: str, rules: dict | None = None) -> str:
-    """Return 'blocked', 'official', 'primary_record', 'observed_only' or 'unknown'."""
+    """Return 'blocked', 'official', 'curated', 'primary_record', 'observed_only' or 'unknown'."""
     rules = rules or load_yaml("allowed_sources.yaml")
     h = host(url)
+    if any(url.lower().startswith(prefix.lower()) for prefix in rules.get("official_accounts", [])):
+        return "official"
+    if any(url.lower().startswith(prefix.lower()) for prefix in rules.get("curated_histories", [])):
+        return "curated"
     if any(domain_matches(h, d) for d in rules.get("blocked", [])):
         return "blocked"
     for domains in rules.get("official", {}).values():

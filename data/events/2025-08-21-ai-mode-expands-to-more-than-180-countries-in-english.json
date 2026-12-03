@@ -3,6 +3,12 @@
   "title": "AI Mode expands to more than 180 countries in English",
   "summary": "Google opened AI Mode in English in more than 180 new countries and territories.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
   "products": [
     "google-ai-mode"
   ],

@@ -3,6 +3,12 @@
   "title": "Google October 2022 spam update",
   "summary": "Google released the October 2022 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.",
   "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
   "products": [
     "google-search"
   ],
