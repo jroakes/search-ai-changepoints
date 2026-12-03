@@ -1,0 +1,26 @@
+{
+  "id": "2025-05-07-web-search-tool-in-the-claude-api",
+  "title": "Web search tool in the Claude API",
+  "summary": "Anthropic released a web search tool in its API, letting developer apps ground Claude's answers in live web results with citations.",
+  "company": "Anthropic",
+  "products": [
+    "claude-api"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-05-07",
+  "end": null,
+  "announced": "2025-05-07",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/web-search-api",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

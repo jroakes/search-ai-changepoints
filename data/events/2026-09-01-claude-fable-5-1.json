@@ -1,0 +1,27 @@
+{
+  "id": "2026-09-01-claude-fable-5-1",
+  "title": "Claude Fable 5.1",
+  "summary": "Anthropic released Claude Fable 5.1 for general use and Claude Mythos 5.1 for its access programs.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2026-09-01",
+  "end": null,
+  "announced": "2026-09-01",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

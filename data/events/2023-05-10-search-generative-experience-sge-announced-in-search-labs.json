@@ -1,0 +1,26 @@
+{
+  "id": "2023-05-10-search-generative-experience-sge-announced-in-search-labs",
+  "title": "Search Generative Experience (SGE) announced in Search Labs",
+  "summary": "Google announced the Search Generative Experience, AI answers at the top of search results, as an opt-in test in Search Labs for US English users. Access through the waitlist began in late May 2023.",
+  "company": "Google",
+  "products": [
+    "google-sge"
+  ],
+  "category": "search-feature",
+  "start": "2023-05-10",
+  "end": null,
+  "announced": "2023-05-10",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products/search/generative-ai-search/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

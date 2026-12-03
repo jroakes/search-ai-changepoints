@@ -1,0 +1,152 @@
+# Sources the update job checks on every run.
+#
+# role: official  - the vendor's own announcement channel. Items found here can be linked.
+# role: lead      - a third-party tracker used only to notice events. Its URLs are never linked;
+#                   the agent must find the vendor's own page before an event is accepted.
+#
+# kind: feed            - RSS, Atom or JSON Feed. Each new entry becomes a candidate.
+# kind: page            - an HTML changelog or release-notes page. The job stores the page text
+#                         and sends any newly added text to the agent as a candidate.
+# kind: google-status   - the Google Search Status Dashboard incidents.json file.
+
+sources:
+  # ---------------- Google ----------------
+  - id: google-search-status
+    company: Google
+    role: official
+    kind: google-status
+    url: https://status.search.google.com/incidents.json
+  - id: google-search-central-blog
+    company: Google
+    role: official
+    kind: feed
+    url: https://developers.google.com/search/blog/feed.xml
+  - id: google-keyword-search
+    company: Google
+    role: official
+    kind: feed
+    url: https://blog.google/products/search/rss/
+  - id: google-keyword-gemini
+    company: Google
+    role: official
+    kind: feed
+    url: https://blog.google/products/gemini/rss/
+  - id: google-keyword-ai
+    company: Google
+    role: official
+    kind: feed
+    url: https://blog.google/technology/ai/rss/
+  - id: gemini-app-release-notes
+    company: Google
+    role: official
+    kind: page
+    url: https://gemini.google/release-notes/
+  - id: gemini-api-changelog
+    company: Google
+    role: official
+    kind: page
+    url: https://ai.google.dev/gemini-api/docs/changelog
+
+  # ---------------- Microsoft ----------------
+  - id: bing-search-blog
+    company: Microsoft
+    role: official
+    kind: feed
+    url: https://blogs.bing.com/search/feed
+  - id: bing-webmaster-blog
+    company: Microsoft
+    role: official
+    kind: feed
+    url: https://blogs.bing.com/webmaster/feed
+
+  # ---------------- OpenAI ----------------
+  - id: openai-news
+    company: OpenAI
+    role: official
+    kind: feed
+    url: https://openai.com/news/rss.xml
+  - id: chatgpt-release-notes
+    company: OpenAI
+    role: official
+    kind: page
+    url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+  - id: openai-model-release-notes
+    company: OpenAI
+    role: official
+    kind: page
+    url: https://help.openai.com/en/articles/9624314-model-release-notes
+  - id: openai-publishers-faq
+    company: OpenAI
+    role: official
+    kind: page
+    url: https://help.openai.com/en/articles/12627856-publishers-and-developers-faq
+  - id: openai-api-changelog
+    company: OpenAI
+    role: official
+    kind: page
+    url: https://platform.openai.com/docs/changelog
+
+  # ---------------- Perplexity ----------------
+  - id: perplexity-blog
+    company: Perplexity
+    role: official
+    kind: page
+    url: https://www.perplexity.ai/hub
+  - id: perplexity-changelog
+    company: Perplexity
+    role: official
+    kind: page
+    url: https://www.perplexity.ai/changelog
+  - id: perplexity-api-changelog
+    company: Perplexity
+    role: official
+    kind: page
+    url: https://docs.perplexity.ai/changelog/changelog
+  - id: perplexity-research
+    company: Perplexity
+    role: official
+    kind: page
+    url: https://research.perplexity.ai/
+
+  # ---------------- Anthropic ----------------
+  - id: anthropic-news
+    company: Anthropic
+    role: official
+    kind: page
+    url: https://www.anthropic.com/news
+  - id: claude-app-release-notes
+    company: Anthropic
+    role: official
+    kind: page
+    url: https://support.claude.com/en/articles/12138966-release-notes
+  - id: claude-api-release-notes
+    company: Anthropic
+    role: official
+    kind: page
+    url: https://platform.claude.com/docs/en/release-notes/overview
+
+  # ---------------- Leads (never linked) ----------------
+  - id: lead-momentic
+    company: various
+    role: lead
+    kind: feed
+    url: https://momenticmarketing.com/ai-updates.json
+  - id: lead-evertune
+    company: various
+    role: lead
+    kind: evertune
+    url: https://models.evertune.ai/ai-model-tracker.json
+
+# Searches the agent runs once a week to find changes that vendors did not announce
+# (for example, a change in where an assistant gets its search results, or in how its
+# links are tagged for analytics). Results become candidates with evidence "observed".
+observed_scan:
+  every_days: 7
+  queries:
+    - ChatGPT search results source change
+    - ChatGPT referral traffic utm_source change
+    - Perplexity search index change
+    - Google AI Overviews change not announced
+    - Google Search Console data change
+    - Claude web search provider
+    - Bing index change AI assistants

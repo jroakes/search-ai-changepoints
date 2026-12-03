@@ -1,0 +1,26 @@
+{
+  "id": "2024-08-15-ranking-issue-in-google-search",
+  "title": "Ranking issue in Google Search",
+  "summary": "Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "outage",
+  "start": "2024-08-15",
+  "end": "2024-08-19",
+  "announced": "2024-08-15",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

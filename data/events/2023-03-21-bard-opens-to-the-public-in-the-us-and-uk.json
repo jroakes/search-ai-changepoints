@@ -1,0 +1,27 @@
+{
+  "id": "2023-03-21-bard-opens-to-the-public-in-the-us-and-uk",
+  "title": "Bard opens to the public in the US and UK",
+  "summary": "Google opened Bard, its chat assistant, to adults in the US and UK through a waitlist.",
+  "company": "Google",
+  "products": [
+    "gemini-app"
+  ],
+  "category": "availability-expansion",
+  "start": "2023-03-21",
+  "end": null,
+  "announced": "2023-03-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US",
+    "UK"
+  ],
+  "source": {
+    "url": "https://blog.google/technology/ai/try-bard/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

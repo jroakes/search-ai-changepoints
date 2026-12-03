@@ -1,0 +1,28 @@
+{
+  "id": "2026-02-09-ads-test-begins-in-chatgpt",
+  "title": "Ads test begins in ChatGPT",
+  "summary": "OpenAI began testing ads in ChatGPT for signed-in adults on the Free and Go plans in the US, labeled as sponsored and shown apart from answers.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "ads",
+  "start": "2026-02-09",
+  "end": null,
+  "announced": "2026-01-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

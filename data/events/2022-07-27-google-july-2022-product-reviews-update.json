@@ -1,0 +1,26 @@
+{
+  "id": "2022-07-27-google-july-2022-product-reviews-update",
+  "title": "Google July 2022 product reviews update",
+  "summary": "Google released the July 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-07-27",
+  "end": "2022-08-02",
+  "announced": "2022-07-27",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/Xiid524od7fpCak86sNS",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

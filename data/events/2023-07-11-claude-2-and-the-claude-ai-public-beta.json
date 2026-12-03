@@ -1,0 +1,28 @@
+{
+  "id": "2023-07-11-claude-2-and-the-claude-ai-public-beta",
+  "title": "Claude 2 and the claude.ai public beta",
+  "summary": "Anthropic released Claude 2 and opened claude.ai to the public in the US and UK.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2023-07-11",
+  "end": null,
+  "announced": "2023-07-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US",
+    "UK"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/claude-2",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2021-04-08-google-product-reviews-update-april-2021",
+  "title": "Google product reviews update (April 2021)",
+  "summary": "Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2021-04-08",
+  "end": null,
+  "announced": "2021-04-08",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2021/04/product-reviews-update",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

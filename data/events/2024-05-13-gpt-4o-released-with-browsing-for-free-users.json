@@ -1,0 +1,27 @@
+{
+  "id": "2024-05-13-gpt-4o-released-with-browsing-for-free-users",
+  "title": "GPT-4o released, with browsing for free users",
+  "summary": "OpenAI released GPT-4o and gave free ChatGPT users access to it, including answers that browse the web.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2024-05-13",
+  "end": null,
+  "announced": "2024-05-13",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/hello-gpt-4o/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

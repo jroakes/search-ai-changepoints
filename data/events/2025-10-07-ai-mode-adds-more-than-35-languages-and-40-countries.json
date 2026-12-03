@@ -1,0 +1,26 @@
+{
+  "id": "2025-10-07-ai-mode-adds-more-than-35-languages-and-40-countries",
+  "title": "AI Mode adds more than 35 languages and 40 countries",
+  "summary": "Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.",
+  "company": "Google",
+  "products": [
+    "google-ai-mode"
+  ],
+  "category": "availability-expansion",
+  "start": "2025-10-07",
+  "end": null,
+  "announced": "2025-10-07",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

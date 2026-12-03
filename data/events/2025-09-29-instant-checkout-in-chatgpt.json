@@ -1,0 +1,26 @@
+{
+  "id": "2025-09-29-instant-checkout-in-chatgpt",
+  "title": "Instant Checkout in ChatGPT",
+  "summary": "OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "search-feature",
+  "start": "2025-09-29",
+  "end": null,
+  "announced": "2025-09-29",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://openai.com/index/buy-it-in-chatgpt/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

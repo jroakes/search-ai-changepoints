@@ -1,0 +1,27 @@
+{
+  "id": "2025-04-17-gemini-2-5-flash-available-to-everyone-in-the-gemini-app",
+  "title": "Gemini 2.5 Flash available to everyone in the Gemini app",
+  "summary": "Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.",
+  "company": "Google",
+  "products": [
+    "gemini-app",
+    "gemini-api"
+  ],
+  "category": "model-release",
+  "start": "2025-04-17",
+  "end": null,
+  "announced": "2025-04-17",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

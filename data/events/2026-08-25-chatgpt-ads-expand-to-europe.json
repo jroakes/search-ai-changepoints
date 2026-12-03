@@ -1,0 +1,26 @@
+{
+  "id": "2026-08-25-chatgpt-ads-expand-to-europe",
+  "title": "ChatGPT ads expand to Europe",
+  "summary": "OpenAI expanded ChatGPT ads to 31 European countries for Free and Go users.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "ads",
+  "start": "2026-08-25",
+  "end": null,
+  "announced": "2026-08-18",
+  "date_precision": "week",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "EU"
+  ],
+  "source": {
+    "url": "https://openai.com/index/chatgpt-ads-expands-across-europe/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

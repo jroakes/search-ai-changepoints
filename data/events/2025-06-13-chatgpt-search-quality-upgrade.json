@@ -1,0 +1,26 @@
+{
+  "id": "2025-06-13-chatgpt-search-quality-upgrade",
+  "title": "ChatGPT search quality upgrade",
+  "summary": "OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-06-13",
+  "end": null,
+  "announced": "2025-06-13",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

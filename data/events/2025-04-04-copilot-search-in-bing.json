@@ -1,0 +1,27 @@
+{
+  "id": "2025-04-04-copilot-search-in-bing",
+  "title": "Copilot Search in Bing",
+  "summary": "Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.",
+  "company": "Microsoft",
+  "products": [
+    "bing",
+    "copilot"
+  ],
+  "category": "search-feature",
+  "start": "2025-04-04",
+  "end": null,
+  "announced": "2025-04-04",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
+    "publisher": "Microsoft"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

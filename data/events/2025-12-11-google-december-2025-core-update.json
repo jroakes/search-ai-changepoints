@@ -1,0 +1,26 @@
+{
+  "id": "2025-12-11-google-december-2025-core-update",
+  "title": "Google December 2025 core update",
+  "summary": "Google released the December 2025 core update, a broad change to its core ranking systems. The rollout took about 18 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2025-12-11",
+  "end": "2025-12-29",
+  "announced": "2025-12-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

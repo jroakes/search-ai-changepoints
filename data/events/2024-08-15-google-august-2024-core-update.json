@@ -1,0 +1,26 @@
+{
+  "id": "2024-08-15-google-august-2024-core-update",
+  "title": "Google August 2024 core update",
+  "summary": "Google released the August 2024 core update, a broad change to its core ranking systems. The rollout took about 19 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2024-08-15",
+  "end": "2024-09-03",
+  "announced": "2024-08-15",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

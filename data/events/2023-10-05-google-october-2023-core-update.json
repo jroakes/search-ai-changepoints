@@ -1,0 +1,26 @@
+{
+  "id": "2023-10-05-google-october-2023-core-update",
+  "title": "Google October 2023 core update",
+  "summary": "Google released the October 2023 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2023-10-05",
+  "end": "2023-10-19",
+  "announced": "2023-10-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

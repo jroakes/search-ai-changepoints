@@ -1,0 +1,26 @@
+{
+  "id": "2025-06-30-google-june-2025-core-update",
+  "title": "Google June 2025 core update",
+  "summary": "Google released the June 2025 core update, a broad change to its core ranking systems. The rollout took about 17 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2025-06-30",
+  "end": "2025-07-17",
+  "announced": "2025-06-30",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2025-08-21-ai-mode-expands-to-more-than-180-countries-in-english",
+  "title": "AI Mode expands to more than 180 countries in English",
+  "summary": "Google opened AI Mode in English in more than 180 new countries and territories.",
+  "company": "Google",
+  "products": [
+    "google-ai-mode"
+  ],
+  "category": "availability-expansion",
+  "start": "2025-08-21",
+  "end": null,
+  "announced": "2025-08-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

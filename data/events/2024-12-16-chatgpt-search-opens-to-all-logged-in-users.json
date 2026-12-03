@@ -1,0 +1,26 @@
+{
+  "id": "2024-12-16-chatgpt-search-opens-to-all-logged-in-users",
+  "title": "ChatGPT search opens to all logged-in users",
+  "summary": "OpenAI made ChatGPT search available to all logged-in users, including the free plan.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "availability-expansion",
+  "start": "2024-12-16",
+  "end": null,
+  "announced": "2024-12-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-chatgpt-search/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

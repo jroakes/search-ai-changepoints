@@ -1,0 +1,26 @@
+{
+  "id": "2025-11-25-free-shopping-in-perplexity-with-paypal-checkout",
+  "title": "Free shopping in Perplexity with PayPal checkout",
+  "summary": "Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "search-feature",
+  "start": "2025-11-25",
+  "end": null,
+  "announced": "2025-11-25",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

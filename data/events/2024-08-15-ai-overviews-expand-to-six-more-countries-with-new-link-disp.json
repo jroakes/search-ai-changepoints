@@ -1,0 +1,31 @@
+{
+  "id": "2024-08-15-ai-overviews-expand-to-six-more-countries-with-new-link-disp",
+  "title": "AI Overviews expand to six more countries with new link display",
+  "summary": "Google brought AI Overviews to the UK, India, Japan, Indonesia, Mexico and Brazil and added a right-hand link display on desktop in all launched countries.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews"
+  ],
+  "category": "availability-expansion",
+  "start": "2024-08-15",
+  "end": null,
+  "announced": "2024-08-15",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "UK",
+    "IN",
+    "JP",
+    "ID",
+    "MX",
+    "BR"
+  ],
+  "source": {
+    "url": "https://blog.google/products/search/new-ways-to-connect-to-the-web-with-ai-overviews/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

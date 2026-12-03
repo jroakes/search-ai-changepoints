@@ -1,0 +1,26 @@
+{
+  "id": "2025-03-11-web-search-tool-in-the-openai-api",
+  "title": "Web search tool in the OpenAI API",
+  "summary": "OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.",
+  "company": "OpenAI",
+  "products": [
+    "openai-api"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-03-11",
+  "end": null,
+  "announced": "2025-03-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/new-tools-for-building-agents/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

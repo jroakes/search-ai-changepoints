@@ -1,0 +1,26 @@
+{
+  "id": "2025-11-18-gemini-3-pro-in-ai-mode",
+  "title": "Gemini 3 Pro in AI Mode",
+  "summary": "Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.",
+  "company": "Google",
+  "products": [
+    "google-ai-mode"
+  ],
+  "category": "model-release",
+  "start": "2025-11-18",
+  "end": null,
+  "announced": "2025-11-18",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

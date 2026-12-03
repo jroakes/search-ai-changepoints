@@ -1,0 +1,27 @@
+{
+  "id": "2026-02-05-claude-opus-4-6",
+  "title": "Claude Opus 4.6",
+  "summary": "Anthropic released Claude Opus 4.6 in Claude apps and the API.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2026-02-05",
+  "end": null,
+  "announced": "2026-02-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/claude-opus-4-6",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

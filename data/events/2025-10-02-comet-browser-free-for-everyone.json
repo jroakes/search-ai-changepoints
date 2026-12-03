@@ -1,0 +1,26 @@
+{
+  "id": "2025-10-02-comet-browser-free-for-everyone",
+  "title": "Comet browser free for everyone",
+  "summary": "Perplexity made its Comet browser a free download for everyone worldwide.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "availability-expansion",
+  "start": "2025-10-02",
+  "end": null,
+  "announced": "2025-10-02",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

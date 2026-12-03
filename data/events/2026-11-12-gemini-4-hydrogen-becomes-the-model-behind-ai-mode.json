@@ -1,0 +1,30 @@
+{
+  "id": "2026-11-12-gemini-4-hydrogen-becomes-the-model-behind-ai-mode",
+  "title": "Gemini 4 Hydrogen becomes the model behind AI Mode",
+  "summary": "Google released Gemini 4 Hydrogen in Google Search, the Gemini app and the Gemini API. Google said the Search upgrade runs simultaneous queries across subtopics and returns more visual answers.",
+  "company": "Google",
+  "products": [
+    "google-ai-mode",
+    "google-search",
+    "gemini-app"
+  ],
+  "category": "model-release",
+  "start": "2026-11-12",
+  "end": null,
+  "announced": "2026-11-12",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    "publisher": "Google"
+  },
+  "additional_sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

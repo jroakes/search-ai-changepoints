@@ -1,0 +1,26 @@
+{
+  "id": "2026-10-07-gpt-6-becomes-the-default-in-chatgpt",
+  "title": "GPT-6 becomes the default in ChatGPT",
+  "summary": "OpenAI made GPT-6 the default in ChatGPT for everyone, with GPT-6 Sol on paid plans and GPT-6 Luna on Free and Go, and introduced answers that mix text with visual and interactive parts.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "model-release",
+  "start": "2026-10-07",
+  "end": null,
+  "announced": "2026-10-07",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/gpt-6-for-everyone/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

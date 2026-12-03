@@ -1,0 +1,26 @@
+{
+  "id": "2025-05-20-ai-overviews-expand-to-more-than-200-countries-and-40-langua",
+  "title": "AI Overviews expand to more than 200 countries and 40 languages",
+  "summary": "Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews"
+  ],
+  "category": "availability-expansion",
+  "start": "2025-05-20",
+  "end": null,
+  "announced": "2025-05-20",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

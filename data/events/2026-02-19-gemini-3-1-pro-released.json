@@ -1,0 +1,27 @@
+{
+  "id": "2026-02-19-gemini-3-1-pro-released",
+  "title": "Gemini 3.1 Pro released",
+  "summary": "Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.",
+  "company": "Google",
+  "products": [
+    "gemini-app",
+    "gemini-api"
+  ],
+  "category": "model-release",
+  "start": "2026-02-19",
+  "end": null,
+  "announced": "2026-02-19",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

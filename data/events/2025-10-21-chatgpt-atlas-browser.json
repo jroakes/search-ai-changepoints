@@ -1,0 +1,26 @@
+{
+  "id": "2025-10-21-chatgpt-atlas-browser",
+  "title": "ChatGPT Atlas browser",
+  "summary": "OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "search-feature",
+  "start": "2025-10-21",
+  "end": null,
+  "announced": "2025-10-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-chatgpt-atlas/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

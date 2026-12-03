@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
+  "title": "Search and AI changepoint event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "title", "summary", "company", "products", "category", "start", "end",
+    "announced", "date_precision", "evidence", "impact", "regions", "source",
+    "additional_sources", "added", "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$",
+      "description": "Start date plus a short slug. Matches the file name."
+    },
+    "title": { "type": "string", "minLength": 5, "maxLength": 100 },
+    "summary": {
+      "type": "string", "minLength": 40, "maxLength": 600,
+      "description": "One to three plain sentences: what changed, for whom, and where."
+    },
+    "company": { "enum": ["Google", "Microsoft", "OpenAI", "Perplexity", "Anthropic"] },
+    "products": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {
+        "enum": [
+          "google-search", "google-discover", "google-sge", "google-ai-overviews",
+          "google-ai-mode", "gemini-app", "gemini-api", "bing", "copilot",
+          "chatgpt", "openai-api", "perplexity", "perplexity-api", "claude", "claude-api"
+        ]
+      }
+    },
+    "category": {
+      "enum": [
+        "ranking-update", "search-feature", "retrieval-change", "model-release",
+        "availability-expansion", "ads", "measurement", "publisher-controls", "outage"
+      ]
+    },
+    "start": { "type": "string", "format": "date", "description": "First day the change reached users." },
+    "end": {
+      "type": ["string", "null"], "format": "date",
+      "description": "Last day of a rollout or outage. Null for changes that have no end."
+    },
+    "announced": { "type": "string", "format": "date" },
+    "date_precision": { "enum": ["day", "week", "month"] },
+    "evidence": {
+      "enum": ["announced", "observed"],
+      "description": "announced: the vendor published the change. observed: the vendor did not announce it and the source is primary reporting or research."
+    },
+    "impact": {
+      "enum": ["high", "medium"],
+      "description": "high: likely to move traffic for many sites (core updates, launches or defaults that reach most users of a product). medium: notable, narrower reach."
+    },
+    "regions": {
+      "type": "array", "minItems": 1,
+      "items": { "type": "string", "pattern": "^(global|EU|[A-Z]{2})$" }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["url", "publisher"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "publisher": { "type": "string" }
+      }
+    },
+    "additional_sources": {
+      "type": "array",
+      "items": { "type": "string", "format": "uri", "pattern": "^https://" }
+    },
+    "added": { "type": "string", "format": "date" },
+    "last_verified": { "type": "string", "format": "date" }
+  }
+}

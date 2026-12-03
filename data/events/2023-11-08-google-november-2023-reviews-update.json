@@ -1,0 +1,26 @@
+{
+  "id": "2023-11-08-google-november-2023-reviews-update",
+  "title": "Google November 2023 reviews update",
+  "summary": "Google released the November 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 29 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2023-11-08",
+  "end": "2023-12-07",
+  "announced": "2023-11-08",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/VqRTcmyQCwfpuYeaVNfn",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

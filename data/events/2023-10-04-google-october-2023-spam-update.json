@@ -1,0 +1,26 @@
+{
+  "id": "2023-10-04-google-october-2023-spam-update",
+  "title": "Google October 2023 spam update",
+  "summary": "Google released the October 2023 spam update, which improves how its systems detect and demote spam. The rollout took about 16 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2023-10-04",
+  "end": "2023-10-20",
+  "announced": "2023-10-04",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

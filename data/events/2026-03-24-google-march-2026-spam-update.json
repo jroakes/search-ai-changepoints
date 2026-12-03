@@ -1,0 +1,26 @@
+{
+  "id": "2026-03-24-google-march-2026-spam-update",
+  "title": "Google March 2026 spam update",
+  "summary": "Google released the March 2026 spam update, which improves how its systems detect and demote spam.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-03-24",
+  "end": "2026-03-25",
+  "announced": "2026-03-24",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

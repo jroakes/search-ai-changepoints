@@ -1,0 +1,27 @@
+{
+  "id": "2025-03-05-ai-overviews-move-to-gemini-2-0-and-ai-mode-testing-begins",
+  "title": "AI Overviews move to Gemini 2.0 and AI Mode testing begins",
+  "summary": "Google moved US AI Overviews to a Gemini 2.0 model, showed them to signed-out users and teens, and began testing AI Mode in Search Labs.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "model-release",
+  "start": "2025-03-05",
+  "end": null,
+  "announced": "2025-03-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

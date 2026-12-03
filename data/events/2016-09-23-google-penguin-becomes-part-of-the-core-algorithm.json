@@ -1,0 +1,26 @@
+{
+  "id": "2016-09-23-google-penguin-becomes-part-of-the-core-algorithm",
+  "title": "Google Penguin becomes part of the core algorithm",
+  "summary": "Google made Penguin run in real time as part of its core ranking systems, so link spam signals update as pages are recrawled instead of in periodic refreshes.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2016-09-23",
+  "end": null,
+  "announced": "2016-09-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

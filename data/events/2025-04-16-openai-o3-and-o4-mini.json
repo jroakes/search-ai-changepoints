@@ -1,0 +1,27 @@
+{
+  "id": "2025-04-16-openai-o3-and-o4-mini",
+  "title": "OpenAI o3 and o4-mini",
+  "summary": "OpenAI released o3 and o4-mini, reasoning models that can search the web several times while working on one answer.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2025-04-16",
+  "end": null,
+  "announced": "2025-04-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2025-11-12-gpt-5-1-in-chatgpt",
+  "title": "GPT-5.1 in ChatGPT",
+  "summary": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "model-release",
+  "start": "2025-11-12",
+  "end": null,
+  "announced": "2025-11-12",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/gpt-5-1/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

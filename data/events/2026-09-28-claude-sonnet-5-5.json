@@ -1,0 +1,27 @@
+{
+  "id": "2026-09-28-claude-sonnet-5-5",
+  "title": "Claude Sonnet 5.5",
+  "summary": "Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2026-09-28",
+  "end": null,
+  "announced": "2026-09-28",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/claude-sonnet-5-5",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

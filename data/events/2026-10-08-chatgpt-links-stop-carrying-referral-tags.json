@@ -1,0 +1,26 @@
+{
+  "id": "2026-10-08-chatgpt-links-stop-carrying-referral-tags",
+  "title": "ChatGPT links stop carrying referral tags",
+  "summary": "Links in ChatGPT answers stopped carrying the utm_source=chatgpt.com tag and opened without a referrer, so visits from ChatGPT were counted as direct traffic in analytics tools. The tag returned around October 16. OpenAI did not announce the change; its publisher documentation states that ChatGPT adds the tag.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "measurement",
+  "start": "2026-10-08",
+  "end": "2026-10-16",
+  "announced": "2026-10-08",
+  "date_precision": "day",
+  "evidence": "observed",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

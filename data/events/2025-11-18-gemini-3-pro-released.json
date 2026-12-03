@@ -1,0 +1,27 @@
+{
+  "id": "2025-11-18-gemini-3-pro-released",
+  "title": "Gemini 3 Pro released",
+  "summary": "Google released Gemini 3 Pro across the Gemini app, Search and its developer platforms.",
+  "company": "Google",
+  "products": [
+    "gemini-app",
+    "gemini-api"
+  ],
+  "category": "model-release",
+  "start": "2025-11-18",
+  "end": null,
+  "announced": "2025-11-18",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products/gemini/gemini-3/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

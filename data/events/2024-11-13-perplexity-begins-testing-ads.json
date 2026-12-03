@@ -1,0 +1,26 @@
+{
+  "id": "2024-11-13-perplexity-begins-testing-ads",
+  "title": "Perplexity begins testing ads",
+  "summary": "Perplexity began testing sponsored follow-up questions in answers for US users.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "ads",
+  "start": "2024-11-13",
+  "end": null,
+  "announced": "2024-11-13",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

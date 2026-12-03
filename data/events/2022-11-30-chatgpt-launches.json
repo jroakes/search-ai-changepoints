@@ -1,0 +1,26 @@
+{
+  "id": "2022-11-30-chatgpt-launches",
+  "title": "ChatGPT launches",
+  "summary": "OpenAI released ChatGPT as a free research preview.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "model-release",
+  "start": "2022-11-30",
+  "end": null,
+  "announced": "2022-11-30",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/chatgpt/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

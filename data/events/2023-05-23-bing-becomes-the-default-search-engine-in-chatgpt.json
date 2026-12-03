@@ -1,0 +1,27 @@
+{
+  "id": "2023-05-23-bing-becomes-the-default-search-engine-in-chatgpt",
+  "title": "Bing becomes the default search engine in ChatGPT",
+  "summary": "Microsoft announced that Bing would power web browsing in ChatGPT for paid users, with free users to follow.",
+  "company": "Microsoft",
+  "products": [
+    "bing",
+    "chatgpt"
+  ],
+  "category": "retrieval-change",
+  "start": "2023-05-23",
+  "end": null,
+  "announced": "2023-05-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/",
+    "publisher": "Microsoft"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

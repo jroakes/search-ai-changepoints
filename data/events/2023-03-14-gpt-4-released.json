@@ -1,0 +1,27 @@
+{
+  "id": "2023-03-14-gpt-4-released",
+  "title": "GPT-4 released",
+  "summary": "OpenAI released GPT-4 to ChatGPT Plus subscribers and to developers through a waitlist.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2023-03-14",
+  "end": null,
+  "announced": "2023-03-14",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/gpt-4-research/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

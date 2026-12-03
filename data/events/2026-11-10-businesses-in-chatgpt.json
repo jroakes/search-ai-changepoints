@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-10-businesses-in-chatgpt",
+  "title": "Businesses in ChatGPT",
+  "summary": "OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "search-feature",
+  "start": "2026-11-10",
+  "end": null,
+  "announced": "2026-11-10",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

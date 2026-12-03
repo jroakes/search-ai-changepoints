@@ -1,0 +1,26 @@
+{
+  "id": "2026-03-27-google-march-2026-core-update",
+  "title": "Google March 2026 core update",
+  "summary": "Google released the March 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-03-27",
+  "end": "2026-04-08",
+  "announced": "2026-03-27",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

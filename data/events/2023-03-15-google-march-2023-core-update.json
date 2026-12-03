@@ -1,0 +1,26 @@
+{
+  "id": "2023-03-15-google-march-2023-core-update",
+  "title": "Google March 2023 core update",
+  "summary": "Google released the March 2023 core update, a broad change to its core ranking systems. The rollout took about 13 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2023-03-15",
+  "end": "2023-03-28",
+  "announced": "2023-03-15",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

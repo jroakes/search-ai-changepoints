@@ -1,0 +1,26 @@
+{
+  "id": "2023-06-21-google-news-indexing-issue",
+  "title": "Google News indexing issue",
+  "summary": "Google reported a problem indexing content for Google News that lasted more than three weeks.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "outage",
+  "start": "2023-06-21",
+  "end": "2023-07-15",
+  "announced": "2023-06-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

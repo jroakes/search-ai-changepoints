@@ -1,0 +1,26 @@
+{
+  "id": "2026-10-21-chatgpt-ads-expand-to-26-more-countries",
+  "title": "ChatGPT ads expand to 26 more countries",
+  "summary": "OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "ads",
+  "start": "2026-10-21",
+  "end": null,
+  "announced": "2026-10-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

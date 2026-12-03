@@ -1,0 +1,26 @@
+{
+  "id": "2025-08-26-google-august-2025-spam-update",
+  "title": "Google August 2025 spam update",
+  "summary": "Google released the August 2025 spam update, which improves how its systems detect and demote spam. The rollout took about 27 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2025-08-26",
+  "end": "2025-09-22",
+  "announced": "2025-08-26",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

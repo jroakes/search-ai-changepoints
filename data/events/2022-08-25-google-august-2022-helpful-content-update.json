@@ -1,0 +1,28 @@
+{
+  "id": "2022-08-25-google-august-2022-helpful-content-update",
+  "title": "Google August 2022 helpful content update",
+  "summary": "Google released the August 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 15 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-08-25",
+  "end": "2022-09-09",
+  "announced": "2022-08-25",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/sbKc4YSptrSxcUZFDKwU",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [
+    "https://developers.google.com/search/blog/2022/08/helpful-content-update"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

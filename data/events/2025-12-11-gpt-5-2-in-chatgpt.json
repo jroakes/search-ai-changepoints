@@ -1,0 +1,27 @@
+{
+  "id": "2025-12-11-gpt-5-2-in-chatgpt",
+  "title": "GPT-5.2 in ChatGPT",
+  "summary": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2025-12-11",
+  "end": null,
+  "announced": "2025-12-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-gpt-5-2/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

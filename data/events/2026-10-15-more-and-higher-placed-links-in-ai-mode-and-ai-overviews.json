@@ -1,0 +1,27 @@
+{
+  "id": "2026-10-15-more-and-higher-placed-links-in-ai-mode-and-ai-overviews",
+  "title": "More and higher-placed links in AI Mode and AI Overviews",
+  "summary": "Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "search-feature",
+  "start": "2026-10-15",
+  "end": null,
+  "announced": "2026-10-15",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

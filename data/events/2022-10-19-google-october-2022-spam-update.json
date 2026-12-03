@@ -1,0 +1,26 @@
+{
+  "id": "2022-10-19-google-october-2022-spam-update",
+  "title": "Google October 2022 spam update",
+  "summary": "Google released the October 2022 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-10-19",
+  "end": "2022-10-21",
+  "announced": "2022-10-19",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

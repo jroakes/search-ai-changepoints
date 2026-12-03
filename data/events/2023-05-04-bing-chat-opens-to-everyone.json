@@ -1,0 +1,27 @@
+{
+  "id": "2023-05-04-bing-chat-opens-to-everyone",
+  "title": "Bing Chat opens to everyone",
+  "summary": "Microsoft removed the waitlist for Bing Chat and opened it to anyone signed in with a Microsoft account.",
+  "company": "Microsoft",
+  "products": [
+    "bing",
+    "copilot"
+  ],
+  "category": "availability-expansion",
+  "start": "2023-05-04",
+  "end": null,
+  "announced": "2023-05-04",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/",
+    "publisher": "Microsoft"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

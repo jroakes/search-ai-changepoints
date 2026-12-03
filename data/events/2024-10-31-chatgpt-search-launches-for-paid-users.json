@@ -1,0 +1,26 @@
+{
+  "id": "2024-10-31-chatgpt-search-launches-for-paid-users",
+  "title": "ChatGPT search launches for paid users",
+  "summary": "OpenAI added web search to ChatGPT for paid plans, with answers that link to the sources used.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "search-feature",
+  "start": "2024-10-31",
+  "end": null,
+  "announced": "2024-10-31",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-chatgpt-search/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

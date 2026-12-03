@@ -1,0 +1,26 @@
+{
+  "id": "2024-12-19-google-december-2024-spam-update",
+  "title": "Google December 2024 spam update",
+  "summary": "Google released the December 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2024-12-19",
+  "end": "2024-12-26",
+  "announced": "2024-12-19",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/UUq2WSouY7PhSm8zvtD1",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2023-03-14-claude-introduced",
+  "title": "Claude introduced",
+  "summary": "Anthropic released Claude and Claude Instant to businesses and developers through its API.",
+  "company": "Anthropic",
+  "products": [
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2023-03-14",
+  "end": null,
+  "announced": "2023-03-14",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/introducing-claude",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

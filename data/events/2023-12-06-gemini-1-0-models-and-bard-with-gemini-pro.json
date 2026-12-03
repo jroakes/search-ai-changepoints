@@ -1,0 +1,27 @@
+{
+  "id": "2023-12-06-gemini-1-0-models-and-bard-with-gemini-pro",
+  "title": "Gemini 1.0 models and Bard with Gemini Pro",
+  "summary": "Google introduced the Gemini 1.0 model family and moved Bard to Gemini Pro in English in more than 170 countries and territories.",
+  "company": "Google",
+  "products": [
+    "gemini-app",
+    "gemini-api"
+  ],
+  "category": "model-release",
+  "start": "2023-12-06",
+  "end": null,
+  "announced": "2023-12-06",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/technology/ai/google-gemini-ai/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

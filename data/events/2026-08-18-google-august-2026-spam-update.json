@@ -1,0 +1,26 @@
+{
+  "id": "2026-08-18-google-august-2026-spam-update",
+  "title": "Google August 2026 spam update",
+  "summary": "Google released the August 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 3 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-08-18",
+  "end": "2026-08-21",
+  "announced": "2026-08-18",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

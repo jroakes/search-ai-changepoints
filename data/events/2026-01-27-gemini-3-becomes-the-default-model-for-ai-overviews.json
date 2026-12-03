@@ -1,0 +1,27 @@
+{
+  "id": "2026-01-27-gemini-3-becomes-the-default-model-for-ai-overviews",
+  "title": "Gemini 3 becomes the default model for AI Overviews",
+  "summary": "Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "model-release",
+  "start": "2026-01-27",
+  "end": null,
+  "announced": "2026-01-27",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

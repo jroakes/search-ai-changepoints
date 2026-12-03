@@ -1,0 +1,26 @@
+{
+  "id": "2024-05-30-google-narrows-when-ai-overviews-appear",
+  "title": "Google narrows when AI Overviews appear",
+  "summary": "After widely shared errors, Google said it had limited AI Overviews for nonsensical queries, satire and humor content and some health queries, and reduced its use of user-generated content in answers.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews"
+  ],
+  "category": "search-feature",
+  "start": "2024-05-30",
+  "end": null,
+  "announced": "2024-05-30",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products/search/ai-overviews-update-may-2024/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

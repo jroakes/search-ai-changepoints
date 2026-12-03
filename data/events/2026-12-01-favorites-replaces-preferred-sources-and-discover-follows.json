@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-01-favorites-replaces-preferred-sources-and-discover-follows",
+  "title": "Favorites replaces Preferred Sources and Discover follows",
+  "summary": "Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.",
+  "company": "Google",
+  "products": [
+    "google-search",
+    "google-discover",
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "search-feature",
+  "start": "2026-12-01",
+  "end": null,
+  "announced": "2026-12-01",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

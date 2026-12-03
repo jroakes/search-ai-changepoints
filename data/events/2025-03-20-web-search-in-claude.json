@@ -1,0 +1,28 @@
+{
+  "id": "2025-03-20-web-search-in-claude",
+  "title": "Web search in Claude",
+  "summary": "Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.",
+  "company": "Anthropic",
+  "products": [
+    "claude"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-03-20",
+  "end": null,
+  "announced": "2025-03-20",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/web-search",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [
+    "https://claude.com/resources/articles/web-search"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

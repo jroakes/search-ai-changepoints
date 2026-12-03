@@ -1,0 +1,27 @@
+{
+  "id": "2023-02-07-new-bing-with-ai-chat-answers",
+  "title": "New Bing with AI chat answers",
+  "summary": "Microsoft announced a new Bing with chat answers built on an OpenAI model and opened a limited preview with a waitlist.",
+  "company": "Microsoft",
+  "products": [
+    "bing",
+    "copilot"
+  ],
+  "category": "search-feature",
+  "start": "2023-02-07",
+  "end": null,
+  "announced": "2023-02-07",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+    "publisher": "Microsoft"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

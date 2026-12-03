@@ -1,0 +1,26 @@
+{
+  "id": "2024-10-01-bing-generative-search-rolls-out-in-the-us",
+  "title": "Bing generative search rolls out in the US",
+  "summary": "Microsoft began showing Bing generative search for informational queries to US users and added a Deep search button to trigger it.",
+  "company": "Microsoft",
+  "products": [
+    "bing"
+  ],
+  "category": "search-feature",
+  "start": "2024-10-01",
+  "end": null,
+  "announced": "2024-10-01",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blogs.bing.com/search/October-2024/The-next-step-in-Bing-generative-search",
+    "publisher": "Microsoft"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

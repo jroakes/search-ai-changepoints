@@ -1,0 +1,26 @@
+{
+  "id": "2024-07-25-searchgpt-prototype",
+  "title": "SearchGPT prototype",
+  "summary": "OpenAI opened a waitlist for SearchGPT, a prototype search product with cited answers, and described the OAI-SearchBot crawler.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "search-feature",
+  "start": "2024-07-25",
+  "end": null,
+  "announced": "2024-07-25",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://openai.com/index/searchgpt-prototype/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

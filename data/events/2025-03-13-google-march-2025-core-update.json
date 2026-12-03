@@ -1,0 +1,26 @@
+{
+  "id": "2025-03-13-google-march-2025-core-update",
+  "title": "Google March 2025 core update",
+  "summary": "Google released the March 2025 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2025-03-13",
+  "end": "2025-03-27",
+  "announced": "2025-03-13",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

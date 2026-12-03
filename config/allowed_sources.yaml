@@ -1,0 +1,81 @@
+# Domains that may appear in an event's source.url or additional_sources.
+# The validator rejects any other domain. Subdomains of a listed domain are allowed.
+
+# Vendor domains. Any event may link here.
+official:
+  Google:
+    - blog.google
+    - google.com            # developers.google.com, status.search.google.com, support.google.com, cloud.google.com
+    - googleblog.com        # search.googleblog.com, workspaceupdates.googleblog.com
+    - googleblog.blogspot.com
+    - gemini.google
+    - ai.google.dev
+    - deepmind.google
+    - youtube.com           # official Google channels only; checked by the agent
+  Microsoft:
+    - microsoft.com         # blogs.microsoft.com, news.microsoft.com, learn.microsoft.com, azure.microsoft.com
+    - bing.com              # blogs.bing.com
+    - windows.com           # blogs.windows.com
+  OpenAI:
+    - openai.com            # help.openai.com, platform.openai.com
+  Perplexity:
+    - perplexity.ai         # www, docs, research
+  Anthropic:
+    - anthropic.com
+    - claude.com
+    - claude.ai
+
+# Standards bodies, courts and government sites. Any event may link here when the
+# document is the primary record of the change.
+primary_records:
+  - ietf.org
+  - rfc-editor.org
+  - justice.gov
+  - courtlistener.com
+  - europa.eu
+
+# Allowed only for events with evidence "observed" (changes the vendor did not announce).
+# Major news organizations and research publishers. No marketing, SEO or analytics
+# vendors, agencies, newsletters or personal blogs.
+observed_only:
+  - theinformation.com
+  - reuters.com
+  - apnews.com
+  - bloomberg.com
+  - wsj.com
+  - nytimes.com
+  - ft.com
+  - washingtonpost.com
+  - arxiv.org
+  - acm.org
+  - nature.com
+
+# Never allowed, even if a future change to the lists above would match them.
+# Listed so reviewers can see the intent. The validator checks this list first.
+blocked:
+  - searchengineland.com
+  - seroundtable.com
+  - searchenginejournal.com
+  - searchengineworld.com
+  - moz.com
+  - semrush.com
+  - ahrefs.com
+  - sistrix.com
+  - similarweb.com
+  - momenticmarketing.com
+  - evertune.ai
+  - airops.com
+  - getpassionfruit.com
+  - keywordseverywhere.com
+  - demandsphere.com
+  - profound.ai
+  - peec.ai
+  - brightedge.com
+  - conductor.com
+  - botify.com
+  - seoclarity.net
+  - linkedin.com
+  - x.com
+  - twitter.com
+  - medium.com
+  - substack.com

@@ -1,0 +1,26 @@
+{
+  "id": "2024-05-14-ai-overviews-launch-for-everyone-in-the-us",
+  "title": "AI Overviews launch for everyone in the US",
+  "summary": "Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews"
+  ],
+  "category": "search-feature",
+  "start": "2024-05-14",
+  "end": null,
+  "announced": "2024-05-14",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products/search/generative-ai-google-search-may-2024/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,3040 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Search and AI changepoints</title>
+<link>https://github.com/jroakes/search-ai-changepoints</link>
+<description>Dated changes to Google Search, Bing, AI Overviews, AI Mode, ChatGPT, Perplexity and Claude that can change how people find and reach websites: ranking updates, search and retrieval changes, and model releases. Each item links to the vendor's own announcement.</description>
+<language>en-us</language>
+<atom:link href="https://jroakes.github.io/search-ai-changepoints/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Favorites replaces Preferred Sources and Discover follows</title>
+<link>https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</link>
+<description>Google combined Preferred Sources and Discover follows into one setting, Favorites, which affects Top Stories, Discover and the AI features in Search.
+
+Dates: 2026-12-01
+Category: search-feature
+Products: google-search, google-discover, google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</description>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-12-01-favorites-replaces-preferred-sources-and-discover-follows</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-search</category>
+<category>google-discover</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>GPT-6.2 Sol becomes the main chat model for paid plans</title>
+<link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+<description>OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. Free and Go users stayed on GPT-6 Luna.
+
+Dates: 2026-11-23
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes</description>
+<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-23-gpt-6-2-sol-becomes-the-main-chat-model-for-paid-plans</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Gemini 4 Hydrogen becomes the model behind AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</link>
+<description>Google released Gemini 4 Hydrogen in Google Search, the Gemini app and the Gemini API. Google said the Search upgrade runs simultaneous queries across subtopics and returns more visual answers.
+
+Dates: 2026-11-12
+Category: model-release
+Products: google-ai-mode, google-search, gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</description>
+<pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-12-gemini-4-hydrogen-becomes-the-model-behind-ai-mode</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-ai-mode</category>
+<category>google-search</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>Google November 2026 core update</title>
+<link>https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc</link>
+<description>Google released the November 2026 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2026-11-10 to 2026-11-24
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc</description>
+<pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-10-google-november-2026-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Businesses in ChatGPT</title>
+<link>https://openai.com/index/introducing-businesses-chatgpt/</link>
+<description>OpenAI let businesses claim a listing in ChatGPT, update their details and product feeds, and see how often ChatGPT mentions them and sends clicks to their site.
+
+Dates: 2026-11-10
+Category: search-feature
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-businesses-chatgpt/</description>
+<pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-10-businesses-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>search-feature</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Claude Fable 5.2</title>
+<link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+<description>Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 with improvements to coding, reasoning and vision.
+
+Dates: 2026-11-09
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/claude-fable-and-mythos-5-2</description>
+<pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-11-09-claude-fable-5-2</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google supports a robots.txt rule for opting out of AI training</title>
+<link>https://developers.google.com/search/blog/2026/10/ai-training-control</link>
+<description>Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.
+
+Dates: 2026-10-30
+Category: publisher-controls
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2026/10/ai-training-control</description>
+<pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-30-google-supports-a-robots-txt-rule-for-opting-out-of-ai-train</guid>
+<category>Google</category>
+<category>publisher-controls</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Ads in AI Mode expand to ten more countries</title>
+<link>https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</link>
+<description>Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.
+
+Dates: 2026-10-28
+Category: ads
+Products: google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</description>
+<pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-28-ads-in-ai-mode-expand-to-ten-more-countries</guid>
+<category>Google</category>
+<category>ads</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>ChatGPT ads expand to 26 more countries</title>
+<link>https://openai.com/index/chatgpt-ads-expands-26-new-countries/</link>
+<description>OpenAI expanded ChatGPT ads to 26 more countries, for a total of 89, shown to Free and Go users.
+
+Dates: 2026-10-21
+Category: ads
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/chatgpt-ads-expands-26-new-countries/</description>
+<pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-21-chatgpt-ads-expand-to-26-more-countries</guid>
+<category>OpenAI</category>
+<category>ads</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>More and higher-placed links in AI Mode and AI Overviews</title>
+<link>https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/</link>
+<description>Google added more links inside AI Mode and AI Overviews answers, placed them higher in the response and began testing a section for official site links.
+
+Dates: 2026-10-15
+Category: search-feature
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/</description>
+<pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-15-more-and-higher-placed-links-in-ai-mode-and-ai-overviews</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Gemini 4 Argon generally available</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</link>
+<description>Google made Gemini 4 Argon, the first Gemini 4 model, broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app.
+
+Dates: 2026-10-13
+Category: model-release
+Products: gemini-app, gemini-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</description>
+<pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-13-gemini-4-argon-generally-available</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+<category>gemini-api</category>
+</item>
+<item>
+<title>ChatGPT links stop carrying referral tags</title>
+<link>https://help.openai.com/en/articles/12627856-publishers-and-developers-faq</link>
+<description>Links in ChatGPT answers stopped carrying the utm_source=chatgpt.com tag and opened without a referrer, so visits from ChatGPT were counted as direct traffic in analytics tools. The tag returned around October 16. OpenAI did not announce the change; its publisher documentation states that ChatGPT adds the tag.
+
+Dates: 2026-10-08 to 2026-10-16
+Category: measurement
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: observed
+Source: https://help.openai.com/en/articles/12627856-publishers-and-developers-faq</description>
+<pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-08-chatgpt-links-stop-carrying-referral-tags</guid>
+<category>OpenAI</category>
+<category>measurement</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>GPT-6 becomes the default in ChatGPT</title>
+<link>https://openai.com/index/gpt-6-for-everyone/</link>
+<description>OpenAI made GPT-6 the default in ChatGPT for everyone, with GPT-6 Sol on paid plans and GPT-6 Luna on Free and Go, and introduced answers that mix text with visual and interactive parts.
+
+Dates: 2026-10-07
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/gpt-6-for-everyone/</description>
+<pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-07-gpt-6-becomes-the-default-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Claude Sonnet 5.5</title>
+<link>https://www.anthropic.com/claude-sonnet-5-5</link>
+<description>Anthropic released Claude Sonnet 5.5, which it said is faster and costs less than Sonnet 5.
+
+Dates: 2026-09-28
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/claude-sonnet-5-5</description>
+<pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-09-28-claude-sonnet-5-5</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google September 2026 spam update</title>
+<link>https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu</link>
+<description>Google released the September 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 14 days.
+
+Dates: 2026-09-24 to 2026-10-08
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu</description>
+<pubDate>Thu, 24 Sep 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-09-24-google-september-2026-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Claude Opus 5.5</title>
+<link>https://www.anthropic.com/claude-opus-5-5</link>
+<description>Anthropic released Claude Opus 5.5, the first Claude 5.5 model.
+
+Dates: 2026-09-22
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/claude-opus-5-5</description>
+<pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-09-22-claude-opus-5-5</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Claude Fable 5.1</title>
+<link>https://www.anthropic.com/claude-fable-and-mythos-5-1</link>
+<description>Anthropic released Claude Fable 5.1 for general use and Claude Mythos 5.1 for its access programs.
+
+Dates: 2026-09-01
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/claude-fable-and-mythos-5-1</description>
+<pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-09-01-claude-fable-5-1</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>ChatGPT ads expand to Europe</title>
+<link>https://openai.com/index/chatgpt-ads-expands-across-europe/</link>
+<description>OpenAI expanded ChatGPT ads to 31 European countries for Free and Go users.
+
+Dates: 2026-08-25
+Category: ads
+Products: chatgpt
+Regions: EU
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/chatgpt-ads-expands-across-europe/</description>
+<pubDate>Tue, 25 Aug 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-08-25-chatgpt-ads-expand-to-europe</guid>
+<category>OpenAI</category>
+<category>ads</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Google August 2026 spam update</title>
+<link>https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE</link>
+<description>Google released the August 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 3 days.
+
+Dates: 2026-08-18 to 2026-08-21
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE</description>
+<pubDate>Tue, 18 Aug 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-08-18-google-august-2026-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>GPT-5.6 Luna becomes the default for Free and Go</title>
+<link>https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</link>
+<description>OpenAI said GPT-5.6 Luna would become the default model for Free and Go users and updated GPT-5.6 Sol for paid plans.
+
+Dates: 2026-08-06
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/</description>
+<pubDate>Thu, 06 Aug 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-08-06-gpt-5-6-luna-becomes-the-default-for-free-and-go</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Perplexity Check Sources and sources panel</title>
+<link>https://www.perplexity.ai/changelog/role-based-access-controls-api-credentials-and-brain-for-max</link>
+<description>Perplexity added Check Sources, which checks an answer's claims against the cited pages, and a side panel that lists an answer's sources.
+
+Dates: 2026-07-27
+Category: search-feature
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/changelog/role-based-access-controls-api-credentials-and-brain-for-max</description>
+<pubDate>Mon, 27 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-27-perplexity-check-sources-and-sources-panel</guid>
+<category>Perplexity</category>
+<category>search-feature</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>Claude Opus 5</title>
+<link>https://www.anthropic.com/news/claude-opus-5</link>
+<description>Anthropic released Claude Opus 5 and made it the default model on Claude Max.
+
+Dates: 2026-07-24
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-opus-5</description>
+<pubDate>Fri, 24 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-24-claude-opus-5</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Gemini 3.5 Flash-Lite rolls out in Google Search</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</link>
+<description>Google released Gemini 3.5 Flash-Lite and said it was rolling out in Google Search, and made Gemini 3.6 Flash available to everyone in the Gemini app.
+
+Dates: 2026-07-21
+Category: model-release
+Products: google-search, gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/</description>
+<pubDate>Tue, 21 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-21-gemini-3-5-flash-lite-rolls-out-in-google-search</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-search</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>GPT-5.6 released in three tiers</title>
+<link>https://openai.com/index/gpt-5-6/</link>
+<description>OpenAI released GPT-5.6 in three tiers, Sol, Terra and Luna, across ChatGPT and its other products.
+
+Dates: 2026-07-09
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-5-6/</description>
+<pubDate>Thu, 09 Jul 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-07-09-gpt-5-6-released-in-three-tiers</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Claude Sonnet 5 becomes the default model</title>
+<link>https://www.anthropic.com/news/claude-sonnet-5</link>
+<description>Anthropic released Claude Sonnet 5 and made it the default model for Free and Pro plans.
+
+Dates: 2026-06-30
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-sonnet-5</description>
+<pubDate>Tue, 30 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-30-claude-sonnet-5-becomes-the-default-model</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google June 2026 spam update</title>
+<link>https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ</link>
+<description>Google released the June 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.
+
+Dates: 2026-06-24 to 2026-06-26
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ</description>
+<pubDate>Wed, 24 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-24-google-june-2026-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Claude Fable 5 and Mythos 5 suspended</title>
+<link>https://www.anthropic.com/news/fable-mythos-access</link>
+<description>Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.
+
+Dates: 2026-06-12 to 2026-07-01
+Category: outage
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/fable-mythos-access</description>
+<pubDate>Fri, 12 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-12-claude-fable-5-and-mythos-5-suspended</guid>
+<category>Anthropic</category>
+<category>outage</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Claude Fable 5 released</title>
+<link>https://www.anthropic.com/news/claude-fable-5-mythos-5</link>
+<description>Anthropic released Claude Fable 5 for general use and limited Claude Mythos 5 to approved partners.
+
+Dates: 2026-06-09
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-fable-5-mythos-5</description>
+<pubDate>Tue, 09 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-09-claude-fable-5-released</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Search Console control to opt out of generative AI features</title>
+<link>https://blog.google/products-and-platforms/products/search/new-controls-website-owners/</link>
+<description>Google began testing a Search Console setting that lets site owners keep their content out of AI Overviews and AI Mode, and added generative AI performance reports to Search Console.
+
+Dates: 2026-06-03
+Category: publisher-controls
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/new-controls-website-owners/</description>
+<pubDate>Wed, 03 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-03-search-console-control-to-opt-out-of-generative-ai-features</guid>
+<category>Google</category>
+<category>publisher-controls</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Perplexity Search as Code</title>
+<link>https://research.perplexity.ai/articles/rethinking-search-as-code-generation</link>
+<description>Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.
+
+Dates: 2026-06-01
+Category: retrieval-change
+Products: perplexity, perplexity-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://research.perplexity.ai/articles/rethinking-search-as-code-generation</description>
+<pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-01-perplexity-search-as-code</guid>
+<category>Perplexity</category>
+<category>retrieval-change</category>
+<category>perplexity</category>
+<category>perplexity-api</category>
+</item>
+<item>
+<title>Claude Opus 4.8</title>
+<link>https://www.anthropic.com/news/claude-opus-4-8</link>
+<description>Anthropic released Claude Opus 4.8 at the same price as Opus 4.7.
+
+Dates: 2026-05-28
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-opus-4-8</description>
+<pubDate>Thu, 28 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-28-claude-opus-4-8</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Preferred Sources come to AI Overviews and AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/original-high-quality-content-search/</link>
+<description>Google began marking links from a person's preferred sources inside AI Overviews and AI Mode and added a Highly Cited label to more article links in search results.
+
+Dates: 2026-05-27
+Category: search-feature
+Products: google-ai-overviews, google-ai-mode, google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/original-high-quality-content-search/</description>
+<pubDate>Wed, 27 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-27-preferred-sources-come-to-ai-overviews-and-ai-mode</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google May 2026 core update</title>
+<link>https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE</link>
+<description>Google released the May 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.
+
+Dates: 2026-05-21 to 2026-06-02
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE</description>
+<pubDate>Thu, 21 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-21-google-may-2026-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Gemini 3.5 Flash becomes the default model in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/search-io-2026/</link>
+<description>At Google I/O 2026, Google made Gemini 3.5 Flash the default model in AI Mode for everyone, redesigned the Search box and added follow-up conversations from AI Overviews.
+
+Dates: 2026-05-19
+Category: model-release
+Products: google-ai-mode, google-ai-overviews, gemini-app
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/search-io-2026/</description>
+<pubDate>Tue, 19 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-19-gemini-3-5-flash-becomes-the-default-model-in-ai-mode</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-ai-mode</category>
+<category>google-ai-overviews</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>More links and link previews in AI Mode and AI Overviews</title>
+<link>https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search/</link>
+<description>Google began adding more inline links, desktop link previews, suggested next articles and labels for news subscriptions to AI Mode and AI Overviews.
+
+Dates: 2026-05-06
+Category: search-feature
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search/</description>
+<pubDate>Wed, 06 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-06-more-links-and-link-previews-in-ai-mode-and-ai-overviews</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>GPT-5.5 Instant becomes the default ChatGPT model</title>
+<link>https://openai.com/index/gpt-5-5-instant/</link>
+<description>OpenAI made GPT-5.5 Instant the default model for all ChatGPT users, replacing GPT-5.3 Instant.
+
+Dates: 2026-05-05
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/gpt-5-5-instant/</description>
+<pubDate>Tue, 05 May 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-05-05-gpt-5-5-instant-becomes-the-default-chatgpt-model</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>GPT-5.5 released</title>
+<link>https://openai.com/index/introducing-gpt-5-5/</link>
+<description>OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.
+
+Dates: 2026-04-23
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-gpt-5-5/</description>
+<pubDate>Thu, 23 Apr 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-04-23-gpt-5-5-released</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Claude Opus 4.7</title>
+<link>https://www.anthropic.com/news/claude-opus-4-7</link>
+<description>Anthropic released Claude Opus 4.7 across Claude products and the API.
+
+Dates: 2026-04-16
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-opus-4-7</description>
+<pubDate>Thu, 16 Apr 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-04-16-claude-opus-4-7</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google March 2026 core update</title>
+<link>https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y</link>
+<description>Google released the March 2026 core update, a broad change to its core ranking systems. The rollout took about 12 days.
+
+Dates: 2026-03-27 to 2026-04-08
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y</description>
+<pubDate>Fri, 27 Mar 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-03-27-google-march-2026-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google March 2026 spam update</title>
+<link>https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD</link>
+<description>Google released the March 2026 spam update, which improves how its systems detect and demote spam.
+
+Dates: 2026-03-24 to 2026-03-25
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD</description>
+<pubDate>Tue, 24 Mar 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-03-24-google-march-2026-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>GPT-5.3 Instant becomes the default ChatGPT model</title>
+<link>https://openai.com/index/gpt-5-3-instant/</link>
+<description>OpenAI made GPT-5.3 Instant the default ChatGPT model and said it gives better answers when it searches the web.
+
+Dates: 2026-03-03
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/gpt-5-3-instant/</description>
+<pubDate>Tue, 03 Mar 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-03-03-gpt-5-3-instant-becomes-the-default-chatgpt-model</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Gemini 3.1 Pro released</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/</link>
+<description>Google released Gemini 3.1 Pro for complex reasoning in the Gemini app and its developer platforms.
+
+Dates: 2026-02-19
+Category: model-release
+Products: gemini-app, gemini-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/</description>
+<pubDate>Thu, 19 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-19-gemini-3-1-pro-released</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+<category>gemini-api</category>
+</item>
+<item>
+<title>Claude Sonnet 4.6 becomes the default model</title>
+<link>https://www.anthropic.com/news/claude-sonnet-4-6</link>
+<description>Anthropic released Claude Sonnet 4.6 and made it the default model for Free and Pro plans.
+
+Dates: 2026-02-17
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-sonnet-4-6</description>
+<pubDate>Tue, 17 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-17-claude-sonnet-4-6-becomes-the-default-model</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Claude API web search filters results before reading them</title>
+<link>https://platform.claude.com/docs/en/release-notes/overview</link>
+<description>Anthropic updated the web search and web fetch tools in its API so Claude can run code that filters search results before they are added to its answer context.
+
+Dates: 2026-02-17
+Category: retrieval-change
+Products: claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://platform.claude.com/docs/en/release-notes/overview</description>
+<pubDate>Tue, 17 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-17-claude-api-web-search-filters-results-before-reading-them</guid>
+<category>Anthropic</category>
+<category>retrieval-change</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Ads test begins in ChatGPT</title>
+<link>https://openai.com/index/our-approach-to-advertising-and-expanding-access/</link>
+<description>OpenAI began testing ads in ChatGPT for signed-in adults on the Free and Go plans in the US, labeled as sponsored and shown apart from answers.
+
+Dates: 2026-02-09
+Category: ads
+Products: chatgpt
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/our-approach-to-advertising-and-expanding-access/</description>
+<pubDate>Mon, 09 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-09-ads-test-begins-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>ads</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Google February 2026 Discover update</title>
+<link>https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</link>
+<description>Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.
+
+Dates: 2026-02-05 to 2026-02-27
+Category: ranking-update
+Products: google-discover
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</description>
+<pubDate>Thu, 05 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-05-google-february-2026-discover-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-discover</category>
+</item>
+<item>
+<title>Claude Opus 4.6</title>
+<link>https://www.anthropic.com/news/claude-opus-4-6</link>
+<description>Anthropic released Claude Opus 4.6 in Claude apps and the API.
+
+Dates: 2026-02-05
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-opus-4-6</description>
+<pubDate>Thu, 05 Feb 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-02-05-claude-opus-4-6</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Gemini 3 becomes the default model for AI Overviews</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/</link>
+<description>Google began rolling out Gemini 3 as the default model for AI Overviews globally and let mobile users ask follow-up questions that continue in AI Mode.
+
+Dates: 2026-01-27
+Category: model-release
+Products: google-ai-overviews, google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/</description>
+<pubDate>Tue, 27 Jan 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-01-27-gemini-3-becomes-the-default-model-for-ai-overviews</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Gemini 3 Flash becomes the default model in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
+<description>Google made Gemini 3 Flash the default model in AI Mode worldwide and widened US access to Gemini 3 Pro in AI Mode.
+
+Dates: 2025-12-17
+Category: model-release
+Products: google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</description>
+<pubDate>Wed, 17 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-model-in-ai-mode</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Gemini 3 Flash becomes the default in the Gemini app</title>
+<link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
+<description>Google made Gemini 3 Flash the default model in the Gemini app, replacing Gemini 2.5 Flash.
+
+Dates: 2025-12-17
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</description>
+<pubDate>Wed, 17 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>Perplexity answers link straight to websites</title>
+<link>https://www.perplexity.ai/changelog/what-we-shipped---december-12th</link>
+<description>Perplexity added actionable answers that send people directly to a website from answers about tools, apps or companies, in the US.
+
+Dates: 2025-12-11
+Category: search-feature
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/changelog/what-we-shipped---december-12th</description>
+<pubDate>Thu, 11 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-11-perplexity-answers-link-straight-to-websites</guid>
+<category>Perplexity</category>
+<category>search-feature</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>GPT-5.2 in ChatGPT</title>
+<link>https://openai.com/index/introducing-gpt-5-2/</link>
+<description>OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.
+
+Dates: 2025-12-11
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-gpt-5-2/</description>
+<pubDate>Thu, 11 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-11-gpt-5-2-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Google December 2025 core update</title>
+<link>https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv</link>
+<description>Google released the December 2025 core update, a broad change to its core ranking systems. The rollout took about 18 days.
+
+Dates: 2025-12-11 to 2025-12-29
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv</description>
+<pubDate>Thu, 11 Dec 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-11-google-december-2025-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Free shopping in Perplexity with PayPal checkout</title>
+<link>https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</link>
+<description>Perplexity launched free shopping for US users with product cards, personalized results and checkout through PayPal.
+
+Dates: 2025-11-25
+Category: search-feature
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first</description>
+<pubDate>Tue, 25 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-25-free-shopping-in-perplexity-with-paypal-checkout</guid>
+<category>Perplexity</category>
+<category>search-feature</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>Claude Opus 4.5</title>
+<link>https://www.anthropic.com/news/claude-opus-4-5</link>
+<description>Anthropic released Claude Opus 4.5, its most capable model at the time, in Claude apps and the API.
+
+Dates: 2025-11-24
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-opus-4-5</description>
+<pubDate>Mon, 24 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-24-claude-opus-4-5</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Gemini 3 Pro released</title>
+<link>https://blog.google/products/gemini/gemini-3/</link>
+<description>Google released Gemini 3 Pro across the Gemini app, Search and its developer platforms.
+
+Dates: 2025-11-18
+Category: model-release
+Products: gemini-app, gemini-api
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/gemini/gemini-3/</description>
+<pubDate>Tue, 18 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-18-gemini-3-pro-released</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+<category>gemini-api</category>
+</item>
+<item>
+<title>Gemini 3 Pro in AI Mode</title>
+<link>https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/</link>
+<description>Google added Gemini 3 Pro to AI Mode on the model's launch day, starting with Google AI Pro and Ultra subscribers in the US, with generated layouts in some answers.
+
+Dates: 2025-11-18
+Category: model-release
+Products: google-ai-mode
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/</description>
+<pubDate>Tue, 18 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-18-gemini-3-pro-in-ai-mode</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>GPT-5.1 in ChatGPT</title>
+<link>https://openai.com/index/gpt-5-1/</link>
+<description>OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking in ChatGPT, starting with paid users.
+
+Dates: 2025-11-12
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-5-1/</description>
+<pubDate>Wed, 12 Nov 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-11-12-gpt-5-1-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>ChatGPT Atlas browser</title>
+<link>https://openai.com/index/introducing-chatgpt-atlas/</link>
+<description>OpenAI released ChatGPT Atlas, a web browser with ChatGPT built in, for macOS.
+
+Dates: 2025-10-21
+Category: search-feature
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-atlas/</description>
+<pubDate>Tue, 21 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-21-chatgpt-atlas-browser</guid>
+<category>OpenAI</category>
+<category>search-feature</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>AI Mode adds more than 35 languages and 40 countries</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/</link>
+<description>Google brought AI Mode to more than 35 new languages and over 40 new countries and territories, for a total above 200.
+
+Dates: 2025-10-07
+Category: availability-expansion
+Products: google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/</description>
+<pubDate>Tue, 07 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-07-ai-mode-adds-more-than-35-languages-and-40-countries</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Serving issue in Google Search</title>
+<link>https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w</link>
+<description>Google reported a problem serving search results that lasted about three days.
+
+Dates: 2025-10-03 to 2025-10-06
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w</description>
+<pubDate>Fri, 03 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-03-serving-issue-in-google-search</guid>
+<category>Google</category>
+<category>outage</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Comet browser free for everyone</title>
+<link>https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide</link>
+<description>Perplexity made its Comet browser a free download for everyone worldwide.
+
+Dates: 2025-10-02
+Category: availability-expansion
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide</description>
+<pubDate>Thu, 02 Oct 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-10-02-comet-browser-free-for-everyone</guid>
+<category>Perplexity</category>
+<category>availability-expansion</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>Instant Checkout in ChatGPT</title>
+<link>https://openai.com/index/buy-it-in-chatgpt/</link>
+<description>OpenAI let US users buy from some merchants inside a ChatGPT conversation and released the Agentic Commerce Protocol.
+
+Dates: 2025-09-29
+Category: search-feature
+Products: chatgpt
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/buy-it-in-chatgpt/</description>
+<pubDate>Mon, 29 Sep 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-09-29-instant-checkout-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>search-feature</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Claude Sonnet 4.5</title>
+<link>https://www.anthropic.com/news/claude-sonnet-4-5</link>
+<description>Anthropic released Claude Sonnet 4.5 in Claude apps and the API.
+
+Dates: 2025-09-29
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-sonnet-4-5</description>
+<pubDate>Mon, 29 Sep 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-09-29-claude-sonnet-4-5</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Perplexity Search API</title>
+<link>https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api</link>
+<description>Perplexity opened its search index to developers through a Search API that returns ranked web results.
+
+Dates: 2025-09-25
+Category: retrieval-change
+Products: perplexity-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api</description>
+<pubDate>Thu, 25 Sep 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-09-25-perplexity-search-api</guid>
+<category>Perplexity</category>
+<category>retrieval-change</category>
+<category>perplexity-api</category>
+</item>
+<item>
+<title>Google August 2025 spam update</title>
+<link>https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt</link>
+<description>Google released the August 2025 spam update, which improves how its systems detect and demote spam. The rollout took about 27 days.
+
+Dates: 2025-08-26 to 2025-09-22
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt</description>
+<pubDate>Tue, 26 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-26-google-august-2025-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Report: ChatGPT uses Google results for some answers</title>
+<link>https://www.theinformation.com/articles/openai-challenging-google-using-search-data</link>
+<description>The Information reported that OpenAI had been using Google search results, obtained through the scraping service SerpApi, to answer some ChatGPT questions about current events such as news and sports. OpenAI did not announce this.
+
+Dates: 2025-08-22
+Category: retrieval-change
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: observed
+Source: https://www.theinformation.com/articles/openai-challenging-google-using-search-data</description>
+<pubDate>Fri, 22 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-22-report-chatgpt-uses-google-results-for-some-answers</guid>
+<category>OpenAI</category>
+<category>retrieval-change</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>AI Mode expands to more than 180 countries in English</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/</link>
+<description>Google opened AI Mode in English in more than 180 new countries and territories.
+
+Dates: 2025-08-21
+Category: availability-expansion
+Products: google-ai-mode
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-agentic-personalized/</description>
+<pubDate>Thu, 21 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-21-ai-mode-expands-to-more-than-180-countries-in-english</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Bing Search APIs retired</title>
+<link>https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement</link>
+<description>Microsoft retired the Bing Search APIs, which many third-party tools and AI products had used to retrieve web results.
+
+Dates: 2025-08-11
+Category: retrieval-change
+Products: bing
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement</description>
+<pubDate>Mon, 11 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-11-bing-search-apis-retired</guid>
+<category>Microsoft</category>
+<category>retrieval-change</category>
+<category>bing</category>
+</item>
+<item>
+<title>GPT-5 in Copilot</title>
+<link>https://news.microsoft.com/source/features/ai/openai-gpt-5/</link>
+<description>Microsoft made OpenAI's GPT-5 available free in Copilot with a Smart mode that picks the model for each request.
+
+Dates: 2025-08-07
+Category: model-release
+Products: copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://news.microsoft.com/source/features/ai/openai-gpt-5/</description>
+<pubDate>Thu, 07 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-07-gpt-5-in-copilot</guid>
+<category>Microsoft</category>
+<category>model-release</category>
+<category>copilot</category>
+</item>
+<item>
+<title>GPT-5 becomes the default ChatGPT model</title>
+<link>https://openai.com/index/introducing-gpt-5/</link>
+<description>OpenAI made GPT-5 the default model in ChatGPT for all users. GPT-5 chooses between a quick answer and longer reasoning.
+
+Dates: 2025-08-07
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-gpt-5/</description>
+<pubDate>Thu, 07 Aug 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-08-07-gpt-5-becomes-the-default-chatgpt-model</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>AI Mode launches in the UK</title>
+<link>https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/</link>
+<description>Google began rolling out AI Mode in the UK as a tab on the search results page and in the Google app.
+
+Dates: 2025-07-28
+Category: availability-expansion
+Products: google-ai-mode
+Regions: UK
+Impact: medium
+Evidence: announced
+Source: https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/</description>
+<pubDate>Mon, 28 Jul 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-07-28-ai-mode-launches-in-the-uk</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Google June 2025 core update</title>
+<link>https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT</link>
+<description>Google released the June 2025 core update, a broad change to its core ranking systems. The rollout took about 17 days.
+
+Dates: 2025-06-30 to 2025-07-17
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT</description>
+<pubDate>Mon, 30 Jun 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-06-30-google-june-2025-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>ChatGPT search quality upgrade</title>
+<link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+<description>OpenAI upgraded ChatGPT search and said answers would be more complete and more current, with better handling of longer conversations.
+
+Dates: 2025-06-13
+Category: retrieval-change
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes</description>
+<pubDate>Fri, 13 Jun 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-06-13-chatgpt-search-quality-upgrade</guid>
+<category>OpenAI</category>
+<category>retrieval-change</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Claude 4 models</title>
+<link>https://www.anthropic.com/news/claude-4</link>
+<description>Anthropic released Claude Opus 4 and Claude Sonnet 4, which can use tools such as web search while they reason.
+
+Dates: 2025-05-22
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-4</description>
+<pubDate>Thu, 22 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-22-claude-4-models</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Ads in AI Overviews on desktop and ads tests in AI Mode</title>
+<link>https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/</link>
+<description>Google expanded Search and Shopping ads inside AI Overviews to desktop in the US and began testing ads in AI Mode.
+
+Dates: 2025-05-21
+Category: ads
+Products: google-ai-overviews, google-ai-mode
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/</description>
+<pubDate>Wed, 21 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-21-ads-in-ai-overviews-on-desktop-and-ads-tests-in-ai-mode</guid>
+<category>Google</category>
+<category>ads</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>AI Overviews expand to more than 200 countries and 40 languages</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/</link>
+<description>Google expanded AI Overviews to more than 200 countries and territories and more than 40 languages, adding Arabic, Chinese, Malay and Urdu.
+
+Dates: 2025-05-20
+Category: availability-expansion
+Products: google-ai-overviews
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-overview-expansion-may-2025-update/</description>
+<pubDate>Tue, 20 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-20-ai-overviews-expand-to-more-than-200-countries-and-40-langua</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-ai-overviews</category>
+</item>
+<item>
+<title>AI Mode opens to everyone in the US</title>
+<link>https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/</link>
+<description>Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.
+
+Dates: 2025-05-20
+Category: search-feature
+Products: google-ai-mode, google-ai-overviews
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/</description>
+<pubDate>Tue, 20 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-20-ai-mode-opens-to-everyone-in-the-us</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-ai-mode</category>
+<category>google-ai-overviews</category>
+</item>
+<item>
+<title>Web search tool in the Claude API</title>
+<link>https://www.anthropic.com/news/web-search-api</link>
+<description>Anthropic released a web search tool in its API, letting developer apps ground Claude's answers in live web results with citations.
+
+Dates: 2025-05-07
+Category: retrieval-change
+Products: claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/web-search-api</description>
+<pubDate>Wed, 07 May 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-05-07-web-search-tool-in-the-claude-api</guid>
+<category>Anthropic</category>
+<category>retrieval-change</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Gemini 2.5 Flash available to everyone in the Gemini app</title>
+<link>https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/</link>
+<description>Google released Gemini 2.5 Flash in preview for developers and made it available to all Gemini app users.
+
+Dates: 2025-04-17
+Category: model-release
+Products: gemini-app, gemini-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/</description>
+<pubDate>Thu, 17 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-17-gemini-2-5-flash-available-to-everyone-in-the-gemini-app</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+<category>gemini-api</category>
+</item>
+<item>
+<title>OpenAI o3 and o4-mini</title>
+<link>https://openai.com/index/introducing-o3-and-o4-mini/</link>
+<description>OpenAI released o3 and o4-mini, reasoning models that can search the web several times while working on one answer.
+
+Dates: 2025-04-16
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/introducing-o3-and-o4-mini/</description>
+<pubDate>Wed, 16 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-16-openai-o3-and-o4-mini</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Copilot Search in Bing</title>
+<link>https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</link>
+<description>Microsoft began rolling out Copilot Search in Bing, which mixes regular results with generated answers that cite and link their sources.
+
+Dates: 2025-04-04
+Category: search-feature
+Products: bing, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing</description>
+<pubDate>Fri, 04 Apr 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-04-04-copilot-search-in-bing</guid>
+<category>Microsoft</category>
+<category>search-feature</category>
+<category>bing</category>
+<category>copilot</category>
+</item>
+<item>
+<title>Gemini 2.5 Pro released</title>
+<link>https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/</link>
+<description>Google released Gemini 2.5 Pro, its first 2.5 model with built-in reasoning, to paid users and opened it to free Gemini app users days later.
+
+Dates: 2025-03-25
+Category: model-release
+Products: gemini-app, gemini-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/</description>
+<pubDate>Tue, 25 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-25-gemini-2-5-pro-released</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+<category>gemini-api</category>
+</item>
+<item>
+<title>Web search in Claude</title>
+<link>https://www.anthropic.com/news/web-search</link>
+<description>Anthropic added web search to Claude, starting with paid US users. Claude searches the web when a question needs it and cites the pages it used.
+
+Dates: 2025-03-20
+Category: retrieval-change
+Products: claude
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://www.anthropic.com/news/web-search</description>
+<pubDate>Thu, 20 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-20-web-search-in-claude</guid>
+<category>Anthropic</category>
+<category>retrieval-change</category>
+<category>claude</category>
+</item>
+<item>
+<title>Google March 2025 core update</title>
+<link>https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx</link>
+<description>Google released the March 2025 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2025-03-13 to 2025-03-27
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx</description>
+<pubDate>Thu, 13 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-13-google-march-2025-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Web search tool in the OpenAI API</title>
+<link>https://openai.com/index/new-tools-for-building-agents/</link>
+<description>OpenAI released a web search tool in its Responses API, letting developer apps ground answers in live web results with citations.
+
+Dates: 2025-03-11
+Category: retrieval-change
+Products: openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/new-tools-for-building-agents/</description>
+<pubDate>Tue, 11 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-11-web-search-tool-in-the-openai-api</guid>
+<category>OpenAI</category>
+<category>retrieval-change</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>AI Overviews move to Gemini 2.0 and AI Mode testing begins</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-mode-search/</link>
+<description>Google moved US AI Overviews to a Gemini 2.0 model, showed them to signed-out users and teens, and began testing AI Mode in Search Labs.
+
+Dates: 2025-03-05
+Category: model-release
+Products: google-ai-overviews, google-ai-mode
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-mode-search/</description>
+<pubDate>Wed, 05 Mar 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-03-05-ai-overviews-move-to-gemini-2-0-and-ai-mode-testing-begins</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>google-ai-overviews</category>
+<category>google-ai-mode</category>
+</item>
+<item>
+<title>Claude 3.7 Sonnet</title>
+<link>https://www.anthropic.com/news/claude-3-7-sonnet</link>
+<description>Anthropic released Claude 3.7 Sonnet, which can answer at once or reason step by step first.
+
+Dates: 2025-02-24
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-3-7-sonnet</description>
+<pubDate>Mon, 24 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-24-claude-3-7-sonnet</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Perplexity Deep Research</title>
+<link>https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research</link>
+<description>Perplexity launched Deep Research, a free mode that runs many searches, reads the sources and writes a report.
+
+Dates: 2025-02-14
+Category: search-feature
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research</description>
+<pubDate>Fri, 14 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-14-perplexity-deep-research</guid>
+<category>Perplexity</category>
+<category>search-feature</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>New Sonar becomes Perplexity's default model</title>
+<link>https://www.perplexity.ai/hub/blog/meet-new-sonar</link>
+<description>Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.
+
+Dates: 2025-02-11
+Category: model-release
+Products: perplexity
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/meet-new-sonar</description>
+<pubDate>Tue, 11 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-11-new-sonar-becomes-perplexity-s-default-model</guid>
+<category>Perplexity</category>
+<category>model-release</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>ChatGPT search available without an account</title>
+<link>https://openai.com/index/introducing-chatgpt-search/</link>
+<description>OpenAI made ChatGPT search available to everyone in supported regions, with no sign-up required.
+
+Dates: 2025-02-05
+Category: availability-expansion
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-search/</description>
+<pubDate>Wed, 05 Feb 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-02-05-chatgpt-search-available-without-an-account</guid>
+<category>OpenAI</category>
+<category>availability-expansion</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Gemini 2.0 Flash becomes the default in the Gemini app</title>
+<link>https://blog.google/feed/gemini-app-model-update-january-2025/</link>
+<description>Google moved the Gemini app to Gemini 2.0 Flash as its default model on web and mobile.
+
+Dates: 2025-01-30
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/feed/gemini-app-model-update-january-2025/</description>
+<pubDate>Thu, 30 Jan 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-01-30-gemini-2-0-flash-becomes-the-default-in-the-gemini-app</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>Perplexity Sonar API</title>
+<link>https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api</link>
+<description>Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.
+
+Dates: 2025-01-21
+Category: retrieval-change
+Products: perplexity-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api</description>
+<pubDate>Tue, 21 Jan 2025 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-01-21-perplexity-sonar-api</guid>
+<category>Perplexity</category>
+<category>retrieval-change</category>
+<category>perplexity-api</category>
+</item>
+<item>
+<title>Google December 2024 spam update</title>
+<link>https://status.search.google.com/incidents/UUq2WSouY7PhSm8zvtD1</link>
+<description>Google released the December 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.
+
+Dates: 2024-12-19 to 2024-12-26
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/UUq2WSouY7PhSm8zvtD1</description>
+<pubDate>Thu, 19 Dec 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-12-19-google-december-2024-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>ChatGPT search opens to all logged-in users</title>
+<link>https://openai.com/index/introducing-chatgpt-search/</link>
+<description>OpenAI made ChatGPT search available to all logged-in users, including the free plan.
+
+Dates: 2024-12-16
+Category: availability-expansion
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-search/</description>
+<pubDate>Mon, 16 Dec 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-12-16-chatgpt-search-opens-to-all-logged-in-users</guid>
+<category>OpenAI</category>
+<category>availability-expansion</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Google December 2024 core update</title>
+<link>https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA</link>
+<description>Google released the December 2024 core update, a broad change to its core ranking systems. The rollout took about 6 days.
+
+Dates: 2024-12-12 to 2024-12-18
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA</description>
+<pubDate>Thu, 12 Dec 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-12-12-google-december-2024-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Perplexity shopping for Pro users</title>
+<link>https://www.perplexity.ai/hub/blog/shop-like-a-pro</link>
+<description>Perplexity added product cards and one-click checkout to answers for US Pro subscribers.
+
+Dates: 2024-11-18
+Category: search-feature
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/shop-like-a-pro</description>
+<pubDate>Mon, 18 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-18-perplexity-shopping-for-pro-users</guid>
+<category>Perplexity</category>
+<category>search-feature</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>Perplexity begins testing ads</title>
+<link>https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising</link>
+<description>Perplexity began testing sponsored follow-up questions in answers for US users.
+
+Dates: 2024-11-13
+Category: ads
+Products: perplexity
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising</description>
+<pubDate>Wed, 13 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-13-perplexity-begins-testing-ads</guid>
+<category>Perplexity</category>
+<category>ads</category>
+<category>perplexity</category>
+</item>
+<item>
+<title>Google November 2024 core update</title>
+<link>https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3</link>
+<description>Google released the November 2024 core update, a broad change to its core ranking systems. The rollout took about 24 days.
+
+Dates: 2024-11-11 to 2024-12-05
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3</description>
+<pubDate>Mon, 11 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-11-google-november-2024-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>ChatGPT search launches for paid users</title>
+<link>https://openai.com/index/introducing-chatgpt-search/</link>
+<description>OpenAI added web search to ChatGPT for paid plans, with answers that link to the sources used.
+
+Dates: 2024-10-31
+Category: search-feature
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/introducing-chatgpt-search/</description>
+<pubDate>Thu, 31 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-31-chatgpt-search-launches-for-paid-users</guid>
+<category>OpenAI</category>
+<category>search-feature</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>AI Overviews expand to more than 100 countries</title>
+<link>https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/</link>
+<description>Google expanded AI Overviews to more than 100 countries and territories in supported languages, reaching more than 1 billion users a month by Google's count.
+
+Dates: 2024-10-28
+Category: availability-expansion
+Products: google-ai-overviews
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/</description>
+<pubDate>Mon, 28 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-28-ai-overviews-expand-to-more-than-100-countries</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-ai-overviews</category>
+</item>
+<item>
+<title>Upgraded Claude 3.5 Sonnet and computer use</title>
+<link>https://www.anthropic.com/news/3-5-models-and-computer-use</link>
+<description>Anthropic released an upgraded Claude 3.5 Sonnet and a public beta of computer use in the API.
+
+Dates: 2024-10-22
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/3-5-models-and-computer-use</description>
+<pubDate>Tue, 22 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-22-upgraded-claude-3-5-sonnet-and-computer-use</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Bing generative search rolls out in the US</title>
+<link>https://blogs.bing.com/search/October-2024/The-next-step-in-Bing-generative-search</link>
+<description>Microsoft began showing Bing generative search for informational queries to US users and added a Deep search button to trigger it.
+
+Dates: 2024-10-01
+Category: search-feature
+Products: bing
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/October-2024/The-next-step-in-Bing-generative-search</description>
+<pubDate>Tue, 01 Oct 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-10-01-bing-generative-search-rolls-out-in-the-us</guid>
+<category>Microsoft</category>
+<category>search-feature</category>
+<category>bing</category>
+</item>
+<item>
+<title>OpenAI o1-preview reasoning model</title>
+<link>https://openai.com/index/learning-to-reason-with-llms/</link>
+<description>OpenAI released o1-preview and o1-mini, its first models that reason before answering, to paid ChatGPT users.
+
+Dates: 2024-09-12
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/learning-to-reason-with-llms/</description>
+<pubDate>Thu, 12 Sep 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-09-12-openai-o1-preview-reasoning-model</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Ranking issue in Google Search</title>
+<link>https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S</link>
+<description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
+
+Dates: 2024-08-15 to 2024-08-19
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S</description>
+<pubDate>Thu, 15 Aug 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-08-15-ranking-issue-in-google-search</guid>
+<category>Google</category>
+<category>outage</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google August 2024 core update</title>
+<link>https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy</link>
+<description>Google released the August 2024 core update, a broad change to its core ranking systems. The rollout took about 19 days.
+
+Dates: 2024-08-15 to 2024-09-03
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy</description>
+<pubDate>Thu, 15 Aug 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-08-15-google-august-2024-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>AI Overviews expand to six more countries with new link display</title>
+<link>https://blog.google/products/search/new-ways-to-connect-to-the-web-with-ai-overviews/</link>
+<description>Google brought AI Overviews to the UK, India, Japan, Indonesia, Mexico and Brazil and added a right-hand link display on desktop in all launched countries.
+
+Dates: 2024-08-15
+Category: availability-expansion
+Products: google-ai-overviews
+Regions: UK, IN, JP, ID, MX, BR
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/search/new-ways-to-connect-to-the-web-with-ai-overviews/</description>
+<pubDate>Thu, 15 Aug 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-08-15-ai-overviews-expand-to-six-more-countries-with-new-link-disp</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-ai-overviews</category>
+</item>
+<item>
+<title>SearchGPT prototype</title>
+<link>https://openai.com/index/searchgpt-prototype/</link>
+<description>OpenAI opened a waitlist for SearchGPT, a prototype search product with cited answers, and described the OAI-SearchBot crawler.
+
+Dates: 2024-07-25
+Category: search-feature
+Products: chatgpt
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/searchgpt-prototype/</description>
+<pubDate>Thu, 25 Jul 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-07-25-searchgpt-prototype</guid>
+<category>OpenAI</category>
+<category>search-feature</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Bing generative search preview</title>
+<link>https://blogs.bing.com/search/July-2024/generativesearch</link>
+<description>Microsoft began showing AI-generated search result layouts to a small share of Bing queries.
+
+Dates: 2024-07-24
+Category: search-feature
+Products: bing
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.bing.com/search/July-2024/generativesearch</description>
+<pubDate>Wed, 24 Jul 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-07-24-bing-generative-search-preview</guid>
+<category>Microsoft</category>
+<category>search-feature</category>
+<category>bing</category>
+</item>
+<item>
+<title>GPT-4o mini replaces GPT-3.5 in ChatGPT</title>
+<link>https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/</link>
+<description>OpenAI released GPT-4o mini and made it the model for free users in place of GPT-3.5.
+
+Dates: 2024-07-18
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/</description>
+<pubDate>Thu, 18 Jul 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-07-18-gpt-4o-mini-replaces-gpt-3-5-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Google June 2024 spam update</title>
+<link>https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD</link>
+<description>Google released the June 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 7 days.
+
+Dates: 2024-06-20 to 2024-06-27
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD</description>
+<pubDate>Thu, 20 Jun 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-06-20-google-june-2024-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Claude 3.5 Sonnet</title>
+<link>https://www.anthropic.com/news/claude-3-5-sonnet</link>
+<description>Anthropic released Claude 3.5 Sonnet and made it the default model on claude.ai, including the free plan.
+
+Dates: 2024-06-20
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-3-5-sonnet</description>
+<pubDate>Thu, 20 Jun 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-06-20-claude-3-5-sonnet</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google narrows when AI Overviews appear</title>
+<link>https://blog.google/products/search/ai-overviews-update-may-2024/</link>
+<description>After widely shared errors, Google said it had limited AI Overviews for nonsensical queries, satire and humor content and some health queries, and reduced its use of user-generated content in answers.
+
+Dates: 2024-05-30
+Category: search-feature
+Products: google-ai-overviews
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/search/ai-overviews-update-may-2024/</description>
+<pubDate>Thu, 30 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-30-google-narrows-when-ai-overviews-appear</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-ai-overviews</category>
+</item>
+<item>
+<title>AI Overviews launch for everyone in the US</title>
+<link>https://blog.google/products/search/generative-ai-google-search-may-2024/</link>
+<description>Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.
+
+Dates: 2024-05-14
+Category: search-feature
+Products: google-ai-overviews
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/search/generative-ai-google-search-may-2024/</description>
+<pubDate>Tue, 14 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-14-ai-overviews-launch-for-everyone-in-the-us</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-ai-overviews</category>
+</item>
+<item>
+<title>GPT-4o released, with browsing for free users</title>
+<link>https://openai.com/index/hello-gpt-4o/</link>
+<description>OpenAI released GPT-4o and gave free ChatGPT users access to it, including answers that browse the web.
+
+Dates: 2024-05-13
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/hello-gpt-4o/</description>
+<pubDate>Mon, 13 May 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-05-13-gpt-4o-released-with-browsing-for-free-users</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Google March 2024 spam update</title>
+<link>https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE</link>
+<description>Google released the March 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 15 days.
+
+Dates: 2024-03-05 to 2024-03-20
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE</description>
+<pubDate>Tue, 05 Mar 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-03-05-google-march-2024-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google March 2024 core update</title>
+<link>https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</link>
+<description>Google released the March 2024 core update, a broad change to its core ranking systems. The rollout took about 45 days.
+
+Dates: 2024-03-05 to 2024-04-19
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</description>
+<pubDate>Tue, 05 Mar 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-03-05-google-march-2024-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Claude 3 model family</title>
+<link>https://www.anthropic.com/news/claude-3-family</link>
+<description>Anthropic released the Claude 3 models (Haiku, Sonnet and Opus), with Sonnet powering the free claude.ai experience.
+
+Dates: 2024-03-04
+Category: model-release
+Products: claude, claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-3-family</description>
+<pubDate>Mon, 04 Mar 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-03-04-claude-3-model-family</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Bard renamed Gemini and Gemini Advanced launched</title>
+<link>https://blog.google/products/gemini/bard-gemini-advanced-app/</link>
+<description>Google renamed Bard to Gemini, released Gemini mobile apps and added Gemini Advanced, a paid tier on the Ultra 1.0 model.
+
+Dates: 2024-02-08
+Category: model-release
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/gemini/bard-gemini-advanced-app/</description>
+<pubDate>Thu, 08 Feb 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-02-08-bard-renamed-gemini-and-gemini-advanced-launched</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>Indexing issue in Google Search</title>
+<link>https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm</link>
+<description>Google reported a problem indexing new content in Google Search that lasted about a week.
+
+Dates: 2024-01-31 to 2024-02-08
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm</description>
+<pubDate>Wed, 31 Jan 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-01-31-indexing-issue-in-google-search</guid>
+<category>Google</category>
+<category>outage</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Gemini 1.0 models and Bard with Gemini Pro</title>
+<link>https://blog.google/technology/ai/google-gemini-ai/</link>
+<description>Google introduced the Gemini 1.0 model family and moved Bard to Gemini Pro in English in more than 170 countries and territories.
+
+Dates: 2023-12-06
+Category: model-release
+Products: gemini-app, gemini-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/technology/ai/google-gemini-ai/</description>
+<pubDate>Wed, 06 Dec 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-12-06-gemini-1-0-models-and-bard-with-gemini-pro</guid>
+<category>Google</category>
+<category>model-release</category>
+<category>gemini-app</category>
+<category>gemini-api</category>
+</item>
+<item>
+<title>Bing Chat renamed Copilot</title>
+<link>https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/</link>
+<description>Microsoft renamed Bing Chat and Bing Chat Enterprise to Copilot, with its own site at copilot.microsoft.com.
+
+Dates: 2023-11-15
+Category: measurement
+Products: copilot, bing
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/</description>
+<pubDate>Wed, 15 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-15-bing-chat-renamed-copilot</guid>
+<category>Microsoft</category>
+<category>measurement</category>
+<category>copilot</category>
+<category>bing</category>
+</item>
+<item>
+<title>SGE opt-in test expands to more than 120 countries</title>
+<link>https://blog.google/products/search/google-search-generative-ai-international-expansion/</link>
+<description>Google expanded the Search Generative Experience test in Search Labs to more than 120 countries and territories and added four languages.
+
+Dates: 2023-11-08
+Category: availability-expansion
+Products: google-sge
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/search/google-search-generative-ai-international-expansion/</description>
+<pubDate>Wed, 08 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-08-sge-opt-in-test-expands-to-more-than-120-countries</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>google-sge</category>
+</item>
+<item>
+<title>Google November 2023 reviews update</title>
+<link>https://status.search.google.com/incidents/VqRTcmyQCwfpuYeaVNfn</link>
+<description>Google released the November 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 29 days.
+
+Dates: 2023-11-08 to 2023-12-07
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/VqRTcmyQCwfpuYeaVNfn</description>
+<pubDate>Wed, 08 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-08-google-november-2023-reviews-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>GPT-4 Turbo with newer knowledge in ChatGPT</title>
+<link>https://openai.com/index/new-models-and-developer-products-announced-at-devday/</link>
+<description>OpenAI announced GPT-4 Turbo with knowledge through April 2023 and combined browsing, image generation and analysis into one GPT-4 model in ChatGPT.
+
+Dates: 2023-11-06
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/new-models-and-developer-products-announced-at-devday/</description>
+<pubDate>Mon, 06 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-06-gpt-4-turbo-with-newer-knowledge-in-chatgpt</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Google November 2023 core update</title>
+<link>https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk</link>
+<description>Google released the November 2023 core update, a broad change to its core ranking systems. The rollout took about 26 days.
+
+Dates: 2023-11-02 to 2023-11-28
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk</description>
+<pubDate>Thu, 02 Nov 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-11-02-google-november-2023-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Ranking issue in Google Search</title>
+<link>https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj</link>
+<description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
+
+Dates: 2023-10-05 to 2023-10-31
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj</description>
+<pubDate>Thu, 05 Oct 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-10-05-ranking-issue-in-google-search</guid>
+<category>Google</category>
+<category>outage</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google October 2023 core update</title>
+<link>https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk</link>
+<description>Google released the October 2023 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2023-10-05 to 2023-10-19
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk</description>
+<pubDate>Thu, 05 Oct 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-10-05-google-october-2023-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google October 2023 spam update</title>
+<link>https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL</link>
+<description>Google released the October 2023 spam update, which improves how its systems detect and demote spam. The rollout took about 16 days.
+
+Dates: 2023-10-04 to 2023-10-20
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL</description>
+<pubDate>Wed, 04 Oct 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-10-04-google-october-2023-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google September 2023 helpful content update</title>
+<link>https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p</link>
+<description>Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 13 days.
+
+Dates: 2023-09-14 to 2023-09-27
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p</description>
+<pubDate>Thu, 14 Sep 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-09-14-google-september-2023-helpful-content-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google August 2023 core update</title>
+<link>https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX</link>
+<description>Google released the August 2023 core update, a broad change to its core ranking systems. The rollout took about 16 days.
+
+Dates: 2023-08-22 to 2023-09-07
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX</description>
+<pubDate>Tue, 22 Aug 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-08-22-google-august-2023-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Claude 2 and the claude.ai public beta</title>
+<link>https://www.anthropic.com/news/claude-2</link>
+<description>Anthropic released Claude 2 and opened claude.ai to the public in the US and UK.
+
+Dates: 2023-07-11
+Category: model-release
+Products: claude, claude-api
+Regions: US, UK
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/claude-2</description>
+<pubDate>Tue, 11 Jul 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-07-11-claude-2-and-the-claude-ai-public-beta</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google News indexing issue</title>
+<link>https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</link>
+<description>Google reported a problem indexing content for Google News that lasted more than three weeks.
+
+Dates: 2023-06-21 to 2023-07-15
+Category: outage
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</description>
+<pubDate>Wed, 21 Jun 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-06-21-google-news-indexing-issue</guid>
+<category>Google</category>
+<category>outage</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Bing becomes the default search engine in ChatGPT</title>
+<link>https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/</link>
+<description>Microsoft announced that Bing would power web browsing in ChatGPT for paid users, with free users to follow.
+
+Dates: 2023-05-23
+Category: retrieval-change
+Products: bing, chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/05/23/microsoft-build-brings-ai-tools-to-the-forefront-for-developers/</description>
+<pubDate>Tue, 23 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-23-bing-becomes-the-default-search-engine-in-chatgpt</guid>
+<category>Microsoft</category>
+<category>retrieval-change</category>
+<category>bing</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Search Generative Experience (SGE) announced in Search Labs</title>
+<link>https://blog.google/products/search/generative-ai-search/</link>
+<description>Google announced the Search Generative Experience, AI answers at the top of search results, as an opt-in test in Search Labs for US English users. Access through the waitlist began in late May 2023.
+
+Dates: 2023-05-10
+Category: search-feature
+Products: google-sge
+Regions: US
+Impact: medium
+Evidence: announced
+Source: https://blog.google/products/search/generative-ai-search/</description>
+<pubDate>Wed, 10 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-10-search-generative-experience-sge-announced-in-search-labs</guid>
+<category>Google</category>
+<category>search-feature</category>
+<category>google-sge</category>
+</item>
+<item>
+<title>Bing Chat opens to everyone</title>
+<link>https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/</link>
+<description>Microsoft removed the waitlist for Bing Chat and opened it to anyone signed in with a Microsoft account.
+
+Dates: 2023-05-04
+Category: availability-expansion
+Products: bing, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/</description>
+<pubDate>Thu, 04 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-04-bing-chat-opens-to-everyone</guid>
+<category>Microsoft</category>
+<category>availability-expansion</category>
+<category>bing</category>
+<category>copilot</category>
+</item>
+<item>
+<title>Google April 2023 reviews update</title>
+<link>https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR</link>
+<description>Google released the April 2023 reviews update, which rewards in-depth reviews over thin review content. The rollout took about 13 days.
+
+Dates: 2023-04-12 to 2023-04-25
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR</description>
+<pubDate>Wed, 12 Apr 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-04-12-google-april-2023-reviews-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>ChatGPT plugins and web browsing alpha</title>
+<link>https://openai.com/index/chatgpt-plugins/</link>
+<description>OpenAI added plugins to ChatGPT, including a browsing plugin that searched the web through the Bing API, for a small group of users.
+
+Dates: 2023-03-23
+Category: retrieval-change
+Products: chatgpt
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/chatgpt-plugins/</description>
+<pubDate>Thu, 23 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-23-chatgpt-plugins-and-web-browsing-alpha</guid>
+<category>OpenAI</category>
+<category>retrieval-change</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Bard opens to the public in the US and UK</title>
+<link>https://blog.google/technology/ai/try-bard/</link>
+<description>Google opened Bard, its chat assistant, to adults in the US and UK through a waitlist.
+
+Dates: 2023-03-21
+Category: availability-expansion
+Products: gemini-app
+Regions: US, UK
+Impact: medium
+Evidence: announced
+Source: https://blog.google/technology/ai/try-bard/</description>
+<pubDate>Tue, 21 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-21-bard-opens-to-the-public-in-the-us-and-uk</guid>
+<category>Google</category>
+<category>availability-expansion</category>
+<category>gemini-app</category>
+</item>
+<item>
+<title>Google March 2023 core update</title>
+<link>https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG</link>
+<description>Google released the March 2023 core update, a broad change to its core ranking systems. The rollout took about 13 days.
+
+Dates: 2023-03-15 to 2023-03-28
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG</description>
+<pubDate>Wed, 15 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-15-google-march-2023-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>GPT-4 released</title>
+<link>https://openai.com/index/gpt-4-research/</link>
+<description>OpenAI released GPT-4 to ChatGPT Plus subscribers and to developers through a waitlist.
+
+Dates: 2023-03-14
+Category: model-release
+Products: chatgpt, openai-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://openai.com/index/gpt-4-research/</description>
+<pubDate>Tue, 14 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-14-gpt-4-released</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+<category>openai-api</category>
+</item>
+<item>
+<title>Claude introduced</title>
+<link>https://www.anthropic.com/news/introducing-claude</link>
+<description>Anthropic released Claude and Claude Instant to businesses and developers through its API.
+
+Dates: 2023-03-14
+Category: model-release
+Products: claude-api
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://www.anthropic.com/news/introducing-claude</description>
+<pubDate>Tue, 14 Mar 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-03-14-claude-introduced</guid>
+<category>Anthropic</category>
+<category>model-release</category>
+<category>claude-api</category>
+</item>
+<item>
+<title>Google February 2023 product reviews update</title>
+<link>https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN</link>
+<description>Google released the February 2023 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.
+
+Dates: 2023-02-21 to 2023-03-07
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN</description>
+<pubDate>Tue, 21 Feb 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-02-21-google-february-2023-product-reviews-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>New Bing with AI chat answers</title>
+<link>https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/</link>
+<description>Microsoft announced a new Bing with chat answers built on an OpenAI model and opened a limited preview with a waitlist.
+
+Dates: 2023-02-07
+Category: search-feature
+Products: bing, copilot
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/</description>
+<pubDate>Tue, 07 Feb 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-02-07-new-bing-with-ai-chat-answers</guid>
+<category>Microsoft</category>
+<category>search-feature</category>
+<category>bing</category>
+<category>copilot</category>
+</item>
+<item>
+<title>Google December 2022 link spam update</title>
+<link>https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR</link>
+<description>Google released the December 2022 link spam update, which discounts links that exist to manipulate rankings. The rollout took about 29 days.
+
+Dates: 2022-12-14 to 2023-01-12
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR</description>
+<pubDate>Wed, 14 Dec 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-12-14-google-december-2022-link-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google December 2022 helpful content update</title>
+<link>https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn</link>
+<description>Google released the December 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 38 days.
+
+Dates: 2022-12-05 to 2023-01-12
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn</description>
+<pubDate>Mon, 05 Dec 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-12-05-google-december-2022-helpful-content-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>ChatGPT launches</title>
+<link>https://openai.com/index/chatgpt/</link>
+<description>OpenAI released ChatGPT as a free research preview.
+
+Dates: 2022-11-30
+Category: model-release
+Products: chatgpt
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://openai.com/index/chatgpt/</description>
+<pubDate>Wed, 30 Nov 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-11-30-chatgpt-launches</guid>
+<category>OpenAI</category>
+<category>model-release</category>
+<category>chatgpt</category>
+</item>
+<item>
+<title>Google October 2022 spam update</title>
+<link>https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr</link>
+<description>Google released the October 2022 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.
+
+Dates: 2022-10-19 to 2022-10-21
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr</description>
+<pubDate>Wed, 19 Oct 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-10-19-google-october-2022-spam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google September 2022 product reviews update</title>
+<link>https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM</link>
+<description>Google released the September 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.
+
+Dates: 2022-09-20 to 2022-09-26
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM</description>
+<pubDate>Tue, 20 Sep 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-09-20-google-september-2022-product-reviews-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google September 2022 core update</title>
+<link>https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt</link>
+<description>Google released the September 2022 core update, a broad change to its core ranking systems. The rollout took about 14 days.
+
+Dates: 2022-09-12 to 2022-09-26
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt</description>
+<pubDate>Mon, 12 Sep 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-09-12-google-september-2022-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google August 2022 helpful content update</title>
+<link>https://status.search.google.com/incidents/sbKc4YSptrSxcUZFDKwU</link>
+<description>Google released the August 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 15 days.
+
+Dates: 2022-08-25 to 2022-09-09
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/sbKc4YSptrSxcUZFDKwU</description>
+<pubDate>Thu, 25 Aug 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-08-25-google-august-2022-helpful-content-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google July 2022 product reviews update</title>
+<link>https://status.search.google.com/incidents/Xiid524od7fpCak86sNS</link>
+<description>Google released the July 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 6 days.
+
+Dates: 2022-07-27 to 2022-08-02
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/Xiid524od7fpCak86sNS</description>
+<pubDate>Wed, 27 Jul 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-07-27-google-july-2022-product-reviews-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google May 2022 core update</title>
+<link>https://status.search.google.com/incidents/GHwLLtDS64a7nDng8xhD</link>
+<description>Google released the May 2022 core update, a broad change to its core ranking systems. The rollout took about 15 days.
+
+Dates: 2022-05-25 to 2022-06-09
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/GHwLLtDS64a7nDng8xhD</description>
+<pubDate>Wed, 25 May 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-05-25-google-may-2022-core-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google March 2022 product reviews update</title>
+<link>https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv</link>
+<description>Google released the March 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.
+
+Dates: 2022-03-23 to 2022-04-06
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv</description>
+<pubDate>Wed, 23 Mar 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-03-23-google-march-2022-product-reviews-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google page experience update for desktop</title>
+<link>https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN</link>
+<description>Google extended page experience signals, including Core Web Vitals, to desktop ranking. The rollout took about 9 days.
+
+Dates: 2022-02-22 to 2022-03-03
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN</description>
+<pubDate>Tue, 22 Feb 2022 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2022-02-22-google-page-experience-update-for-desktop</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google link spam update (July 2021)</title>
+<link>https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update</link>
+<description>Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.
+
+Dates: 2021-07-26 to 2021-08-24
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update</description>
+<pubDate>Mon, 26 Jul 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-07-26-google-link-spam-update-july-2021</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google page experience update for mobile</title>
+<link>https://developers.google.com/search/blog/2021/04/more-details-page-experience</link>
+<description>Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from mid-June through the end of August 2021.
+
+Dates: 2021-06-15 to 2021-08-31
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/04/more-details-page-experience</description>
+<pubDate>Tue, 15 Jun 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-06-15-google-page-experience-update-for-mobile</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google product reviews update (April 2021)</title>
+<link>https://developers.google.com/search/blog/2021/04/product-reviews-update</link>
+<description>Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.
+
+Dates: 2021-04-08
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2021/04/product-reviews-update</description>
+<pubDate>Thu, 08 Apr 2021 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2021-04-08-google-product-reviews-update-april-2021</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Bing uses BERT-style language models for ranking</title>
+<link>https://azure.microsoft.com/en-us/blog/bing-delivers-its-largest-improvement-in-search-experience-using-azure-gpus/</link>
+<description>Microsoft said Bing had applied transformer language models to its search results worldwide, which it called its largest improvement in search quality that year.
+
+Dates: 2019-11-18
+Category: ranking-update
+Products: bing
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://azure.microsoft.com/en-us/blog/bing-delivers-its-largest-improvement-in-search-experience-using-azure-gpus/</description>
+<pubDate>Mon, 18 Nov 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-11-18-bing-uses-bert-style-language-models-for-ranking</guid>
+<category>Microsoft</category>
+<category>ranking-update</category>
+<category>bing</category>
+</item>
+<item>
+<title>Google uses BERT language models in Search</title>
+<link>https://blog.google/products/search/search-language-understanding-bert/</link>
+<description>Google began using BERT language models to understand search queries. Google said the change affected about 1 in 10 English searches in the US.
+
+Dates: 2019-10-25
+Category: ranking-update
+Products: google-search
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://blog.google/products/search/search-language-understanding-bert/</description>
+<pubDate>Fri, 25 Oct 2019 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2019-10-25-google-uses-bert-language-models-in-search</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google begins mobile-first indexing</title>
+<link>https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing</link>
+<description>Google began moving sites to mobile-first indexing, which means it uses the mobile version of a page for indexing and ranking. The move continued site by site over several years.
+
+Dates: 2018-03-26
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing</description>
+<pubDate>Mon, 26 Mar 2018 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2018-03-26-google-begins-mobile-first-indexing</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google Penguin becomes part of the core algorithm</title>
+<link>https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core</link>
+<description>Google made Penguin run in real time as part of its core ranking systems, so link spam signals update as pages are recrawled instead of in periodic refreshes.
+
+Dates: 2016-09-23
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core</description>
+<pubDate>Fri, 23 Sep 2016 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2016-09-23-google-penguin-becomes-part-of-the-core-algorithm</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google mobile-friendly ranking update</title>
+<link>https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update</link>
+<description>Google began using whether a page works well on phones as a ranking signal in mobile search results, in all languages worldwide.
+
+Dates: 2015-04-21
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update</description>
+<pubDate>Tue, 21 Apr 2015 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2015-04-21-google-mobile-friendly-ranking-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google Penguin webspam update</title>
+<link>https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality</link>
+<description>Google released a ranking change aimed at sites that break its quality guidelines, such as keyword stuffing and link schemes. Google said it affected about 3.1% of English queries.
+
+Dates: 2012-04-24
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality</description>
+<pubDate>Tue, 24 Apr 2012 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2012-04-24-google-penguin-webspam-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+<item>
+<title>Google Panda quality update</title>
+<link>https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html</link>
+<description>Google changed its ranking to lower low-quality sites and raise sites with original, useful content. Google said the change noticeably affected about 11.8% of US queries.
+
+Dates: 2011-02-24
+Category: ranking-update
+Products: google-search
+Regions: US
+Impact: high
+Evidence: announced
+Source: https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html</description>
+<pubDate>Thu, 24 Feb 2011 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2011-02-24-google-panda-quality-update</guid>
+<category>Google</category>
+<category>ranking-update</category>
+<category>google-search</category>
+</item>
+</channel>
+</rss>

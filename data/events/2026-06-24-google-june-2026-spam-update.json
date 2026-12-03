@@ -1,0 +1,26 @@
+{
+  "id": "2026-06-24-google-june-2026-spam-update",
+  "title": "Google June 2026 spam update",
+  "summary": "Google released the June 2026 spam update, which improves how its systems detect and demote spam. The rollout took about 2 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-06-24",
+  "end": "2026-06-26",
+  "announced": "2026-06-24",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

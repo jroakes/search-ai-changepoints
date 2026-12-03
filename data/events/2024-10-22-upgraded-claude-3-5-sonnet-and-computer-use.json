@@ -1,0 +1,27 @@
+{
+  "id": "2024-10-22-upgraded-claude-3-5-sonnet-and-computer-use",
+  "title": "Upgraded Claude 3.5 Sonnet and computer use",
+  "summary": "Anthropic released an upgraded Claude 3.5 Sonnet and a public beta of computer use in the API.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2024-10-22",
+  "end": null,
+  "announced": "2024-10-22",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

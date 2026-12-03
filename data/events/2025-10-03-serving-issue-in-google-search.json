@@ -1,0 +1,26 @@
+{
+  "id": "2025-10-03-serving-issue-in-google-search",
+  "title": "Serving issue in Google Search",
+  "summary": "Google reported a problem serving search results that lasted about three days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "outage",
+  "start": "2025-10-03",
+  "end": "2025-10-06",
+  "announced": "2025-10-03",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

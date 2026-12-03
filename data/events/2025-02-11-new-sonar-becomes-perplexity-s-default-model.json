@@ -1,0 +1,26 @@
+{
+  "id": "2025-02-11-new-sonar-becomes-perplexity-s-default-model",
+  "title": "New Sonar becomes Perplexity's default model",
+  "summary": "Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "model-release",
+  "start": "2025-02-11",
+  "end": null,
+  "announced": "2025-02-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/meet-new-sonar",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

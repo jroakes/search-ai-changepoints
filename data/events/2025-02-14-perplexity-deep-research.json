@@ -1,0 +1,26 @@
+{
+  "id": "2025-02-14-perplexity-deep-research",
+  "title": "Perplexity Deep Research",
+  "summary": "Perplexity launched Deep Research, a free mode that runs many searches, reads the sources and writes a report.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "search-feature",
+  "start": "2025-02-14",
+  "end": null,
+  "announced": "2025-02-14",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

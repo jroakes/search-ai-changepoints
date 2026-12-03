@@ -1,0 +1,28 @@
+{
+  "id": "2026-05-27-preferred-sources-come-to-ai-overviews-and-ai-mode",
+  "title": "Preferred Sources come to AI Overviews and AI Mode",
+  "summary": "Google began marking links from a person's preferred sources inside AI Overviews and AI Mode and added a Highly Cited label to more article links in search results.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode",
+    "google-search"
+  ],
+  "category": "search-feature",
+  "start": "2026-05-27",
+  "end": null,
+  "announced": "2026-05-27",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/original-high-quality-content-search/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

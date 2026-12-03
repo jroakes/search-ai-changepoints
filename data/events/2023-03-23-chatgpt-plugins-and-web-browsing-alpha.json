@@ -1,0 +1,26 @@
+{
+  "id": "2023-03-23-chatgpt-plugins-and-web-browsing-alpha",
+  "title": "ChatGPT plugins and web browsing alpha",
+  "summary": "OpenAI added plugins to ChatGPT, including a browsing plugin that searched the web through the Bing API, for a small group of users.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "retrieval-change",
+  "start": "2023-03-23",
+  "end": null,
+  "announced": "2023-03-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/chatgpt-plugins/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

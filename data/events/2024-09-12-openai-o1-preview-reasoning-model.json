@@ -1,0 +1,27 @@
+{
+  "id": "2024-09-12-openai-o1-preview-reasoning-model",
+  "title": "OpenAI o1-preview reasoning model",
+  "summary": "OpenAI released o1-preview and o1-mini, its first models that reason before answering, to paid ChatGPT users.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2024-09-12",
+  "end": null,
+  "announced": "2024-09-12",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/learning-to-reason-with-llms/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

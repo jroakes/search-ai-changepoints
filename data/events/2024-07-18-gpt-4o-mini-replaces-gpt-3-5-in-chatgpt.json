@@ -1,0 +1,27 @@
+{
+  "id": "2024-07-18-gpt-4o-mini-replaces-gpt-3-5-in-chatgpt",
+  "title": "GPT-4o mini replaces GPT-3.5 in ChatGPT",
+  "summary": "OpenAI released GPT-4o mini and made it the model for free users in place of GPT-3.5.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2024-07-18",
+  "end": null,
+  "announced": "2024-07-18",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2022-02-22-google-page-experience-update-for-desktop",
+  "title": "Google page experience update for desktop",
+  "summary": "Google extended page experience signals, including Core Web Vitals, to desktop ranking. The rollout took about 9 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-02-22",
+  "end": "2022-03-03",
+  "announced": "2022-02-22",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

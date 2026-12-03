@@ -1,0 +1,26 @@
+{
+  "id": "2023-10-05-ranking-issue-in-google-search",
+  "title": "Ranking issue in Google Search",
+  "summary": "Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "outage",
+  "start": "2023-10-05",
+  "end": "2023-10-31",
+  "announced": "2023-10-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

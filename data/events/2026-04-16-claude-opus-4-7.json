@@ -1,0 +1,27 @@
+{
+  "id": "2026-04-16-claude-opus-4-7",
+  "title": "Claude Opus 4.7",
+  "summary": "Anthropic released Claude Opus 4.7 across Claude products and the API.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2026-04-16",
+  "end": null,
+  "announced": "2026-04-16",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/claude-opus-4-7",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

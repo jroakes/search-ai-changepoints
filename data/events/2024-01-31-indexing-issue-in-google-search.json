@@ -1,0 +1,26 @@
+{
+  "id": "2024-01-31-indexing-issue-in-google-search",
+  "title": "Indexing issue in Google Search",
+  "summary": "Google reported a problem indexing new content in Google Search that lasted about a week.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "outage",
+  "start": "2024-01-31",
+  "end": "2024-02-08",
+  "announced": "2024-01-31",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

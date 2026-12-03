@@ -1,0 +1,26 @@
+{
+  "id": "2022-03-23-google-march-2022-product-reviews-update",
+  "title": "Google March 2022 product reviews update",
+  "summary": "Google released the March 2022 product reviews update, which rewards in-depth reviews over thin review content. The rollout took about 14 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-03-23",
+  "end": "2022-04-06",
+  "announced": "2022-03-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

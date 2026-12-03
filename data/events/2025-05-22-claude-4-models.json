@@ -1,0 +1,27 @@
+{
+  "id": "2025-05-22-claude-4-models",
+  "title": "Claude 4 models",
+  "summary": "Anthropic released Claude Opus 4 and Claude Sonnet 4, which can use tools such as web search while they reason.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2025-05-22",
+  "end": null,
+  "announced": "2025-05-22",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/claude-4",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

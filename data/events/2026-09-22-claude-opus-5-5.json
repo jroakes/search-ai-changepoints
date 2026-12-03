@@ -1,0 +1,27 @@
+{
+  "id": "2026-09-22-claude-opus-5-5",
+  "title": "Claude Opus 5.5",
+  "summary": "Anthropic released Claude Opus 5.5, the first Claude 5.5 model.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2026-09-22",
+  "end": null,
+  "announced": "2026-09-22",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/claude-opus-5-5",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

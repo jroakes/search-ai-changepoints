@@ -1,0 +1,26 @@
+{
+  "id": "2025-01-21-perplexity-sonar-api",
+  "title": "Perplexity Sonar API",
+  "summary": "Perplexity released Sonar and Sonar Pro in its API, so developers can build apps on answers grounded in Perplexity's web search with citations.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity-api"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-01-21",
+  "end": null,
+  "announced": "2025-01-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

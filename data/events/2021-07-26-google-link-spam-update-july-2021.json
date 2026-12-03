@@ -1,0 +1,26 @@
+{
+  "id": "2021-07-26-google-link-spam-update-july-2021",
+  "title": "Google link spam update (July 2021)",
+  "summary": "Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2021-07-26",
+  "end": "2021-08-24",
+  "announced": "2021-07-26",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

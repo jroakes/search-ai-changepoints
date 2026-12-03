@@ -1,0 +1,26 @@
+{
+  "id": "2024-11-11-google-november-2024-core-update",
+  "title": "Google November 2024 core update",
+  "summary": "Google released the November 2024 core update, a broad change to its core ranking systems. The rollout took about 24 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2024-11-11",
+  "end": "2024-12-05",
+  "announced": "2024-11-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

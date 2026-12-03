@@ -1,0 +1,26 @@
+{
+  "id": "2023-09-14-google-september-2023-helpful-content-update",
+  "title": "Google September 2023 helpful content update",
+  "summary": "Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 13 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2023-09-14",
+  "end": "2023-09-27",
+  "announced": "2023-09-14",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

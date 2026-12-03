@@ -1,0 +1,26 @@
+{
+  "id": "2024-03-05-google-march-2024-spam-update",
+  "title": "Google March 2024 spam update",
+  "summary": "Google released the March 2024 spam update, which improves how its systems detect and demote spam. The rollout took about 15 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2024-03-05",
+  "end": "2024-03-20",
+  "announced": "2024-03-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

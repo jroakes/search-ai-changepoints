@@ -1,0 +1,26 @@
+{
+  "id": "2011-02-24-google-panda-quality-update",
+  "title": "Google Panda quality update",
+  "summary": "Google changed its ranking to lower low-quality sites and raise sites with original, useful content. Google said the change noticeably affected about 11.8% of US queries.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2011-02-24",
+  "end": null,
+  "announced": "2011-02-24",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

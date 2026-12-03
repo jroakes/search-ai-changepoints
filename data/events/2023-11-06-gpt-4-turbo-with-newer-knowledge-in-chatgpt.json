@@ -1,0 +1,27 @@
+{
+  "id": "2023-11-06-gpt-4-turbo-with-newer-knowledge-in-chatgpt",
+  "title": "GPT-4 Turbo with newer knowledge in ChatGPT",
+  "summary": "OpenAI announced GPT-4 Turbo with knowledge through April 2023 and combined browsing, image generation and analysis into one GPT-4 model in ChatGPT.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2023-11-06",
+  "end": null,
+  "announced": "2023-11-06",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

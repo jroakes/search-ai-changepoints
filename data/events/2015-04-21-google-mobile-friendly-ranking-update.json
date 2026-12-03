@@ -1,0 +1,28 @@
+{
+  "id": "2015-04-21-google-mobile-friendly-ranking-update",
+  "title": "Google mobile-friendly ranking update",
+  "summary": "Google began using whether a page works well on phones as a ranking signal in mobile search results, in all languages worldwide.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2015-04-21",
+  "end": null,
+  "announced": "2015-02-26",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update",
+    "publisher": "Google"
+  },
+  "additional_sources": [
+    "https://developers.google.com/search/blog/2015/02/finding-more-mobile-friendly-search"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2025-05-20-ai-mode-opens-to-everyone-in-the-us",
+  "title": "AI Mode opens to everyone in the US",
+  "summary": "Google opened AI Mode, a conversational search tab, to all US users without a Labs sign-up, and began running AI Mode and AI Overviews on a custom Gemini 2.5 model.",
+  "company": "Google",
+  "products": [
+    "google-ai-mode",
+    "google-ai-overviews"
+  ],
+  "category": "search-feature",
+  "start": "2025-05-20",
+  "end": null,
+  "announced": "2025-05-20",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

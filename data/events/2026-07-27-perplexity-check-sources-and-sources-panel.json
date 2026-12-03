@@ -1,0 +1,26 @@
+{
+  "id": "2026-07-27-perplexity-check-sources-and-sources-panel",
+  "title": "Perplexity Check Sources and sources panel",
+  "summary": "Perplexity added Check Sources, which checks an answer's claims against the cited pages, and a side panel that lists an answer's sources.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "search-feature",
+  "start": "2026-07-27",
+  "end": null,
+  "announced": "2026-07-27",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/changelog/role-based-access-controls-api-credentials-and-brain-for-max",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

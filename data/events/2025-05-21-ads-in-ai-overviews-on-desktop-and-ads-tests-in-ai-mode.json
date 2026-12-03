@@ -1,0 +1,27 @@
+{
+  "id": "2025-05-21-ads-in-ai-overviews-on-desktop-and-ads-tests-in-ai-mode",
+  "title": "Ads in AI Overviews on desktop and ads tests in AI Mode",
+  "summary": "Google expanded Search and Shopping ads inside AI Overviews to desktop in the US and began testing ads in AI Mode.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "ads",
+  "start": "2025-05-21",
+  "end": null,
+  "announced": "2025-05-21",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

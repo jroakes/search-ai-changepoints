@@ -1,0 +1,26 @@
+{
+  "id": "2024-07-24-bing-generative-search-preview",
+  "title": "Bing generative search preview",
+  "summary": "Microsoft began showing AI-generated search result layouts to a small share of Bing queries.",
+  "company": "Microsoft",
+  "products": [
+    "bing"
+  ],
+  "category": "search-feature",
+  "start": "2024-07-24",
+  "end": null,
+  "announced": "2024-07-24",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blogs.bing.com/search/July-2024/generativesearch",
+    "publisher": "Microsoft"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

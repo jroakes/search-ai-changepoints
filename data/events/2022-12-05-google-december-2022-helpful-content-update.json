@@ -1,0 +1,26 @@
+{
+  "id": "2022-12-05-google-december-2022-helpful-content-update",
+  "title": "Google December 2022 helpful content update",
+  "summary": "Google released the December 2022 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 38 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-12-05",
+  "end": "2023-01-12",
+  "announced": "2022-12-05",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

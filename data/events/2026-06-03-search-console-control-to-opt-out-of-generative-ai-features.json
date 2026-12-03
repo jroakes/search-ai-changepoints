@@ -1,0 +1,29 @@
+{
+  "id": "2026-06-03-search-console-control-to-opt-out-of-generative-ai-features",
+  "title": "Search Console control to opt out of generative AI features",
+  "summary": "Google began testing a Search Console setting that lets site owners keep their content out of AI Overviews and AI Mode, and added generative AI performance reports to Search Console.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "publisher-controls",
+  "start": "2026-06-03",
+  "end": null,
+  "announced": "2026-06-03",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/",
+    "publisher": "Google"
+  },
+  "additional_sources": [
+    "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+  ],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2026-05-06-more-links-and-link-previews-in-ai-mode-and-ai-overviews",
+  "title": "More links and link previews in AI Mode and AI Overviews",
+  "summary": "Google began adding more inline links, desktop link previews, suggested next articles and labels for news subscriptions to AI Mode and AI Overviews.",
+  "company": "Google",
+  "products": [
+    "google-ai-overviews",
+    "google-ai-mode"
+  ],
+  "category": "search-feature",
+  "start": "2026-05-06",
+  "end": null,
+  "announced": "2026-05-06",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

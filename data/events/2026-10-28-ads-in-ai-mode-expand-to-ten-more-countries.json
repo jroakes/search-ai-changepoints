@@ -1,0 +1,26 @@
+{
+  "id": "2026-10-28-ads-in-ai-mode-expand-to-ten-more-countries",
+  "title": "Ads in AI Mode expand to ten more countries",
+  "summary": "Google expanded ads in AI Mode to ten more countries, including Australia, Canada and India, and began showing ads in follow-up questions in the US.",
+  "company": "Google",
+  "products": [
+    "google-ai-mode"
+  ],
+  "category": "ads",
+  "start": "2026-10-28",
+  "end": null,
+  "announced": "2026-10-28",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

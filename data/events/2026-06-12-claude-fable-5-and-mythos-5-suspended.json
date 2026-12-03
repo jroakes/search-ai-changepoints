@@ -1,0 +1,27 @@
+{
+  "id": "2026-06-12-claude-fable-5-and-mythos-5-suspended",
+  "title": "Claude Fable 5 and Mythos 5 suspended",
+  "summary": "Anthropic suspended access to Claude Fable 5 and Claude Mythos 5 to comply with US export controls, and restored access on July 1, 2026 after the controls were lifted.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "outage",
+  "start": "2026-06-12",
+  "end": "2026-07-01",
+  "announced": "2026-06-12",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/fable-mythos-access",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

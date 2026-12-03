@@ -1,0 +1,26 @@
+{
+  "id": "2025-12-11-perplexity-answers-link-straight-to-websites",
+  "title": "Perplexity answers link straight to websites",
+  "summary": "Perplexity added actionable answers that send people directly to a website from answers about tools, apps or companies, in the US.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity"
+  ],
+  "category": "search-feature",
+  "start": "2025-12-11",
+  "end": null,
+  "announced": "2025-12-11",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "US"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/changelog/what-we-shipped---december-12th",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

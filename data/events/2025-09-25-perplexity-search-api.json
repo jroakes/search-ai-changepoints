@@ -1,0 +1,26 @@
+{
+  "id": "2025-09-25-perplexity-search-api",
+  "title": "Perplexity Search API",
+  "summary": "Perplexity opened its search index to developers through a Search API that returns ranked web results.",
+  "company": "Perplexity",
+  "products": [
+    "perplexity-api"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-09-25",
+  "end": null,
+  "announced": "2025-09-25",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api",
+    "publisher": "Perplexity"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

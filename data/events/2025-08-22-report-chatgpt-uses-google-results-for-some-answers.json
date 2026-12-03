@@ -1,0 +1,26 @@
+{
+  "id": "2025-08-22-report-chatgpt-uses-google-results-for-some-answers",
+  "title": "Report: ChatGPT uses Google results for some answers",
+  "summary": "The Information reported that OpenAI had been using Google search results, obtained through the scraping service SerpApi, to answer some ChatGPT questions about current events such as news and sports. OpenAI did not announce this.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "retrieval-change",
+  "start": "2025-08-22",
+  "end": null,
+  "announced": "2025-08-22",
+  "date_precision": "day",
+  "evidence": "observed",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.theinformation.com/articles/openai-challenging-google-using-search-data",
+    "publisher": "The Information"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

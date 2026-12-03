@@ -1,0 +1,26 @@
+{
+  "id": "2026-02-17-claude-api-web-search-filters-results-before-reading-them",
+  "title": "Claude API web search filters results before reading them",
+  "summary": "Anthropic updated the web search and web fetch tools in its API so Claude can run code that filters search results before they are added to its answer context.",
+  "company": "Anthropic",
+  "products": [
+    "claude-api"
+  ],
+  "category": "retrieval-change",
+  "start": "2026-02-17",
+  "end": null,
+  "announced": "2026-02-17",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

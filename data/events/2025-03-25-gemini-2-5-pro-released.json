@@ -1,0 +1,27 @@
+{
+  "id": "2025-03-25-gemini-2-5-pro-released",
+  "title": "Gemini 2.5 Pro released",
+  "summary": "Google released Gemini 2.5 Pro, its first 2.5 model with built-in reasoning, to paid users and opened it to free Gemini app users days later.",
+  "company": "Google",
+  "products": [
+    "gemini-app",
+    "gemini-api"
+  ],
+  "category": "model-release",
+  "start": "2025-03-25",
+  "end": null,
+  "announced": "2025-03-25",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

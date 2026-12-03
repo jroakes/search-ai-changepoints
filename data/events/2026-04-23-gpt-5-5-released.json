@@ -1,0 +1,27 @@
+{
+  "id": "2026-04-23-gpt-5-5-released",
+  "title": "GPT-5.5 released",
+  "summary": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt",
+    "openai-api"
+  ],
+  "category": "model-release",
+  "start": "2026-04-23",
+  "end": null,
+  "announced": "2026-04-23",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/introducing-gpt-5-5/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

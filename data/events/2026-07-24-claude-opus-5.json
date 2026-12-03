@@ -1,0 +1,27 @@
+{
+  "id": "2026-07-24-claude-opus-5",
+  "title": "Claude Opus 5",
+  "summary": "Anthropic released Claude Opus 5 and made it the default model on Claude Max.",
+  "company": "Anthropic",
+  "products": [
+    "claude",
+    "claude-api"
+  ],
+  "category": "model-release",
+  "start": "2026-07-24",
+  "end": null,
+  "announced": "2026-07-24",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://www.anthropic.com/news/claude-opus-5",
+    "publisher": "Anthropic"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

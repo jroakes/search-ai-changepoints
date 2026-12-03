@@ -1,0 +1,26 @@
+{
+  "id": "2022-05-25-google-may-2022-core-update",
+  "title": "Google May 2022 core update",
+  "summary": "Google released the May 2022 core update, a broad change to its core ranking systems. The rollout took about 15 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2022-05-25",
+  "end": "2022-06-09",
+  "announced": "2022-05-25",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/GHwLLtDS64a7nDng8xhD",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

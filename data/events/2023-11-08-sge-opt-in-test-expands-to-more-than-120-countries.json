@@ -1,0 +1,26 @@
+{
+  "id": "2023-11-08-sge-opt-in-test-expands-to-more-than-120-countries",
+  "title": "SGE opt-in test expands to more than 120 countries",
+  "summary": "Google expanded the Search Generative Experience test in Search Labs to more than 120 countries and territories and added four languages.",
+  "company": "Google",
+  "products": [
+    "google-sge"
+  ],
+  "category": "availability-expansion",
+  "start": "2023-11-08",
+  "end": null,
+  "announced": "2023-11-08",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products/search/google-search-generative-ai-international-expansion/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

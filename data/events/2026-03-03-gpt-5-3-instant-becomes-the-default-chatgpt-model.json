@@ -1,0 +1,26 @@
+{
+  "id": "2026-03-03-gpt-5-3-instant-becomes-the-default-chatgpt-model",
+  "title": "GPT-5.3 Instant becomes the default ChatGPT model",
+  "summary": "OpenAI made GPT-5.3 Instant the default ChatGPT model and said it gives better answers when it searches the web.",
+  "company": "OpenAI",
+  "products": [
+    "chatgpt"
+  ],
+  "category": "model-release",
+  "start": "2026-03-03",
+  "end": null,
+  "announced": "2026-03-03",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://openai.com/index/gpt-5-3-instant/",
+    "publisher": "OpenAI"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

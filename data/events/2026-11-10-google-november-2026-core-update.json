@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-10-google-november-2026-core-update",
+  "title": "Google November 2026 core update",
+  "summary": "Google released the November 2026 core update, a broad change to its core ranking systems. The rollout took about 14 days.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-11-10",
+  "end": "2026-11-24",
+  "announced": "2026-11-10",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
+    "publisher": "Google Search Status Dashboard"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

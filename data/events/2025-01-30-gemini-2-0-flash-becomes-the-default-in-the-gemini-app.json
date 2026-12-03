@@ -1,0 +1,26 @@
+{
+  "id": "2025-01-30-gemini-2-0-flash-becomes-the-default-in-the-gemini-app",
+  "title": "Gemini 2.0 Flash becomes the default in the Gemini app",
+  "summary": "Google moved the Gemini app to Gemini 2.0 Flash as its default model on web and mobile.",
+  "company": "Google",
+  "products": [
+    "gemini-app"
+  ],
+  "category": "model-release",
+  "start": "2025-01-30",
+  "end": null,
+  "announced": "2025-01-30",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/feed/gemini-app-model-update-january-2025/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}

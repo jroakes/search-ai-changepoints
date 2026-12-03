@@ -1,0 +1,55 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "23 9 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check events against the schema and rules
+        if: github.event_name != 'schedule'
+        run: python scripts/validate.py
+
+      - name: Check that the published feeds match the event files
+        if: github.event_name != 'schedule'
+        run: |
+          python scripts/build_feeds.py
+          if ! git diff --quiet -- docs; then
+            echo "docs/ is out of date. Run: python scripts/build_feeds.py and commit the result."
+            git diff --stat -- docs
+            exit 1
+          fi
+
+      - name: Monthly link check
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+        run: |
+          if ! python scripts/validate.py --check-links > linkcheck.txt; then
+            cat linkcheck.txt
+            gh label create needs-review --color FBCA04 --description "Feed items for a person to decide" --force
+            { echo "The monthly link check found source links that no longer load."; echo; echo '```'; cat linkcheck.txt; echo '```'; } > body.md
+            gh issue create --title "Broken source links $(date -u +%F)" --label needs-review --body-file body.md
+            exit 1
+          fi

@@ -1,0 +1,26 @@
+{
+  "id": "2018-03-26-google-begins-mobile-first-indexing",
+  "title": "Google begins mobile-first indexing",
+  "summary": "Google began moving sites to mobile-first indexing, which means it uses the mobile version of a page for indexing and ranking. The move continued site by site over several years.",
+  "company": "Google",
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2018-03-26",
+  "end": null,
+  "announced": "2018-03-26",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-03",
+  "last_verified": "2026-12-03"
+}
