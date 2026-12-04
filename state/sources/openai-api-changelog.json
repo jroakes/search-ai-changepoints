@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T20:58:44+00:00",
+ "checked": "2026-12-04T21:59:52+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -58,6 +58,8 @@
   "Learnings and experiences from developers",
   "Cookbook",
   "Notebook examples for building with OpenAI models",
+  "API playground",
+  "Try the APIs and explore the code behind each example",
   "Learn",
   "Docs, videos, and demo apps for building with OpenAI",
   "Community",
@@ -751,6 +753,7 @@
   "Showcase",
   "Blog",
   "Cookbook",
+  "API playground",
   "Learn",
   "Community",
   "Docs",
@@ -2859,5 +2862,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "7a91181f0cd9666aa343fddf4469a525cab1fb11"
+ "sha1": "b0e6b9f69b5774a342ec1388da8d7f2d49d87674"
 }

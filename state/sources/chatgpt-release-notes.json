@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-04T20:58:43+00:00",
+ "checked": "2026-12-04T21:59:50+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 17 hours ago",
+  "Updated: 18 hours ago",
   "December 3, 2026",
   "Tax Checkup in ChatGPT",
   "Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.",
@@ -2780,5 +2780,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "3cf23ff74815c6ab2bd4d8e669b95792325e31a6"
+ "sha1": "ecc0906371cf1f6e825c323c1220f133971db293"
 }
