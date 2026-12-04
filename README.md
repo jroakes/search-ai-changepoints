@@ -129,14 +129,6 @@ ORDER BY start_date DESC;
 
 A GitHub Actions job runs every day. It checks the vendor channels in [config/sources.yaml](config/sources.yaml), sends anything new to a drafting agent running on GitHub Copilot, validates the result, and has a second agent check each proposed event against the source page and the inclusion criteria before it is published. The full process is in [specs/01-update-process.md](specs/01-update-process.md) and the sources are in [specs/03-data-sources.md](specs/03-data-sources.md).
 
-### How you know it ran
-
-- **Email.** Each run that adds or changes events, has items for a person, or falls on a Monday opens a GitHub issue assigned to the repository owner, and GitHub emails the assignee. Reports with nothing to decide are closed as soon as they are opened, so the issue list only shows open items that need a person. A failed run opens a `job-failed` issue the same way.
-- **Report contents.** Each report lists the events added (with date, source link and impact), the events updated and which fields changed, candidates the agents could not settle, and sources that failed to load.
-- **Other places.** The same report is on the job's summary page under Actions, the commit message for each update names the counts, every decision is logged in `state/decisions.jsonl`, and new events appear in the RSS feed.
-
-Emails go out under GitHub's default notification settings (Settings, Notifications, with email turned on for participating). Watching the repository is not required.
-
 ### Setup for the automated job
 
 1. In Settings, Pages, publish from the `main` branch, `/docs` folder.
