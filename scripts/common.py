@@ -72,7 +72,7 @@ def load_events() -> list[dict]:
 
 FIELD_ORDER = ["id", "title", "summary", "company", "platforms", "search_types", "products", "category",
                "start", "end", "announced", "date_precision", "evidence", "impact", "regions", "source",
-               "additional_sources", "added", "last_verified"]
+               "additional_sources", "found_via", "added", "last_verified"]
 
 
 def write_event(ev: dict) -> pathlib.Path:

@@ -124,4 +124,5 @@ List every product the change reaches. List an API product only for changes to d
 
 - Link only to the vendor's own site for announced events, to the Moz or Search Engine Journal Google update history for curated Google events, or to a page allowed for observed events. Official Google Search accounts on X count as Google's own channel for updates Google announced only there.
 - Never link to competitors, marketing agencies, SEO or analytics tool vendors, newsletters, other social media posts, or general marketing blogs, including when they reported the change first.
+- Credit is separate from sourcing. When a tracker or update history pointed us to an event, the event names it in `found_via`. That credit link is allowed for any tracker, because it is not presented as the source.
 - The main source is the page that announces this specific change. Add other official pages (a model page, a developer post) to `additional_sources` when they add dates or detail.

@@ -131,23 +131,31 @@ sources:
   # Read on every run to catch confirmed Google updates. Link Google's own page when one
   # exists; these pages may be linked only for confirmed Google updates with no Google page.
   - id: history-moz
+    credit_name: Moz Google Algorithm Update History
+    credit_url: https://moz.com/google-algorithm-change
     company: Google
     role: curated
     kind: page
     url: https://moz.com/google-algorithm-change
   - id: history-sej
+    credit_name: Search Engine Journal History of Google Algorithm Updates
+    credit_url: https://www.searchenginejournal.com/google-algorithm-history/
     company: Google
     role: curated
     kind: page
     url: https://www.searchenginejournal.com/google-algorithm-history/
 
-  # ---------------- Leads (never linked) ----------------
+  # ---------------- Leads (never used as an event's source; credited in found_via) ----------------
   - id: lead-momentic
+    credit_name: Momentic AI platform updates
+    credit_url: https://momenticmarketing.com/ai-updates
     company: various
     role: lead
     kind: feed
     url: https://momenticmarketing.com/ai-updates.json
   - id: lead-evertune
+    credit_name: Evertune AI Model Release Tracker
+    credit_url: https://models.evertune.ai/
     company: various
     role: lead
     kind: evertune

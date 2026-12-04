@@ -192,6 +192,9 @@ def main() -> int:
     args = ap.parse_args()
 
     cfg = load_yaml("sources.yaml")
+    # Trackers and histories that point us to an event are credited on it (found_via).
+    credits = {src["id"]: {"name": src["credit_name"], "url": src["credit_url"]}
+               for src in cfg.get("sources", []) if src.get("credit_url")}
     rules = load_yaml("allowed_sources.yaml")
     cpath = WORK_DIR / "candidates.json"
     candidates = json.loads(cpath.read_text()) if cpath.exists() else []
@@ -248,7 +251,8 @@ def main() -> int:
                     summary["review"] += 1
             elif d["decision"] == "include" and d.get("event"):
                 outcome, ev = add_event(d["event"], events, rules, criteria, allowed, system,
-                                        lead_text=c["text"] if c["role"] == "lead" else "")
+                                        lead_text=c["text"] if c["role"] == "lead" else "",
+                                        credit=credits.get(c["source_id"]))
                 outcomes.append(outcome)
                 if ev:
                     ids.append(ev["id"]); summary["added"].append(ev["id"]); events.append(ev)
@@ -276,9 +280,15 @@ def lead_problems(ev: dict, lead_text: str) -> list[str]:
     return []
 
 
+def with_credit(ev: dict, credit: dict | None) -> dict:
+    if credit and not ev["source"]["url"].startswith(credit["url"]):
+        ev["found_via"] = dict(credit)
+    return ev
+
+
 def add_event(draft: dict, events, rules, criteria, allowed, draft_system,
-              lead_text: str = "") -> tuple[str, dict | None]:
-    ev = to_event(draft)
+              lead_text: str = "", credit: dict | None = None) -> tuple[str, dict | None]:
+    ev = with_credit(to_event(draft), credit)
     problems = check_event(ev, rules, events, check_links=False) + lead_problems(ev, lead_text)
     if problems:
         fix = llm.run_json("draft", draft_system,
@@ -288,7 +298,7 @@ def add_event(draft: dict, events, rules, criteria, allowed, draft_system,
         fixed = next((d for d in fix.get("decisions", []) if d["decision"] == "include" and d.get("event")), None)
         if not fixed:
             return f"dropped after validation: {'; '.join(problems)}", None
-        ev = to_event(fixed["event"])
+        ev = with_credit(to_event(fixed["event"]), credit)
         problems = check_event(ev, rules, events, check_links=False) + lead_problems(ev, lead_text)
         if problems:
             return f"dropped after validation: {'; '.join(problems)}", None

@@ -37,6 +37,7 @@ The data files hold one row per event with the same columns in every format, so 
 | `regions` | `global`, `EU`, or two-letter country codes. |
 | `source_url`, `source_publisher` | The page the event links to and who published it. |
 | `other_source_urls` | Other official pages with dates or detail. |
+| `found_via_name`, `found_via_url` | Credit for the tracker or update history that pointed us to the event, when that is not the source page itself. Empty otherwise. |
 | `added_date`, `last_verified_date` | When the event entered the data and when it was last checked. |
 
 `platforms`, `search_types`, `products`, `regions` and `other_source_urls` can hold more than one value. They are arrays in the JSON files (REPEATED STRING columns in BigQuery) and semicolon-separated in the CSV.
@@ -171,6 +172,18 @@ python scripts/build_feeds.py      # rebuild docs/
 - Google updates before 2022 depend on the Moz history and Google's own posts. Updates Google never confirmed are left out, even when many sites saw ranking changes.
 - Vendors sometimes change things without saying so. The weekly search for unannounced changes catches some of these, but not all.
 - Dates are the vendor's dates. A rollout can reach a given country or site days after the stated start.
+
+## Credits
+
+Each event links to its source. These sources also helped build the data, and the events they pointed us to name them in `found_via_name` and `found_via_url`:
+
+- [Moz Google Algorithm Update History](https://moz.com/google-algorithm-change): the reference list for confirmed Google updates from 2003 to early 2022.
+- [Search Engine Journal History of Google Algorithm Updates](https://www.searchenginejournal.com/google-algorithm-history/): checked daily for confirmed Google updates.
+- [Google Search Status Dashboard](https://status.search.google.com/): ranking, indexing and serving incidents from 2022.
+- [Momentic AI platform updates](https://momenticmarketing.com/ai-updates) and [Evertune AI Model Release Tracker](https://models.evertune.ai/): lead lists used during the backfill and checked daily to notice AI platform changes sooner.
+- Vendor blogs, changelogs and release notes from Google, Microsoft, OpenAI, Perplexity and Anthropic, listed in [specs/03-data-sources.md](specs/03-data-sources.md).
+
+Events found through Momentic or Evertune during the initial backfill were not recorded one by one, so those events do not carry a `found_via` credit; the list above credits both trackers for that work. Events found through them by the daily job are credited individually.
 
 ## License
 

@@ -32,7 +32,8 @@ DESCRIPTION = ("Changepoints for website traffic analysis, 2003 to present: Goog
 # List columns are arrays in JSON and JSONL (REPEATED STRING in BigQuery) and semicolon-joined in CSV.
 COLUMNS = ["event_id", "start_date", "end_date", "announced_date", "date_precision", "title", "summary",
            "company", "platforms", "search_types", "products", "category", "impact", "evidence", "regions",
-           "source_url", "source_publisher", "other_source_urls", "added_date", "last_verified_date"]
+           "source_url", "source_publisher", "other_source_urls", "found_via_name", "found_via_url",
+           "added_date", "last_verified_date"]
 LIST_COLUMNS = {"platforms", "search_types", "products", "regions", "other_source_urls"}
 
 
@@ -44,7 +45,10 @@ def record(ev: dict) -> dict:
         "platforms": ev["platforms"], "search_types": ev["search_types"], "products": ev["products"],
         "category": ev["category"], "impact": ev["impact"], "evidence": ev["evidence"], "regions": ev["regions"],
         "source_url": ev["source"]["url"], "source_publisher": ev["source"].get("publisher", ""),
-        "other_source_urls": ev["additional_sources"], "added_date": ev["added"],
+        "other_source_urls": ev["additional_sources"],
+        "found_via_name": (ev.get("found_via") or {}).get("name"),
+        "found_via_url": (ev.get("found_via") or {}).get("url"),
+        "added_date": ev["added"],
         "last_verified_date": ev["last_verified"],
     }
 
@@ -69,6 +73,8 @@ def content_text(ev: dict) -> str:
              f"Search types: {', '.join(ev['search_types'])}", f"Category: {ev['category']}",
              f"Products: {', '.join(ev['products'])}", f"Regions: {', '.join(ev['regions'])}",
              f"Impact: {ev['impact']}", f"Evidence: {ev['evidence']}", f"Source: {ev['source']['url']}"]
+    if ev.get("found_via"):
+        lines.append(f"Found via: {ev['found_via']['name']} ({ev['found_via']['url']})")
     return "\n".join(lines)
 
 
@@ -122,7 +128,10 @@ def build_index(events: list[dict]) -> str:
             f'<td>{escape(", ".join(TYPE_LABELS[t] for t in ev["search_types"]))}</td>'
             f'<td>{escape(ev["category"])}</td><td>{escape(ev["impact"])}</td>'
             f'<td><a href="{escape(ev["source"]["url"])}">{escape(ev["title"])}</a>'
-            f'<br><span>{escape(ev["summary"])}</span></td></tr>')
+            f'<br><span>{escape(ev["summary"])}</span>'
+            + (f'<br><small>Found via <a href="{escape(ev["found_via"]["url"])}">{escape(ev["found_via"]["name"])}</a></small>'
+               if ev.get("found_via") else "")
+            + '</td></tr>')
     def options(labels):
         return "".join(f'<option value="{k}">{escape(v)}</option>' for k, v in labels.items())
     feed_rows = "".join(
@@ -137,7 +146,7 @@ body{{font-family:Roboto,system-ui,-apple-system,Segoe UI,sans-serif;margin:2rem
 table{{border-collapse:collapse;width:100%;font-size:.9rem}}th,td{{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid #ddd}}
 th{{background:#f4f4f4;position:sticky;top:0}}td:first-child{{white-space:nowrap}}td span{{color:#444}}tr:target{{background:#fff7d6}}
 .filters{{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0}}label{{font-size:.9rem}}select{{margin-left:.3rem}}
-details{{margin:1rem 0}}ul{{columns:2}}
+details{{margin:1rem 0}}details ul{{columns:2}}td small{{color:#666}}h2{{margin-top:2rem;font-size:1.2rem}}
 </style></head><body>
 <h1>{escape(TITLE)}</h1>
 <p>{escape(DESCRIPTION)}</p>
@@ -153,6 +162,15 @@ details{{margin:1rem 0}}ul{{columns:2}}
 <tbody>
 {chr(10).join(rows)}
 </tbody></table>
+<h2>Credits</h2>
+<p>Each event links to its source. These sources also helped build the data, and events they pointed us to name them under "Found via":</p>
+<ul class="credits">
+<li><a href="https://moz.com/google-algorithm-change">Moz Google Algorithm Update History</a>: the reference list for confirmed Google updates from 2003 to early 2022.</li>
+<li><a href="https://www.searchenginejournal.com/google-algorithm-history/">Search Engine Journal History of Google Algorithm Updates</a>: checked daily for confirmed Google updates.</li>
+<li><a href="https://status.search.google.com/">Google Search Status Dashboard</a>: ranking, indexing and serving incidents from 2022.</li>
+<li><a href="https://momenticmarketing.com/ai-updates">Momentic AI platform updates</a> and <a href="https://models.evertune.ai/">Evertune AI Model Release Tracker</a>: lead lists used during the backfill and checked daily to notice AI platform changes sooner.</li>
+<li>Vendor blogs, changelogs and release notes from Google, Microsoft, OpenAI, Perplexity and Anthropic: <a href="https://github.com/jroakes/search-ai-changepoints/blob/main/specs/03-data-sources.md">full list</a>.</li>
+</ul>
 <script>
 const rows=[...document.querySelectorAll('tbody tr')];
 function apply(){{

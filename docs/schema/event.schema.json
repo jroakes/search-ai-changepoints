@@ -194,6 +194,25 @@
         "pattern": "^https://"
       }
     },
+    "found_via": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url"
+      ],
+      "description": "Credit for the tracker or history that pointed us to this event, when it is not the source page itself. Not a source for the event.",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
     "added": {
       "type": "string",
       "format": "date"
