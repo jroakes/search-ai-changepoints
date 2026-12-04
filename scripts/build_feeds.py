@@ -1,12 +1,12 @@
 """Build the published feed files in docs/ from data/events/.
 
-Outputs:
-    docs/feed.json   JSON Feed 1.1, newest first, with a "_changepoints" block on each item
-    docs/feed.xml    RSS 2.0, newest first
-    docs/events.json plain array of events, oldest first (for scripts and notebooks)
-    docs/events.csv  one row per event (for spreadsheets and dashboards)
-    docs/feeds/      the same JSON Feed and RSS split by platform and by search type
-    docs/index.html  a browsable table with filters
+Outputs (the three data files share one flat set of columns, oldest event first):
+    docs/events.csv   one row per event (spreadsheets, Looker Studio)
+    docs/events.jsonl one JSON object per line (BigQuery and other warehouses)
+    docs/events.json  one JSON array (scripts and notebooks)
+    docs/feed.xml     RSS 2.0, newest first
+    docs/feeds/       RSS split by platform and by search type
+    docs/index.html   a browsable table with filters
 """
 from __future__ import annotations
 
@@ -28,9 +28,25 @@ DESCRIPTION = ("Changepoints for website traffic analysis, 2003 to present: Goog
                "dates on analytics charts. Sources are the companies' own announcements, the Moz and Search "
                "Engine Journal histories for older Google updates, or primary reporting for changes that were "
                "never announced.")
-FIELDS = ["id", "start", "end", "announced", "date_precision", "company", "platforms", "search_types",
-          "products", "category",
-          "impact", "evidence", "regions", "title", "summary", "source_url", "additional_sources"]
+# One flat record per event, with the same column names in events.csv, events.json and events.jsonl.
+# List columns are arrays in JSON and JSONL (REPEATED STRING in BigQuery) and semicolon-joined in CSV.
+COLUMNS = ["event_id", "start_date", "end_date", "announced_date", "date_precision", "title", "summary",
+           "company", "platforms", "search_types", "products", "category", "impact", "evidence", "regions",
+           "source_url", "source_publisher", "other_source_urls", "added_date", "last_verified_date"]
+LIST_COLUMNS = {"platforms", "search_types", "products", "regions", "other_source_urls"}
+
+
+def record(ev: dict) -> dict:
+    return {
+        "event_id": ev["id"], "start_date": ev["start"], "end_date": ev["end"],
+        "announced_date": ev["announced"], "date_precision": ev["date_precision"],
+        "title": ev["title"], "summary": ev["summary"], "company": ev["company"],
+        "platforms": ev["platforms"], "search_types": ev["search_types"], "products": ev["products"],
+        "category": ev["category"], "impact": ev["impact"], "evidence": ev["evidence"], "regions": ev["regions"],
+        "source_url": ev["source"]["url"], "source_publisher": ev["source"].get("publisher", ""),
+        "other_source_urls": ev["additional_sources"], "added_date": ev["added"],
+        "last_verified_date": ev["last_verified"],
+    }
 
 
 def clean(ev: dict) -> dict:
@@ -54,45 +70,6 @@ def content_text(ev: dict) -> str:
              f"Products: {', '.join(ev['products'])}", f"Regions: {', '.join(ev['regions'])}",
              f"Impact: {ev['impact']}", f"Evidence: {ev['evidence']}", f"Source: {ev['source']['url']}"]
     return "\n".join(lines)
-
-
-def build_json_feed(events: list[dict], title: str = TITLE, slug: str = "feed") -> dict:
-    items = []
-    for ev in sorted(events, key=lambda e: (e["start"], e["id"]), reverse=True):
-        items.append({
-            "id": f"{SITE_URL}/#{ev['id']}",
-            "url": ev["source"]["url"],
-            "title": ev["title"],
-            "summary": ev["summary"],
-            "content_text": content_text(ev),
-            "date_published": f"{ev['start']}T12:00:00Z",
-            "date_modified": f"{ev['last_verified']}T12:00:00Z",
-            "tags": [*ev["platforms"], *ev["search_types"], ev["category"]],
-            "_changepoints": {k: ev[k] for k in (
-                "id", "company", "platforms", "search_types", "products", "category", "start", "end", "announced", "date_precision",
-                "evidence", "impact", "regions", "source", "additional_sources", "added", "last_verified")},
-        })
-    return {
-        "version": "https://jsonfeed.org/version/1.1",
-        "title": title,
-        "home_page_url": "https://github.com/jroakes/search-ai-changepoints",
-        "feed_url": f"{SITE_URL}/{slug}.json",
-        "description": DESCRIPTION,
-        "language": "en-US",
-        "authors": [{"name": "JR Oakes", "url": "https://github.com/jroakes"}],
-        "_changepoints": {
-            "event_schema": f"{SITE_URL}/schema/event.schema.json",
-            "data_updated": latest(events),
-            "event_count": len(items),
-            "field_notes": {
-                "url": "primary source for the event",
-                "date_published": "event start date; the time is fixed at noon UTC so the calendar day "
-                                  "is the same in every time zone from UTC-11 to UTC+11",
-                "_changepoints.start": "use this date field for chart overlays",
-            },
-        },
-        "items": items,
-    }
 
 
 def build_rss(events: list[dict], title: str = TITLE, slug: str = "feed") -> str:
@@ -119,16 +96,12 @@ def build_rss(events: list[dict], title: str = TITLE, slug: str = "feed") -> str
     return "\n".join(out)
 
 
-def write_csv(events: list[dict], path: pathlib.Path) -> None:
+def write_csv(records: list[dict], path: pathlib.Path) -> None:
     with path.open("w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(FIELDS)
-        for ev in sorted(events, key=lambda e: (e["start"], e["id"])):
-            w.writerow([ev["id"], ev["start"], ev["end"] or "", ev["announced"], ev["date_precision"],
-                        ev["company"], ";".join(ev["platforms"]), ";".join(ev["search_types"]),
-                        ";".join(ev["products"]), ev["category"], ev["impact"],
-                        ev["evidence"], ";".join(ev["regions"]), ev["title"], ev["summary"],
-                        ev["source"]["url"], ";".join(ev["additional_sources"])])
+        w.writerow(COLUMNS)
+        for r in records:
+            w.writerow([";".join(r[c]) if c in LIST_COLUMNS else ("" if r[c] is None else r[c]) for c in COLUMNS])
 
 
 PLATFORM_LABELS = {"google": "Google", "bing": "Bing", "gemini": "Gemini", "copilot": "Copilot",
@@ -153,14 +126,12 @@ def build_index(events: list[dict]) -> str:
     def options(labels):
         return "".join(f'<option value="{k}">{escape(v)}</option>' for k, v in labels.items())
     feed_rows = "".join(
-        f'<li>{escape(label)}: <a href="feeds/{kind}-{key}.json">JSON Feed</a> &middot; '
-        f'<a href="feeds/{kind}-{key}.xml">RSS</a></li>'
+        f'<li><a href="feeds/{kind}-{key}.xml">{escape(label)}</a></li>'
         for kind, labels in (("platform", PLATFORM_LABELS), ("type", TYPE_LABELS)) for key, label in labels.items())
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(TITLE)}</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="{escape(TITLE)}">
-<link rel="alternate" type="application/feed+json" href="feed.json" title="{escape(TITLE)}">
 <style>
 body{{font-family:Roboto,system-ui,-apple-system,Segoe UI,sans-serif;margin:2rem auto;max-width:1200px;padding:0 1rem;color:#1a1a1a;line-height:1.45}}
 table{{border-collapse:collapse;width:100%;font-size:.9rem}}th,td{{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid #ddd}}
@@ -170,8 +141,8 @@ details{{margin:1rem 0}}ul{{columns:2}}
 </style></head><body>
 <h1>{escape(TITLE)}</h1>
 <p>{escape(DESCRIPTION)}</p>
-<p>All events: <a href="feed.json">JSON Feed</a> &middot; <a href="feed.xml">RSS</a> &middot; <a href="events.csv">CSV</a> &middot; <a href="events.json">JSON array</a> &middot; <a href="https://github.com/jroakes/search-ai-changepoints">Source and specifications</a></p>
-<details><summary>Feeds by platform and search type</summary><ul>{feed_rows}</ul></details>
+<p>Data: <a href="events.csv">CSV</a> &middot; <a href="events.json">JSON</a> &middot; <a href="events.jsonl">JSON Lines</a> &middot; RSS: <a href="feed.xml">all events</a> &middot; <a href="https://github.com/jroakes/search-ai-changepoints">Source, field list and specifications</a></p>
+<details><summary>RSS feeds by platform and search type</summary><ul>{feed_rows}</ul></details>
 <div class="filters">
 <label>Platform<select id="f-platform"><option value="">All</option>{options(PLATFORM_LABELS)}</select></label>
 <label>Search type<select id="f-type"><option value="">All</option>{options(TYPE_LABELS)}</select></label>
@@ -198,25 +169,27 @@ apply();
 
 
 def main() -> None:
-    events = [clean(e) for e in load_events()]
+    events = sorted((clean(e) for e in load_events()), key=lambda e: (e["start"], e["id"]))
+    records = [record(e) for e in events]
     DOCS_DIR.mkdir(exist_ok=True)
     (DOCS_DIR / "schema").mkdir(exist_ok=True)
-    (DOCS_DIR / "feed.json").write_text(json.dumps(build_json_feed(events), indent=2, ensure_ascii=False) + "\n")
-    (DOCS_DIR / "feed.xml").write_text(build_rss(events))
-    (DOCS_DIR / "events.json").write_text(
-        json.dumps(sorted(events, key=lambda e: (e["start"], e["id"])), indent=2, ensure_ascii=False) + "\n")
-    write_csv(events, DOCS_DIR / "events.csv")
-    (DOCS_DIR / "index.html").write_text(build_index(events))
     feeds_dir = DOCS_DIR / "feeds"
     feeds_dir.mkdir(exist_ok=True)
+    # JSON Feed files are no longer published.
+    for old in [DOCS_DIR / "feed.json", *feeds_dir.glob("*.json")]:
+        old.unlink(missing_ok=True)
+
+    (DOCS_DIR / "events.json").write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n")
+    (DOCS_DIR / "events.jsonl").write_text(
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in records))
+    write_csv(records, DOCS_DIR / "events.csv")
+    (DOCS_DIR / "feed.xml").write_text(build_rss(events))
+    (DOCS_DIR / "index.html").write_text(build_index(events))
     groups = [("platform", p, [e for e in events if p in e["platforms"]]) for p in PLATFORMS] + \
              [("type", t, [e for e in events if t in e["search_types"]]) for t in SEARCH_TYPES]
     for kind, value, subset in groups:
         slug = f"feeds/{kind}-{value}"
-        title = f"{TITLE}: {value}"
-        (DOCS_DIR / f"{slug}.json").write_text(
-            json.dumps(build_json_feed(subset, title, slug), indent=2, ensure_ascii=False) + "\n")
-        (DOCS_DIR / f"{slug}.xml").write_text(build_rss(subset, title, slug))
+        (DOCS_DIR / f"{slug}.xml").write_text(build_rss(subset, f"{TITLE}: {value}", slug))
     (DOCS_DIR / ".nojekyll").write_text("")
     schema = pathlib.Path(__file__).resolve().parent.parent / "schema" / "event.schema.json"
     (DOCS_DIR / "schema" / "event.schema.json").write_text(schema.read_text())

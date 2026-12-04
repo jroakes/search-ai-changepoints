@@ -30,9 +30,10 @@ The `Update feed` workflow (`.github/workflows/update.yml`) runs once a day and 
    - the event does not duplicate an existing one.
    It returns `pass`, `fail` or `unsure`. Only `pass` events are written.
 5. **Record.** Every candidate's outcome is appended to `state/decisions.jsonl` with the date, the decision, the reason and any event ids, so the same item is not reviewed twice and every decision can be traced.
-6. **Build.** `scripts/build_feeds.py` rebuilds `docs/feed.json`, `docs/feed.xml`, `docs/events.json`, `docs/events.csv` and `docs/index.html`.
+6. **Build.** `scripts/build_feeds.py` rebuilds the data files (`docs/events.csv`, `docs/events.jsonl`, `docs/events.json`), the RSS feeds (`docs/feed.xml` and `docs/feeds/`) and `docs/index.html`.
 7. **Publish.** The workflow commits the new events, state and feed files to `main`. GitHub Pages serves the `docs/` folder, so the feeds update as soon as the commit lands.
-8. **Escalate.** Candidates marked `needs_review` or `unsure`, and sources that failed to load, are listed in one GitHub issue labeled `needs-review`. A person decides, edits or adds the event by hand, and closes the issue.
+8. **Report.** `scripts/report.py` lists the events added, updated or removed in the run (with the fields that changed), the candidates that need a person, and the sources that failed to load. The report is written to the job summary, the commit message carries its title, and it is posted as a GitHub issue assigned to the repository owner when the run changed events, has items for a person, or falls on a Monday (a weekly check-in, so a quiet week still produces one message). Issues with nothing for a person are labeled `feed-update` and closed right away; issues with review items are also labeled `needs-review` and stay open until a person decides, edits or adds the event by hand, and closes them.
+9. **Failure.** If any step fails, the job opens an issue labeled `job-failed`, assigned to the repository owner, with a link to the job log.
 
 ## Unannounced changes
 
@@ -47,13 +48,13 @@ Add these in the repository under Settings, Secrets and variables, Actions:
 | Name | Type | Required | Use |
 |---|---|---|---|
 | `SCRAPINGBEE_API_KEY` | Secret | Yes | Google searches for the agents, and pages that refuse direct requests |
-| `CHANGEPOINTS_DRAFT_MODEL` | Variable | No | Copilot model for the drafting agent; defaults to `claude-sonnet-5.5` |
-| `CHANGEPOINTS_VERIFY_MODEL` | Variable | No | Copilot model for the checking agent; defaults to `gpt-6.1-sol` |
+| `CHANGEPOINTS_DRAFT_MODEL` | Variable | No | Copilot model for the drafting agent, for example `claude-sonnet-5.5`; defaults to the plan's default model |
+| `CHANGEPOINTS_VERIFY_MODEL` | Variable | No | Copilot model for the checking agent, for example `gpt-6.1-sol`; defaults to the plan's default model |
 | `CHANGEPOINTS_MAX_CANDIDATES` | Variable | No | Most candidates reviewed in one run; defaults to 40 |
 | `CHANGEPOINTS_AGENT_BACKEND` | Variable | No | `copilot` (default) or `anthropic` to use the Claude API instead |
 | `ANTHROPIC_API_KEY` | Secret | Only for `anthropic` | Claude API key when the backend is `anthropic` |
 
-Use a different model for the checking agent than for the drafting agent, so the check does not share the drafting model's blind spots. If Copilot does not recognize a model name, the run continues with Copilot's default model and prints a warning in the job log.
+Copilot Free includes only Copilot's default models and a monthly allowance; premium models such as Claude Sonnet and GPT Sol need a paid Copilot plan. On a paid plan, set the two model variables and use a different model for the checking agent than for the drafting agent, so the check does not share the drafting model's blind spots. If Copilot refuses a model, the run continues with the plan's default model and the job log shows Copilot's reason. If the monthly allowance runs out, agent calls fail, and the affected candidates are listed in the run's issue for a person.
 
 When the agents cannot run, the job still collects candidates, updates Status Dashboard end dates and rebuilds the feed, and it lists the unreviewed candidates in the review issue.
 

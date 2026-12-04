@@ -30,7 +30,9 @@ from common import ROOT, FetchError, fetch  # noqa: E402
 
 BACKEND = (os.environ.get("CHANGEPOINTS_AGENT_BACKEND") or "copilot").lower()
 DEFAULT_MODELS = {
-    "copilot": {"draft": "claude-sonnet-5.5", "verify": "gpt-6.1-sol"},
+    # Empty means the Copilot plan's default model. Copilot Free does not include premium models, so
+    # name models only through CHANGEPOINTS_DRAFT_MODEL / CHANGEPOINTS_VERIFY_MODEL on a paid plan.
+    "copilot": {"draft": "", "verify": ""},
     "anthropic": {"draft": "claude-sonnet-5-5", "verify": "claude-opus-5-5"},
 }
 COPILOT_TIMEOUT = 20 * 60
@@ -110,7 +112,9 @@ def _run_copilot(model: str, system: str, user: str, schema: dict) -> dict:
             prompt + f"\n\nYour previous reply could not be used: {last_error}. Reply with only the JSON object.")
         proc = _copilot_once(model, full)
         if proc.returncode != 0 and model and re.search(r"model", proc.stderr, re.I):
-            print(f"warning: Copilot CLI rejected model {model!r}; using its default model", file=sys.stderr)
+            reason = " ".join(proc.stderr.split())[-300:]
+            print(f"warning: Copilot CLI rejected model {model!r} ({reason}); using its default model",
+                  file=sys.stderr)
             model = ""
             proc = _copilot_once(model, full)
         if proc.returncode != 0:

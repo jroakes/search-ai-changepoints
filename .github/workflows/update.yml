@@ -71,22 +71,45 @@ jobs:
       - name: Build feeds
         run: python scripts/build_feeds.py
 
+      - name: Stage changes
+        run: git add data state docs
+
+      - name: Write the run report
+        id: report
+        run: python scripts/report.py
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data state docs
           if ! git diff --cached --quiet; then
-            git commit -m "Update feed $(date -u +%F)"
+            git commit -m "$(cat work/report_title.txt)"
             git push
           fi
 
-      - name: Open an issue for items that need a person
-        if: always()
+      # Issues are assigned to the repository owner, which sends an email under GitHub's default
+      # notification settings even when the owner is not watching the repository.
+      - name: Open an issue with the run report
+        if: steps.report.outputs.notify == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -s work/needs_review.md ]; then
-            gh label create needs-review --color FBCA04 --description "Feed items for a person to decide" --force
-            gh issue create --title "Feed review $(date -u +%F)" --label needs-review --body-file work/needs_review.md
+          gh label create feed-update --color 0E8A16 --description "Report from the daily update job" --force
+          gh label create needs-review --color FBCA04 --description "Feed items for a person to decide" --force
+          labels="feed-update"
+          if [ "${{ steps.report.outputs.close }}" != "true" ]; then labels="feed-update,needs-review"; fi
+          url=$(gh issue create --title "$(cat work/report_title.txt)" --body-file work/report.md \
+                --label "$labels" --assignee "${{ github.repository_owner }}")
+          if [ "${{ steps.report.outputs.close }}" = "true" ]; then
+            gh issue close "$url" --comment "Nothing in this run needs a person, so this report was closed automatically."
           fi
+
+      - name: Open an issue if the job failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create job-failed --color D73A4A --description "The daily update job failed" --force
+          gh issue create --title "Update job failed $(date -u +%F)" --label job-failed \
+            --assignee "${{ github.repository_owner }}" \
+            --body "The daily update job failed. Job log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

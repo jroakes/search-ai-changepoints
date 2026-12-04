@@ -6,66 +6,73 @@ The feed covers Google Search (including Discover, SGE, AI Overviews, AI Mode an
 
 Every event links to the vendor's own announcement (blog post, changelog, release notes, help center page, status dashboard, or for some older Google updates the official Google Search accounts on X). We do not link to competitors, marketing agencies or general marketing blogs. Two exceptions are labeled in the data: Google updates that Google confirmed but never published a page about link to the Moz or Search Engine Journal update history (`"evidence": "curated"`), and changes a vendor never announced link to primary reporting or the vendor's documentation of what changed (`"evidence": "observed"`).
 
-## Feeds
+## Data files and feeds
 
-| Format | URL | Use |
+The data files hold one row per event with the same columns in every format, so a query written against one works on the others.
+
+| File | URL | Use |
 |---|---|---|
-| JSON Feed 1.1 | https://jroakes.github.io/search-ai-changepoints/feed.json | Feed readers, scripts; full event fields in `_changepoints` |
+| CSV | https://jroakes.github.io/search-ai-changepoints/events.csv | Google Sheets, Looker Studio (formerly Data Studio), Excel, pandas |
+| JSON Lines | https://jroakes.github.io/search-ai-changepoints/events.jsonl | BigQuery and other warehouses (one event per line) |
+| JSON | https://jroakes.github.io/search-ai-changepoints/events.json | Notebooks, scripts and dashboards (one array of events) |
 | RSS 2.0 | https://jroakes.github.io/search-ai-changepoints/feed.xml | Feed readers, Slack and email alerts |
-| CSV | https://jroakes.github.io/search-ai-changepoints/events.csv | Spreadsheets and Looker Studio |
-| JSON array | https://jroakes.github.io/search-ai-changepoints/events.json | Notebooks and dashboards |
 | Web page | https://jroakes.github.io/search-ai-changepoints/ | Browsing with platform, search type and impact filters |
 
-### Feeds filtered by platform or search type
+### Columns
 
-Each platform and search type has its own JSON Feed and RSS feed, so a dashboard or feed reader can subscribe to only the changes that matter for the traffic it shows.
+| Column | Meaning |
+|---|---|
+| `event_id` | Stable identifier: start date plus a slug of the title. |
+| `start_date`, `end_date` | First and last day of the change (YYYY-MM-DD). `end_date` is set for rollouts and outages and empty for permanent changes. Use `start_date` for chart overlays. |
+| `announced_date` | The day the vendor first described the change. |
+| `date_precision` | `day`, `week` or `month`. |
+| `title`, `summary` | What changed, in one line and in one to three sentences. |
+| `company` | Who made the change. |
+| `platforms` | Where the traffic comes from: `google`, `bing`, `gemini`, `copilot`, `chatgpt`, `perplexity`, `claude`. |
+| `search_types` | `traditional-search`, `ai-search`, `ai-assistant` or `developer-api`. |
+| `products` | Products affected, for example `google-ai-overviews` or `chatgpt`. `platforms` and `search_types` are derived from it. |
+| `category` | `ranking-update`, `search-feature`, `retrieval-change`, `model-release`, `availability-expansion`, `ads`, `measurement`, `publisher-controls` or `outage`. |
+| `impact` | `high` when the change is likely to move traffic for many sites, otherwise `medium`. |
+| `evidence` | `announced` by the vendor; `curated` for confirmed Google updates sourced from the Moz or Search Engine Journal history; `observed` when the vendor did not announce the change. |
+| `regions` | `global`, `EU`, or two-letter country codes. |
+| `source_url`, `source_publisher` | The page the event links to and who published it. |
+| `other_source_urls` | Other official pages with dates or detail. |
+| `added_date`, `last_verified_date` | When the event entered the data and when it was last checked. |
 
-| Filter | JSON Feed | RSS |
-|---|---|---|
-| Google | [platform-google.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.json) | [platform-google.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.xml) |
-| Bing | [platform-bing.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.json) | [platform-bing.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.xml) |
-| Gemini | [platform-gemini.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.json) | [platform-gemini.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.xml) |
-| Copilot | [platform-copilot.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-copilot.json) | [platform-copilot.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-copilot.xml) |
-| ChatGPT | [platform-chatgpt.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.json) | [platform-chatgpt.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.xml) |
-| Perplexity | [platform-perplexity.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.json) | [platform-perplexity.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.xml) |
-| Claude | [platform-claude.json](https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.json) | [platform-claude.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.xml) |
-| Traditional search | [type-traditional-search.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.json) | [type-traditional-search.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.xml) |
-| AI search | [type-ai-search.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.json) | [type-ai-search.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.xml) |
-| AI assistant | [type-ai-assistant.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-assistant.json) | [type-ai-assistant.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-assistant.xml) |
-| Developer API | [type-developer-api.json](https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.json) | [type-developer-api.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.xml) |
+`platforms`, `search_types`, `products`, `regions` and `other_source_urls` can hold more than one value. They are arrays in the JSON files (REPEATED STRING columns in BigQuery) and semicolon-separated in the CSV.
 
-The search types are:
+### Search types
 
 - **Traditional search:** ranked results in Google and Bing, including Google Discover.
 - **AI search:** AI answers inside a search engine or answer engine (SGE, AI Overviews, AI Mode, Bing generative search, Copilot Search, Perplexity).
 - **AI assistant:** chat assistants (ChatGPT, the Gemini app, Copilot, Claude).
 - **Developer API:** search and grounding features in developer APIs.
 
+### RSS feeds by platform or search type
+
+| Filter | RSS |
+|---|---|
+| Google | [platform-google.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.xml) |
+| Bing | [platform-bing.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-bing.xml) |
+| Gemini | [platform-gemini.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.xml) |
+| Copilot | [platform-copilot.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-copilot.xml) |
+| ChatGPT | [platform-chatgpt.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-chatgpt.xml) |
+| Perplexity | [platform-perplexity.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.xml) |
+| Claude | [platform-claude.xml](https://jroakes.github.io/search-ai-changepoints/feeds/platform-claude.xml) |
+| Traditional search | [type-traditional-search.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.xml) |
+| AI search | [type-ai-search.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.xml) |
+| AI assistant | [type-ai-assistant.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-assistant.xml) |
+| Developer API | [type-developer-api.xml](https://jroakes.github.io/search-ai-changepoints/feeds/type-developer-api.xml) |
+
 ### Coverage
 
-The backfill runs from November 2003 (the Google Florida update) to today. Google ranking updates come from the Moz update history (confirmed updates only) and the Google Search Status Dashboard, which covers ranking, indexing and serving incidents from February 2022.
+The backfill runs from November 2003 (the Google Florida update) to today. Google ranking updates come from the Moz and Search Engine Journal update histories (confirmed updates only) and the Google Search Status Dashboard, which covers ranking, indexing and serving incidents from February 2022.
 
-## Event fields
+## Using the data
 
-Each event is one file in [data/events/](data/events/), checked against [schema/event.schema.json](schema/event.schema.json).
+### Python or Colab
 
-| Field | Meaning |
-|---|---|
-| `start`, `end` | First and last day of the change. `end` is set for rollouts and outages and null for permanent changes. |
-| `announced` | The day the vendor first described the change. |
-| `date_precision` | `day`, `week` or `month`. |
-| `platforms` | Where the traffic comes from: `google`, `bing`, `gemini`, `copilot`, `chatgpt`, `perplexity`, `claude`. |
-| `search_types` | `traditional-search`, `ai-search`, `ai-assistant` or `developer-api`. |
-| `company`, `products` | Who made the change and which products it affects (for example `google-ai-overviews`, `chatgpt`). `platforms` and `search_types` are derived from `products`. |
-| `category` | `ranking-update`, `search-feature`, `retrieval-change`, `model-release`, `availability-expansion`, `ads`, `measurement`, `publisher-controls` or `outage`. |
-| `impact` | `high` when the change is likely to move traffic for many sites, otherwise `medium`. |
-| `regions` | `global`, `EU`, or two-letter country codes. |
-| `evidence` | `announced` by the vendor; `curated` for confirmed Google updates sourced from the Moz or Search Engine Journal history; `observed` when the vendor did not announce the change. |
-| `source`, `additional_sources` | The vendor's announcement and any other official pages. |
-
-## Overlaying changepoints on a traffic chart
-
-The example below reads a daily sessions export from GA4 (a CSV with `date` and `sessions` columns), loads the feed, and marks high-impact events on the chart. Rollouts with an end date are shaded; single-day changes are drawn as lines.
+The example reads a daily sessions export from Google Analytics 4 (GA4), a CSV with `date` and `sessions` columns, and marks high-impact traditional search events on the chart. Rollouts with an end date are shaded; single-day changes are drawn as lines.
 
 ```python
 import pandas as pd
@@ -73,40 +80,68 @@ import matplotlib.pyplot as plt
 
 traffic = pd.read_csv("ga4_daily_sessions.csv", parse_dates=["date"])
 events = pd.read_csv("https://jroakes.github.io/search-ai-changepoints/events.csv",
-                     parse_dates=["start", "end"])
+                     parse_dates=["start_date", "end_date"])
 
 # Keep high-impact traditional search events inside the chart's date range.
 lo, hi = traffic["date"].min(), traffic["date"].max()
 events = events[(events["impact"] == "high")
                 & events["search_types"].str.contains("traditional-search")
-                & events["start"].between(lo, hi)]
+                & events["start_date"].between(lo, hi)]
 
 fig, ax = plt.subplots(figsize=(14, 5))
 ax.plot(traffic["date"], traffic["sessions"], color="#333")
 for _, ev in events.iterrows():
-    if pd.notna(ev["end"]) and ev["end"] > ev["start"]:
-        ax.axvspan(ev["start"], ev["end"], alpha=0.12, color="tab:blue")
+    if pd.notna(ev["end_date"]) and ev["end_date"] > ev["start_date"]:
+        ax.axvspan(ev["start_date"], ev["end_date"], alpha=0.12, color="tab:blue")
     else:
-        ax.axvline(ev["start"], linestyle="--", linewidth=1, color="tab:red")
-    ax.annotate(ev["title"], (ev["start"], ax.get_ylim()[1]), rotation=90,
+        ax.axvline(ev["start_date"], linestyle="--", linewidth=1, color="tab:red")
+    ax.annotate(ev["title"], (ev["start_date"], ax.get_ylim()[1]), rotation=90,
                 fontsize=7, va="top", ha="right")
 ax.set_ylabel("Sessions")
 plt.tight_layout()
 plt.show()
 ```
 
-Filter on `platforms` or `search_types` to match the traffic you are charting: `traditional-search` events against Google organic sessions, `chatgpt` events against ChatGPT referral sessions, and so on. Both columns hold semicolon-separated values in the CSV. A changepoint on the same date as a traffic shift is a lead to investigate, not proof that the change caused it.
+Match the filter to the traffic you are charting: `traditional-search` events against Google organic sessions, `chatgpt` events against ChatGPT referral sessions, and so on. A changepoint on the same date as a traffic shift is a lead to investigate, not proof that the change caused it.
+
+### Looker Studio
+
+1. In a Google Sheet, put `=IMPORTDATA("https://jroakes.github.io/search-ai-changepoints/events.csv")` in cell A1. Sheets refreshes it about once an hour.
+2. Add the sheet as a data source in Looker Studio and set `start_date` to the Date type.
+3. Blend it with your GA4 source, joining `start_date` to `Date`, and add a count of `event_id` as a second series (bars work well) on the traffic chart. Add filter controls on `platforms`, `search_types` and `impact` (use "contains" for the first two, since a row can list several values).
+
+### BigQuery
+
+```bash
+curl -sO https://jroakes.github.io/search-ai-changepoints/events.jsonl
+bq load --replace --autodetect --source_format=NEWLINE_DELIMITED_JSON your_dataset.changepoints events.jsonl
+```
+
+```sql
+SELECT start_date, title, impact
+FROM your_dataset.changepoints
+WHERE 'google' IN UNNEST(platforms) AND impact = 'high'
+ORDER BY start_date DESC;
+```
 
 ## How the feed stays current
 
-A GitHub Actions job runs every day. It checks the vendor channels in [config/sources.yaml](config/sources.yaml), sends anything new to a drafting agent running on GitHub Copilot, validates the result, and has a second agent check each proposed event against the source page and the inclusion criteria before it is published. Items the agents cannot settle are opened as a GitHub issue for a person. The full process is in [specs/01-update-process.md](specs/01-update-process.md) and the sources are in [specs/03-data-sources.md](specs/03-data-sources.md).
+A GitHub Actions job runs every day. It checks the vendor channels in [config/sources.yaml](config/sources.yaml), sends anything new to a drafting agent running on GitHub Copilot, validates the result, and has a second agent check each proposed event against the source page and the inclusion criteria before it is published. The full process is in [specs/01-update-process.md](specs/01-update-process.md) and the sources are in [specs/03-data-sources.md](specs/03-data-sources.md).
+
+### How you know it ran
+
+- **Email.** Each run that adds or changes events, has items for a person, or falls on a Monday opens a GitHub issue assigned to the repository owner, and GitHub emails the assignee. Reports with nothing to decide are closed as soon as they are opened, so the issue list only shows open items that need a person. A failed run opens a `job-failed` issue the same way.
+- **Report contents.** Each report lists the events added (with date, source link and impact), the events updated and which fields changed, candidates the agents could not settle, and sources that failed to load.
+- **Other places.** The same report is on the job's summary page under Actions, the commit message for each update names the counts, every decision is logged in `state/decisions.jsonl`, and new events appear in the RSS feed.
+
+Emails go out under GitHub's default notification settings (Settings, Notifications, with email turned on for participating). Watching the repository is not required.
 
 ### Setup for the automated job
 
 1. In Settings, Pages, publish from the `main` branch, `/docs` folder.
 2. In Settings, Secrets and variables, Actions, add the secret `SCRAPINGBEE_API_KEY`. The agents use it to search Google and to read pages that refuse direct requests (Perplexity's site does).
 3. The agents run on GitHub Copilot through the Copilot CLI and sign in with the workflow's own token, so no model key is needed. Usage counts against the repository owner's Copilot plan.
-4. Optional: set the variables `CHANGEPOINTS_DRAFT_MODEL` and `CHANGEPOINTS_VERIFY_MODEL` to choose the Copilot models, and `CHANGEPOINTS_MAX_CANDIDATES` to cap each run.
+4. Optional: on a paid Copilot plan, set the variables `CHANGEPOINTS_DRAFT_MODEL` and `CHANGEPOINTS_VERIFY_MODEL` to choose the models (Copilot Free uses its default model). `CHANGEPOINTS_MAX_CANDIDATES` caps each run.
 
 ### Running locally
 
