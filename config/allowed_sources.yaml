@@ -66,7 +66,20 @@ observed_only:
   - acm.org
   - nature.com
 
-# Never allowed, even if a future change to the lists above would match them.
+# Sources the agents may read to check an event's facts, in addition to every domain above.
+# This list does not allow links: an event's source still follows the rules above. Any other
+# agency, tool vendor, marketing blog, newsletter, forum or social media site is not used
+# for checking.
+checking_sources:
+  trusted:                         # enough to confirm or correct a fact
+    - moz.com/google-algorithm-change    # tracked by Moz for more than a decade
+    - searchenginejournal.com            # editorial publication for the search industry
+    - searchengineland.com               # editorial publication for the search industry
+  cross_check_only:                # may point to a problem; confirm it on the vendor's page
+    - momenticmarketing.com/ai-updates
+    - models.evertune.ai
+
+# Never allowed as a link, even if a future change to the lists above would match them.
 # Listed so reviewers can see the intent. The validator checks this list first.
 blocked:
   - searchengineland.com

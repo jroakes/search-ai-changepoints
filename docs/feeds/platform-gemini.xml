@@ -6,7 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-gemini.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Gemini 4 Hydrogen becomes the model behind AI Mode</title>
 <link>https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</link>
@@ -115,7 +115,7 @@ Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/
 </item>
 <item>
 <title>Gemini 3 Flash becomes the default in the Gemini app</title>
-<link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
+<link>https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/</link>
 <description>Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.
 
 Dates: 2025-12-17
@@ -126,7 +126,7 @@ Products: gemini-app
 Regions: global
 Impact: medium
 Evidence: announced
-Source: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</description>
+Source: https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/</description>
 <pubDate>Wed, 17 Dec 2025 12:00:00 +0000</pubDate>
 <guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app</guid>
 <category domain="platform">gemini</category>

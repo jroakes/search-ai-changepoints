@@ -1020,7 +1020,7 @@ Source: https://blog.google/products-and-platforms/products/search/google-ai-mod
 </item>
 <item>
 <title>Gemini 3 Flash becomes the default in the Gemini app</title>
-<link>https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</link>
+<link>https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/</link>
 <description>Gemini 3 Flash replaced Gemini 2.5 Flash as the default model in the Gemini app.
 
 Dates: 2025-12-17
@@ -1031,7 +1031,7 @@ Products: gemini-app
 Regions: global
 Impact: medium
 Evidence: announced
-Source: https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/</description>
+Source: https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/</description>
 <pubDate>Wed, 17 Dec 2025 12:00:00 +0000</pubDate>
 <guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2025-12-17-gemini-3-flash-becomes-the-default-in-the-gemini-app</guid>
 <category domain="platform">gemini</category>
@@ -2303,7 +2303,7 @@ Source: https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD</descrip
 <item>
 <title>Claude 3.5 Sonnet</title>
 <link>https://www.anthropic.com/news/claude-3-5-sonnet</link>
-<description>Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.
+<description>Claude 3.5 Sonnet launched and was available to free users on Claude.ai and the Claude iOS app, with higher rate limits for Pro and Team subscribers.
 
 Dates: 2024-06-20
 Platforms: claude
@@ -2441,9 +2441,9 @@ Source: https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</descrip
 <category domain="category">ranking-update</category>
 </item>
 <item>
-<title>Claude 3 models released</title>
+<title>Claude 3 Opus and Sonnet released</title>
 <link>https://www.anthropic.com/news/claude-3-family</link>
-<description>The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.
+<description>Anthropic announced the Claude 3 models (Haiku, Sonnet and Opus). Opus and Sonnet were available that day in claude.ai and the API, Haiku was due later, and Sonnet became the model behind free claude.ai.
 
 Dates: 2024-03-04
 Platforms: claude

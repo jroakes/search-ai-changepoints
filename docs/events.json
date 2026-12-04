@@ -4227,8 +4227,8 @@
     "end_date": null,
     "announced_date": "2024-03-04",
     "date_precision": "day",
-    "title": "Claude 3 models released",
-    "summary": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.",
+    "title": "Claude 3 Opus and Sonnet released",
+    "summary": "Anthropic announced the Claude 3 models (Haiku, Sonnet and Opus). Opus and Sonnet were available that day in claude.ai and the API, Haiku was due later, and Sonnet became the model behind free claude.ai.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -4251,7 +4251,7 @@
     "found_via_name": null,
     "found_via_url": null,
     "added_date": "2026-12-03",
-    "last_verified_date": "2026-12-03"
+    "last_verified_date": "2026-12-04"
   },
   {
     "event_id": "2024-03-05-google-march-2024-core-update",
@@ -4454,7 +4454,7 @@
     "announced_date": "2024-06-20",
     "date_precision": "day",
     "title": "Claude 3.5 Sonnet",
-    "summary": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.",
+    "summary": "Claude 3.5 Sonnet launched and was available to free users on Claude.ai and the Claude iOS app, with higher rate limits for Pro and Team subscribers.",
     "company": "Anthropic",
     "platforms": [
       "claude"
@@ -4477,7 +4477,7 @@
     "found_via_name": null,
     "found_via_url": null,
     "added_date": "2026-12-03",
-    "last_verified_date": "2026-12-03"
+    "last_verified_date": "2026-12-04"
   },
   {
     "event_id": "2024-06-20-google-june-2024-spam-update",
@@ -6532,13 +6532,13 @@
     "regions": [
       "global"
     ],
-    "source_url": "https://blog.google/products-and-platforms/products/search/google-ai-mode-update-gemini-3-flash/",
+    "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/",
     "source_publisher": "Google",
     "other_source_urls": [],
     "found_via_name": null,
     "found_via_url": null,
     "added_date": "2026-12-03",
-    "last_verified_date": "2026-12-03"
+    "last_verified_date": "2026-12-04"
   },
   {
     "event_id": "2025-12-17-gemini-3-flash-becomes-the-default-model-in-ai-mode",

@@ -1,7 +1,7 @@
 {
   "id": "2024-06-20-claude-3-5-sonnet",
   "title": "Claude 3.5 Sonnet",
-  "summary": "Claude 3.5 Sonnet launched and replaced the default on claude.ai for all plans, free included.",
+  "summary": "Claude 3.5 Sonnet launched and was available to free users on Claude.ai and the Claude iOS app, with higher rate limits for Pro and Team subscribers.",
   "company": "Anthropic",
   "platforms": [
     "claude"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-04"
 }

@@ -69,6 +69,20 @@ The drafting agent runs the searches listed under `observed_scan` in `config/sou
 
 Any domain not listed is rejected by the validator. Add a domain only when it is the vendor's own site or a primary record, and record the reason in the file.
 
+## Sources for checking accuracy
+
+When an agent checks an event's facts, during the daily run or in a full audit, it may read:
+
+| Source | Use |
+|---|---|
+| The vendor's own pages (the domains in `config/allowed_sources.yaml`) | First choice for every fact |
+| Moz Google Algorithm Update History | Trusted. Moz has tracked Google updates for more than a decade |
+| Search Engine Journal | Trusted. Editorial publication for the search industry |
+| Search Engine Land | Trusted. Editorial publication for the search industry |
+| Momentic AI platform updates, Evertune AI Model Release Tracker | Cross-check only. They can point to a possible error, which is then confirmed on the vendor's page |
+
+No other agency, tool vendor, marketing blog, newsletter, forum or social media site is used for checking. When the vendor's page and a trusted source disagree, the vendor's page wins and the disagreement is recorded. This list governs what agents read; what an event may link to is set under "Pages an event may link to" and has not changed.
+
 ## Backfill sources
 
 The first version of the feed was built from:

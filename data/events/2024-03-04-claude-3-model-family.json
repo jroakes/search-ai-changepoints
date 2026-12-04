@@ -1,7 +1,7 @@
 {
   "id": "2024-03-04-claude-3-model-family",
-  "title": "Claude 3 models released",
-  "summary": "The Claude 3 models (Haiku, Sonnet and Opus) launched, and Sonnet became the model behind free claude.ai.",
+  "title": "Claude 3 Opus and Sonnet released",
+  "summary": "Anthropic announced the Claude 3 models (Haiku, Sonnet and Opus). Opus and Sonnet were available that day in claude.ai and the API, Haiku was due later, and Sonnet became the model behind free claude.ai.",
   "company": "Anthropic",
   "platforms": [
     "claude"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-04"
 }
