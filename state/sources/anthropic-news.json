@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T19:01:49+00:00",
+ "checked": "2026-12-04T19:26:20+00:00",
  "lines": [
   "Skip to main content",
   "News",
@@ -10,7 +10,7 @@
   "Try Claude",
   "News",
   "Latest news",
-  "December 3, 2026",
+  "December 4, 2026",
   "Announcements",
   "Nov 9, 2026",
   "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -262,5 +262,5 @@
   "Claude console",
   "© 2026 Anthropic PBC"
  ],
- "sha1": "6c869a591c8036d05c60a4ccd21f9c410eeaaf67"
+ "sha1": "f72327c321f9e9bc70033ab92b9471a1ba74a7c0"
 }

@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-03T19:01:46+00:00",
+ "checked": "2026-12-04T19:26:18+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "ChatGPT Atlas retirement",
   "Get help with saved browser data, privacy, subscriptions, and removing ChatGPT Atlas after its retirement.",
-  "Updated: 20 hours ago",
+  "Updated: 17 hours ago",
   "Overview",
-  "ChatGPT Atlas has been retired and no longer receives updates. This article explains what to do with previously exported data and where to get help if you still need information saved in Atlas.",
+  "ChatGPT Atlas has been retired and no longer receives updates. Learn how to import bookmarks and passwords you previously exported and what to expect if you didn’t export your browser data.",
   "Your Atlas data",
   "Bookmarks:",
   "Bookmarks do not transfer automatically. If you previously exported an HTML bookmarks file, you can import it into another browser.",
@@ -87,5 +87,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "a4e53bf7f0354df5d2bfdf6c6ba2622fd6e630f1"
+ "sha1": "8901257f1aef8e6ee99e8999d8753204121dda08"
 }

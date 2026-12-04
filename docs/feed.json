@@ -13,8 +13,8 @@
   ],
   "_changepoints": {
     "event_schema": "https://jroakes.github.io/search-ai-changepoints/schema/event.schema.json",
-    "data_updated": "2026-12-03",
-    "event_count": 252,
+    "data_updated": "2026-12-04",
+    "event_count": 253,
     "field_notes": {
       "url": "primary source for the event",
       "date_published": "event start date; the time is fixed at noon UTC so the calendar day is the same in every time zone from UTC-11 to UTC+11",
@@ -22,6 +22,50 @@
     }
   },
   "items": [
+    {
+      "id": "https://jroakes.github.io/search-ai-changepoints/#2026-12-02-google-search-live-adds-visual-responses",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "title": "Google Search Live adds visual responses",
+      "summary": "Google is rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web; Google says the global rollout will take place over the coming weeks.",
+      "content_text": "Google is rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web; Google says the global rollout will take place over the coming weeks.\n\nDates: 2026-12-02\nPlatforms: google\nSearch types: ai-search\nCategory: search-feature\nProducts: google-ai-mode\nRegions: global\nImpact: medium\nEvidence: announced\nSource: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date_published": "2026-12-02T12:00:00Z",
+      "date_modified": "2026-12-04T12:00:00Z",
+      "tags": [
+        "google",
+        "ai-search",
+        "search-feature"
+      ],
+      "_changepoints": {
+        "id": "2026-12-02-google-search-live-adds-visual-responses",
+        "company": "Google",
+        "platforms": [
+          "google"
+        ],
+        "search_types": [
+          "ai-search"
+        ],
+        "products": [
+          "google-ai-mode"
+        ],
+        "category": "search-feature",
+        "start": "2026-12-02",
+        "end": null,
+        "announced": "2026-12-02",
+        "date_precision": "day",
+        "evidence": "announced",
+        "impact": "medium",
+        "regions": [
+          "global"
+        ],
+        "source": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publisher": "Google"
+        },
+        "additional_sources": [],
+        "added": "2026-12-04",
+        "last_verified": "2026-12-04"
+      }
+    },
     {
       "id": "https://jroakes.github.io/search-ai-changepoints/#2026-12-01-favorites-replaces-preferred-sources-and-discover-follows",
       "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",

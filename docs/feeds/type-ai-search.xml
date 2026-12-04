@@ -6,7 +6,27 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-ai-search.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Google Search Live adds visual responses</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+<description>Google is rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web; Google says the global rollout will take place over the coming weeks.
+
+Dates: 2026-12-02
+Platforms: google
+Search types: ai-search
+Category: search-feature
+Products: google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</description>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-12-02-google-search-live-adds-visual-responses</guid>
+<category domain="platform">google</category>
+<category domain="search_type">ai-search</category>
+<category domain="category">search-feature</category>
+</item>
 <item>
 <title>Favorites replaces Preferred Sources and Discover follows</title>
 <link>https://blog.google/products-and-platforms/products/search/discovery-updates-insights/</link>

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T19:02:01+00:00",
+ "checked": "2026-12-04T19:26:16+00:00",
  "lines": [
   "> ## AI Agent Context",
   "> - Full documentation index: https://aistudio.google.com/llms.txt",
@@ -7,6 +7,15 @@
   "> - Coding agent skills & setup guide: https://aistudio.google.com/docs/coding-agents.md",
   "# Release notes",
   "This page documents updates to the Gemini API.",
+  "## December 4, 2026 {% id=\"12-04-2026\" %}",
+  "* **Durable implicit caching (SSD) for Gemini 4 models**: Gemini 4 models can",
+  "now store evicted implicit cache prefixes in encrypted durable storage (SSD)",
+  "for up to 12 hours to increase cache hit rates, at no extra storage fee.",
+  "Projects with an approved zero data retention (ZDR) exception remain on",
+  "in-memory caching. See [Implicit caching](/docs/caching#implicit-caching)",
+  "and",
+  "[Zero data retention](/docs/zdr#customer-data-retention-and-achieving-zero-data-retention)",
+  "for details.",
   "## December 3, 2026 {% id=\"12-03-2026\" %}",
   "* **Mid-conversation system instructions (Public Preview)**: The Interactions",
   "API now supports `system_input` steps (`v1beta`). Send new system",
@@ -1329,5 +1338,5 @@
   "settings](/docs/safety-settings) for more details.",
   "* Tuning models is not yet supported for Gemini models (Work in progress)."
  ],
- "sha1": "5f610e4544300c41e8ef0d67c3725409bb21ec40"
+ "sha1": "6a7428eca68857d703640420d5e336aa90f66117"
 }

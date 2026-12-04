@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-google-search-live-adds-visual-responses",
+  "title": "Google Search Live adds visual responses",
+  "summary": "Google is rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web; Google says the global rollout will take place over the coming weeks.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
+  "products": [
+    "google-ai-mode"
+  ],
+  "category": "search-feature",
+  "start": "2026-12-02",
+  "end": null,
+  "announced": "2026-12-02",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-04",
+  "last_verified": "2026-12-04"
+}
