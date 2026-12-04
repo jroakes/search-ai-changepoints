@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T19:26:22+00:00",
+ "checked": "2026-12-04T20:58:46+00:00",
  "lines": [
   "Skip to main content",
   "Product",
@@ -163,6 +163,12 @@
   "Enterprise",
   "Individual",
   "Team",
+  "Dec 4, 2026",
+  "Inference hooks can now check uploaded files",
+  "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
+  "Beta",
+  "Security and compliance",
+  "Claude",
   "Dec 2, 2026",
   "Control mobile app access for your organization",
   "Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.",
@@ -277,12 +283,6 @@
   "Beta",
   "Safeguards",
   "Security and compliance",
-  "Nov 23, 2026",
-  "Earlier Claude Security version retires",
-  "The earlier version of Claude Security is retired, and most Enterprise projects have moved automatically to the latest version.",
-  "Deprecated",
-  "Claude Security",
-  "Security",
   "View more",
   "© 2026 Anthropic PBC",
   "Products",
@@ -497,5 +497,5 @@
   "Italiano",
   "Español"
  ],
- "sha1": "7cb701d90803887c5a6cf3f7114a0ef089cb9954"
+ "sha1": "0b7e3a3ef720db9217f93bd8d092d3137f0be08a"
 }
