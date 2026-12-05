@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T21:59:52+00:00",
+ "checked": "2026-12-05T18:56:44+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -185,6 +185,7 @@
   "Sessions",
   "Run and continue sessions",
   "Events and items",
+  "Memory and history",
   "Manage sessions",
   "Scheduled automations",
   "Automatic review",
@@ -2862,5 +2863,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "b0e6b9f69b5774a342ec1388da8d7f2d49d87674"
+ "sha1": "3fc6d7841d1c5e2ac55ca24415bea0d987d07b84"
 }

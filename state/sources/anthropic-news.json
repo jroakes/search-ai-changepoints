@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T22:00:00+00:00",
+ "checked": "2026-12-05T18:56:57+00:00",
  "lines": [
   "Skip to main content",
   "News",
@@ -10,7 +10,7 @@
   "Try Claude",
   "News",
   "Latest news",
-  "December 4, 2026",
+  "December 5, 2026",
   "Announcements",
   "Nov 9, 2026",
   "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -64,7 +64,7 @@
   "All",
   "Product",
   "Company",
-  "287",
+  "288",
   "ARTICLES",
   "Filter",
   "Most recent",
@@ -72,6 +72,13 @@
   "Description",
   "Category",
   "Date",
+  "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+  "Announcements",
+  "Dec 5, 2026",
+  "Announcements",
+  "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
   "Joint statement on transition to post-quantum cryptography",
   "Security",
   "Dec 2, 2026",
@@ -231,13 +238,6 @@
   "Announcements",
   "Barclays scales Claude to upgrade operations and improve client experience",
   "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
-  "Introducing Claude Sonnet 5.5",
-  "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
-  "Announcements",
-  "Sep 28, 2026",
-  "Announcements",
-  "Introducing Claude Sonnet 5.5",
-  "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
   "See more",
   "Contact us or download our press kit",
   "Press",
@@ -262,5 +262,5 @@
   "Claude console",
   "© 2026 Anthropic PBC"
  ],
- "sha1": "f72327c321f9e9bc70033ab92b9471a1ba74a7c0"
+ "sha1": "2a7c533616f47debfbd2c7522ec452064af7233f"
 }

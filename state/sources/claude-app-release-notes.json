@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T22:00:00+00:00",
+ "checked": "2026-12-05T18:56:58+00:00",
  "lines": [
   "Skip to main content",
   "Product",
@@ -169,6 +169,12 @@
   "Beta",
   "Security and compliance",
   "Claude",
+  "Dec 3, 2026",
+  "Manage the Claude Platform with Terraform",
+  "The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.",
+  "Beta",
+  "Claude Platform",
+  "Claude Managed Agents",
   "Dec 2, 2026",
   "Control mobile app access for your organization",
   "Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.",
@@ -277,12 +283,6 @@
   "Generally available",
   "Claude",
   "Mobile",
-  "Nov 23, 2026",
-  "Enterprise Frontier Safeguards (EFS) is now in public beta",
-  "EFS provides detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.",
-  "Beta",
-  "Safeguards",
-  "Security and compliance",
   "View more",
   "© 2026 Anthropic PBC",
   "Products",
@@ -497,5 +497,5 @@
   "Italiano",
   "Español"
  ],
- "sha1": "0b7e3a3ef720db9217f93bd8d092d3137f0be08a"
+ "sha1": "464943036dd1c171bf50f55e2ecd538511ee96f4"
 }
