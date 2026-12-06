@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-05T18:56:42+00:00",
+ "checked": "2026-12-06T18:51:45+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 16 hours ago",
+  "Updated: 2 days ago",
   "December 4, 2026",
   "Composer predictions for ChatGPT Pro",
   "Composer predictions",
@@ -2790,5 +2790,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "c4c22c13c9ff301a3726474164a3f2298fc7942b"
+ "sha1": "4838ecacd65dc1862a036ab7c0ebcd6317a05b11"
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T18:56:44+00:00",
+ "checked": "2026-12-06T18:51:47+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -867,6 +867,20 @@
   "Upcoming deprecations can be found on the",
   "deprecations page",
   "December, 2026",
+  "Dec 4",
+  "Feature",
+  "v1/organization",
+  "v1/organization/service_tier_settings",
+  "v1/organization/api_key_settings",
+  "Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.",
+  "Manage these settings through the",
+  "Admin API",
+  ", the",
+  "OpenAI CLI",
+  ", supported",
+  "OpenAI SDKs",
+  ", or the",
+  "OpenAI Terraform provider",
   "Dec 3",
   "Feature",
   "Released",
@@ -2863,5 +2877,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "3fc6d7841d1c5e2ac55ca24415bea0d987d07b84"
+ "sha1": "2fc879a70ca9fc4060f7cd17d786879c45f98ea0"
 }
