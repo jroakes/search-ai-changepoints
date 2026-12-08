@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T00:00:24+00:00",
+ "checked": "2026-12-08T22:04:01+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -676,6 +676,7 @@
   "Remote connections",
   "Workspace model availability",
   "Advanced deployment",
+  "Overview",
   "Amazon Bedrock",
   "Google Cloud",
   "GovCloud deployment",
@@ -2892,5 +2893,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "0828c813fe26352e3155eb7b95132cf3c67e9eb2"
+ "sha1": "3539ed8b818cd547d713788381db80afb1d3de9d"
 }

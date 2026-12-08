@@ -1,12 +1,27 @@
 {
- "checked": "2026-12-08T00:00:23+00:00",
+ "checked": "2026-12-08T22:04:00+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 37 minutes ago",
+  "Updated: 3 hours ago",
+  "December 8, 2026",
+  "Email your dot",
+  "You can now give your dot its own email address and send it tasks from your inbox. Forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT.",
+  "For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone.",
+  "You don’t need to connect your inbox. Your dot can only respond to emails and instructions from you.",
+  "To get started, ask your dot to set up an email address, or you can set it up from your dot’s profile on web and desktop.",
+  "Rolling out globally to ChatGPT Pro and Business plans. On Enterprise, email is off by default during the preview. Admins can turn it on for their workspace in Workspace settings.",
+  "Learn more about setting up and using your dot’s email",
+  "Real Estate Agent in ChatGPT",
+  "The Real Estate Agent plugin helps residential real estate agents prepare listing and marketing materials, compare properties, organize deal deadlines, and draft client follow-ups. Find Real Estate Agent in",
+  "Plugins in ChatGPT",
+  ", or browse the",
+  "Real Estate collection",
+  "for related tools.",
+  "Available on web and desktop for ChatGPT Plus, Pro, and ChatGPT Business Standard and Premium. Some workflows require a separate app connection or depend on the tools available in your account.",
   "December 4, 2026",
   "Composer predictions for ChatGPT Pro",
   "Composer predictions",
@@ -2805,5 +2820,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "c77037b90bb13bb9ed5750fc9af577b05c0ca4b6"
+ "sha1": "73736493ddfba6892045180a274b450f47e8fd5f"
 }
