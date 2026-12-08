@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T18:51:58+00:00",
+ "checked": "2026-12-08T00:00:40+00:00",
  "lines": [
   "Skip to main content",
   "Product",
@@ -40,9 +40,12 @@
   "Code Review",
   "Managed Agents",
   "For developers",
+  "Changelog",
   "Claude Academy",
   "Community",
+  "Cookbooks",
   "Developer blog",
+  "Platform Docs",
   "Developer docs",
   "Console",
   "Enterprise",
@@ -163,6 +166,8 @@
   "Enterprise",
   "Individual",
   "Team",
+  "Get updates by RSS",
+  "Copy link",
   "Dec 4, 2026",
   "Inference hooks can now check uploaded files",
   "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
@@ -497,5 +502,5 @@
   "Italiano",
   "Español"
  ],
- "sha1": "464943036dd1c171bf50f55e2ecd538511ee96f4"
+ "sha1": "918cb31f8c0d90b2921eb4d3f87f2beb757ef1e1"
 }

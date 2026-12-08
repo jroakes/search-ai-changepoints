@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T18:51:47+00:00",
+ "checked": "2026-12-08T00:00:24+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -867,6 +867,11 @@
   "Upcoming deprecations can be found on the",
   "deprecations page",
   "December, 2026",
+  "Dec 6",
+  "Update",
+  "Released",
+  "OpenAI Java SDK 5.0",
+  "with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
   "Dec 4",
   "Feature",
   "v1/organization",
@@ -886,6 +891,11 @@
   "Released",
   "Health alerts",
   "which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.",
+  "Dec 2",
+  "Update",
+  "Released",
+  "OpenAI Go SDK 4.0",
+  "with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.",
   "November, 2026",
   "Nov 24",
   "Update",
@@ -908,6 +918,11 @@
   "for the Responses API, pairing select OpenAI models with a harness tailored to clinical questions. When the model uses",
   "web search",
   ", it searches a dedicated index of medical sources.",
+  "Nov 21",
+  "Update",
+  "Released",
+  "OpenAI Ruby SDK 1.0",
+  "with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.",
   "Nov 19",
   "Feature",
   "gpt-live-1.1",
@@ -2877,5 +2892,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "2fc879a70ca9fc4060f7cd17d786879c45f98ea0"
+ "sha1": "0828c813fe26352e3155eb7b95132cf3c67e9eb2"
 }
