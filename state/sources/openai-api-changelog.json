@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T22:04:01+00:00",
+ "checked": "2026-12-10T01:05:49+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -588,6 +588,7 @@
   "Modes",
   "Local environments",
   "Git worktrees",
+  "Dev box",
   "Codex Cloud",
   "Cloud environments",
   "Build with Codex",
@@ -2893,5 +2894,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "3539ed8b818cd547d713788381db80afb1d3de9d"
+ "sha1": "e94878827bc8acac757c287c6d60c53152900e60"
 }

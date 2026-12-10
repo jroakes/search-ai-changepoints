@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-08T22:04:00+00:00",
+ "checked": "2026-12-10T01:05:48+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "Model Release Notes",
   "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.",
-  "Updated: 6 days ago",
+  "Updated: 7 days ago",
   "November 24, 2026",
   "Healthcare model configurations in the OpenAI API",
   "Healthcare model configurations are now available in the OpenAI API. These configurations tailor models such as Astra and Sol for healthcare use cases. When web search is enabled, they can search a dedicated healthcare index to help developers build applications that find, compare, and summarize medical evidence with citations.",
@@ -411,5 +411,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "65dc02b123e63dd948fb8c10ba6438de9aa0f40c"
+ "sha1": "45e0554890d49648716adc307ce8e06a99260a25"
 }

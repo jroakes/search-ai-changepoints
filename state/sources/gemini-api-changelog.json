@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T22:03:57+00:00",
+ "checked": "2026-12-10T01:05:45+00:00",
  "lines": [
   "> ## AI Agent Context",
   "> - Full documentation index: https://aistudio.google.com/llms.txt",
@@ -9,6 +9,16 @@
   "# Release notes",
   "This page documents updates to the Gemini API.",
   "## December 8, 2026 {% id=\"12-08-2026\" %}",
+  "* **Managed Agents Dashboard in Google AI Studio**: Launched the",
+  "[Managed Agents Dashboard](https://aistudio.google.com/agent-dashboard)",
+  "(**Observe > Agents**) to observe, configure, trigger, and debug",
+  "API-deployed Gemini Managed Agents per Google Cloud project. Inspect",
+  "multi-turn **Interactions** (including tool calls and token usage), edit",
+  "**Configuration** inline, manage Cron and Webhook **Triggers** (and run",
+  "scheduled triggers on demand), browse `/workspace` files in **Files &",
+  "environment**, and verify outbound allowlists and bound credentials in",
+  "**Network & credentials**. See the",
+  "[Agents in Google AI Studio guide](/docs/aistudio-agents#managed-agents-dashboard).",
   "* **Gemini Nano Banana 3 (`gemini-nano-banana-3`) generally available (GA)**:",
   "Released [Gemini Nano Banana 3](/docs/models/gemini-nano-banana-3)",
   "(`gemini-nano-banana-3`) on the [paid tier](/docs/billing) (no Free tier)",
@@ -1393,5 +1403,5 @@
   "settings](/docs/safety-settings) for more details.",
   "* Tuning models is not yet supported for Gemini models (Work in progress)."
  ],
- "sha1": "102195a23fc3c558ccbec331ba9709c0b329a41f"
+ "sha1": "1796f392626f9cacacf4d1bcdae944f047465bc6"
 }
