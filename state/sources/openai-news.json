@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T01:05:47+00:00",
+ "checked": "2026-12-11T03:49:32+00:00",
  "seen": [
   "https://openai.com/academy/applications-of-ai",
   "https://openai.com/academy/brainstorming",
@@ -664,6 +664,7 @@
   "https://openai.com/index/higgsfield-longer-videos-voice",
   "https://openai.com/index/hindsight-experience-replay",
   "https://openai.com/index/holiday-extras",
+  "https://openai.com/index/honoring-human-rights-defenders",
   "https://openai.com/index/horizon-1000",
   "https://openai.com/index/how-agents-are-transforming-work",
   "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
@@ -828,6 +829,7 @@
   "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
   "https://openai.com/index/intuit-partnership",
   "https://openai.com/index/investing-in-merge-labs",
+  "https://openai.com/index/investing-in-san-francisco-housing",
   "https://openai.com/index/invideo-ai",
   "https://openai.com/index/invideo-builds-with-gpt-6-astra",
   "https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
@@ -1176,6 +1178,7 @@
   "https://openai.com/index/rakuten-2024",
   "https://openai.com/index/ramp",
   "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai",
   "https://openai.com/index/red-teaming-network",
   "https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2",
   "https://openai.com/index/reimagining-advertising-with-ai",
@@ -1451,6 +1454,7 @@
   "https://openai.com/index/zenken",
   "https://openai.com/index/zico-kolter-joins-openais-board-of-directors",
   "https://openai.com/openai-o1-contributions",
+  "https://openai.com/policies/au-privacy-information",
   "https://openai.com/signals/research/2026q1-update"
  ]
 }

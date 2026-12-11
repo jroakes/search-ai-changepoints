@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T01:06:00+00:00",
+ "checked": "2026-12-11T03:49:41+00:00",
  "lines": [
   "Skip to main content",
   "News",
@@ -10,7 +10,7 @@
   "Try Claude",
   "News",
   "Latest news",
-  "December 10, 2026",
+  "December 11, 2026",
   "Announcements",
   "Nov 9, 2026",
   "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -64,7 +64,7 @@
   "All",
   "Product",
   "Company",
-  "288",
+  "289",
   "ARTICLES",
   "Filter",
   "Most recent",
@@ -72,6 +72,13 @@
   "Description",
   "Category",
   "Date",
+  "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+  "Announcements",
+  "Dec 10, 2026",
+  "Announcements",
+  "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
   "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
   "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
   "Announcements",
@@ -231,13 +238,6 @@
   "Announcements",
   "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
   "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.",
-  "Barclays scales Claude to upgrade operations and improve client experience",
-  "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
-  "Announcements",
-  "Oct 1, 2026",
-  "Announcements",
-  "Barclays scales Claude to upgrade operations and improve client experience",
-  "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
   "See more",
   "Contact us or download our press kit",
   "Press",
@@ -262,5 +262,5 @@
   "Claude console",
   "© 2026 Anthropic PBC"
  ],
- "sha1": "cf3959c45e7e9f30f4e18ed37899040b45b638a1"
+ "sha1": "d3a92f9612b6014d458b548af2f4320ccbae8732"
 }

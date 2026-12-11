@@ -8174,5 +8174,37 @@
     "found_via_url": "https://momenticmarketing.com/ai-updates",
     "added_date": "2026-12-04",
     "last_verified_date": "2026-12-04"
+  },
+  {
+    "event_id": "2026-12-10-google-search-live-visual-responses-expand-globally",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "announced_date": "2026-12-10",
+    "date_precision": "day",
+    "title": "Google Search Live visual responses expand globally",
+    "summary": "Google says Search Live visual responses, including on-screen details and web links alongside voice conversations, are now available in all supported AI Mode locations and languages.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "ai-search"
+    ],
+    "products": [
+      "google-ai-mode"
+    ],
+    "category": "availability-expansion",
+    "impact": "medium",
+    "evidence": "announced",
+    "regions": [
+      "global"
+    ],
+    "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "source_publisher": "Google",
+    "other_source_urls": [],
+    "found_via_name": null,
+    "found_via_url": null,
+    "added_date": "2026-12-11",
+    "last_verified_date": "2026-12-11"
   }
 ]

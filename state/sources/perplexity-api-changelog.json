@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T01:05:58+00:00",
+ "checked": "2026-12-11T03:49:39+00:00",
  "lines": [
   "Documentation Index",
   "Fetch the complete documentation index at:",
@@ -105,6 +105,21 @@
   "Have a feature request? Post it in the",
   "Feature Requests",
   "category on our community forum.",
+  "December 2026",
+  "Agent API",
+  "Features",
+  "Agent API: browser tool",
+  "Add",
+  "{\"type\": \"browser\"}",
+  "tools",
+  "to give the model a web browser. The model opens pages, reads them, clicks, types, takes screenshots, and downloads files. The response records each browser call as an",
+  "mcp_call",
+  "item. With Code Mode, programs make the browser calls.",
+  "The browser has no fee for each call. You pay for the container time at the",
+  "sandbox",
+  "rate and for the model tokens.",
+  "See",
+  "Browser",
   "December 2026",
   "Agent API",
   "Orchestrator API",
@@ -417,7 +432,7 @@
   "Amazon Ergo 1.0 on the Orchestrator API",
   "The Orchestrator API now supports",
   "amazon/ergo-1.0",
-  ". The model has a 1,000,000-token context window and returns up to 131,072 output tokens. It is available at every usage tier. It is not available to organizations with zero data retention enabled, and it does not currently support AI content watermarking (see",
+  ". The model has a 1,000,000-token context window and returns up to 131,072 output tokens. It is available at every usage tier. It does not currently support AI content watermarking (see",
   "AI Content Marking & Detection",
   "Model",
   "Input ($/1M)",
@@ -2586,5 +2601,5 @@
   "Structured Outputs",
   "Citations"
  ],
- "sha1": "998308fed072e212183f4dc1a5ffd247130131cc"
+ "sha1": "7ee35fc77943298efd48d5d34dcfd90dd967fcb8"
 }

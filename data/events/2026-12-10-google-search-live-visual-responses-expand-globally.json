@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-10-google-search-live-visual-responses-expand-globally",
+  "title": "Google Search Live visual responses expand globally",
+  "summary": "Google says Search Live visual responses, including on-screen details and web links alongside voice conversations, are now available in all supported AI Mode locations and languages.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "ai-search"
+  ],
+  "products": [
+    "google-ai-mode"
+  ],
+  "category": "availability-expansion",
+  "start": "2026-12-10",
+  "end": null,
+  "announced": "2026-12-10",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "medium",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "publisher": "Google"
+  },
+  "additional_sources": [],
+  "added": "2026-12-11",
+  "last_verified": "2026-12-11"
+}
