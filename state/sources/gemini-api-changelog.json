@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T03:49:30+00:00",
+ "checked": "2026-12-12T03:42:26+00:00",
  "lines": [
   "> ## AI Agent Context",
   "> - Full documentation index: https://aistudio.google.com/llms.txt",
@@ -8,6 +8,14 @@
   "> - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md",
   "# Release notes",
   "This page documents updates to the Gemini API.",
+  "## December 11, 2026 {% id=\"12-11-2026\" %}",
+  "* **Upcoming Gemini 4 prompt caching updates and pricing changes (effective",
+  "January 12, 2027)**: Starting January 12, 2027, cache writes on all Gemini",
+  "4 models cost 1.25x your service tier's base input rate. In exchange,",
+  "prompt caching becomes more predictable with a default minimum 5-minute TTL",
+  "for the 95% read discount (0.05x). See",
+  "[Upcoming Gemini 4 caching and pricing changes](/docs/caching#gemini-4-caching-pricing-changes)",
+  "for details and how to opt out ahead of time.",
   "## December 10, 2026 {% id=\"12-10-2026\" %}",
   "* **Gemini Transcribe 1 (`gemini-transcribe-1`)**: Released",
   "[Gemini Transcribe 1](/docs/models/gemini-transcribe-1) on the",
@@ -1435,5 +1443,5 @@
   "settings](/docs/safety-settings) for more details.",
   "* Tuning models is not yet supported for Gemini models (Work in progress)."
  ],
- "sha1": "bbe6a2a8125353e2edbe8f59219c9ace2777b7e8"
+ "sha1": "14a5ab7ee9f1ec75f4ff48bf4dd80f213d6f91c2"
 }

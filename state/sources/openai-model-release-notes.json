@@ -1,12 +1,24 @@
 {
- "checked": "2026-12-11T03:49:33+00:00",
+ "checked": "2026-12-12T03:42:28+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "Model Release Notes",
   "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.",
-  "Updated: yesterday",
+  "Updated: 2 minutes ago",
+  "December 11, 2026",
+  "GPT-6.3 Astra in the OpenAI API",
+  "We’re introducing GPT-6.3 Astra in the OpenAI API for demanding work such as coding, analysis, and research.",
+  "Use the model ID and supported endpoints listed in the",
+  "OpenAI model reference",
+  ". Check the reference and",
+  "API pricing",
+  "for supported features, limits, and rates. If you use a managed cloud deployment, check your provider’s model catalog and deployment requirements.",
+  "New healthcare model configurations in the Responses API",
+  "GPT-6.3 Astra Healthcare, GPT-6 Luna Healthcare, and GPT-6.1 Terra Healthcare are now available through the Responses API to eligible customers.",
+  "With web search enabled, these configurations can search a dedicated healthcare index and cite medical evidence. For capabilities, availability, and requirements for handling protected health information, see:",
+  "Healthcare model configurations in the OpenAI API",
   "November 24, 2026",
   "Healthcare model configurations in the OpenAI API",
   "Healthcare model configurations are now available in the OpenAI API. These configurations tailor models such as Astra and Sol for healthcare use cases. When web search is enabled, they can search a dedicated healthcare index to help developers build applications that find, compare, and summarize medical evidence with citations.",
@@ -411,5 +423,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "3dec6ddf1bdec3033bbd6989fe7488e03811adf5"
+ "sha1": "4b12b40f0449c16cb79d8765b0120491370b4e89"
 }

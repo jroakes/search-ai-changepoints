@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T03:49:32+00:00",
+ "checked": "2026-12-12T03:42:28+00:00",
  "seen": [
   "https://openai.com/academy/applications-of-ai",
   "https://openai.com/academy/brainstorming",
@@ -49,6 +49,7 @@
   "https://openai.com/business/customer-stories/intuit",
   "https://openai.com/business/customer-stories/leave-a-nest",
   "https://openai.com/business/customer-stories/momentic",
+  "https://openai.com/business/customer-stories/mozilla-firefox-security",
   "https://openai.com/business/customer-stories/netomi-2026",
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
   "https://openai.com/business/customer-stories/pillsbury",
@@ -767,6 +768,7 @@
   "https://openai.com/index/introducing-gpt-6-1-sol",
   "https://openai.com/index/introducing-gpt-6-1-terra",
   "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+  "https://openai.com/index/introducing-gpt-6-3-astra",
   "https://openai.com/index/introducing-gpt-6-cyber",
   "https://openai.com/index/introducing-gpt-6-sol-and-luna",
   "https://openai.com/index/introducing-gpt-live",

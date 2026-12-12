@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T03:49:43+00:00",
+ "checked": "2026-12-12T03:42:39+00:00",
  "lines": [
   "Claude Platform Docs",
   "Messages",
@@ -38,6 +38,11 @@
   "in the",
   "claude-code",
   "repository.",
+  "December 11, 2026",
+  "The",
+  "Compliance API",
+  "can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See",
+  "Delete a project or file in the new projects experience",
   "December 10, 2026",
   "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See",
   "Classify Claude Enterprise usage and cost with project tags",
@@ -2981,6 +2986,7 @@
   ". The prompt generator helps you guide Claude to generate high-quality prompts tailored to your specific tasks. Read more in our",
   "prompt generator blog post",
   "Was this page helpful?",
+  "December 11, 2026",
   "December 10, 2026",
   "December 9, 2026",
   "December 8, 2026",
@@ -3218,5 +3224,5 @@
   "Usage policy",
   "Console"
  ],
- "sha1": "f37c85881d3e67b9c21bce29b0b24bdd4c729ae5"
+ "sha1": "9f1c2196f8156540864bfc3e8b0c2448737751dd"
 }
