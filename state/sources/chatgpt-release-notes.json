@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-12T03:42:28+00:00",
+ "checked": "2026-12-13T02:16:24+00:00",
  "lines": [
   "OpenAI Support",
   "All Collections",
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 7 hours ago",
+  "Updated: yesterday",
   "December 11, 2026",
   "GPT-6.3 Astra in ChatGPT",
   "We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes.",
@@ -2879,5 +2879,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "e7223d51646beecc0c2ddddfbf34c24e62760232"
+ "sha1": "6d37d6034d6ac25b97b87122ecf7597b3a023a34"
 }
