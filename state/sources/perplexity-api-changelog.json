@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T02:16:32+00:00",
+ "checked": "2026-12-14T02:11:08+00:00",
  "lines": [
   "Documentation Index",
   "Fetch the complete documentation index at:",
@@ -167,6 +167,10 @@
   "POST /orchestrator/v1beta/models/{model}:streamGenerateContent?alt=sse",
   "Count tokens:",
   "POST /orchestrator/v1beta/models/{model}:countTokens",
+  "List models:",
+  "GET /orchestrator/v1beta/models",
+  "Get a model:",
+  "GET /orchestrator/v1beta/models/{model}",
   "The format is stateless and returns text only. It accepts function calling, system instructions,",
   "thinkingConfig.thinkingLevel",
   ", and structured output. Requests that use",
@@ -176,6 +180,11 @@
   "or more, or a non-empty",
   "safetySettings",
   "return HTTP 400.",
+  "List models and get a model return the Google Gemini text models in Google’s format. On",
+  "/v1beta",
+  "paths, a missing or wrong API key returns HTTP 401 in Google’s error envelope with",
+  "status",
+  "UNAUTHENTICATED",
   "See",
   "Google Gemini",
   "generateContent",
@@ -2690,5 +2699,5 @@
   "Structured Outputs",
   "Citations"
  ],
- "sha1": "704bf2cd375a034f121513dd55baeb1509b4621f"
+ "sha1": "2bd4748cc9862451336f297c7543c4026d4ca41f"
 }
