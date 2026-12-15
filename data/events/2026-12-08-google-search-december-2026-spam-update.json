@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-08-google-search-december-2026-spam-update",
+  "title": "Google Search December 2026 spam update",
+  "summary": "Google began improving its automated detection and demotion of spammy pages in Google Search globally and in all languages. Google said the rollout was complete on December 9, 2026.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-12-08",
+  "end": "2026-12-09",
+  "announced": "2026-12-08",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+    "publisher": "Google"
+  },
+  "additional_sources": [
+    "https://developers.google.com/search/docs/appearance/spam-updates"
+  ],
+  "found_via": {
+    "name": "Evertune AI Model Release Tracker",
+    "url": "https://models.evertune.ai/"
+  },
+  "added": "2026-12-15",
+  "last_verified": "2026-12-15"
+}

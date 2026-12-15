@@ -6,7 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Google Search Live visual responses expand globally</title>
 <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
@@ -26,6 +26,27 @@ Source: https://blog.google/products-and-platforms/products/search/search-live-v
 <category domain="platform">google</category>
 <category domain="search_type">ai-search</category>
 <category domain="category">availability-expansion</category>
+</item>
+<item>
+<title>Google Search December 2026 spam update</title>
+<link>https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z</link>
+<description>Google began improving its automated detection and demotion of spammy pages in Google Search globally and in all languages. Google said the rollout was complete on December 9, 2026.
+
+Dates: 2026-12-08 to 2026-12-09
+Platforms: google
+Search types: traditional-search
+Category: ranking-update
+Products: google-search
+Regions: global
+Impact: high
+Evidence: announced
+Source: https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z
+Found via: Evertune AI Model Release Tracker (https://models.evertune.ai/)</description>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-12-08-google-search-december-2026-spam-update</guid>
+<category domain="platform">google</category>
+<category domain="search_type">traditional-search</category>
+<category domain="category">ranking-update</category>
 </item>
 <item>
 <title>Google Search Live adds visual responses</title>

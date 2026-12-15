@@ -8176,6 +8176,40 @@
     "last_verified_date": "2026-12-04"
   },
   {
+    "event_id": "2026-12-08-google-search-december-2026-spam-update",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "announced_date": "2026-12-08",
+    "date_precision": "day",
+    "title": "Google Search December 2026 spam update",
+    "summary": "Google began improving its automated detection and demotion of spammy pages in Google Search globally and in all languages. Google said the rollout was complete on December 9, 2026.",
+    "company": "Google",
+    "platforms": [
+      "google"
+    ],
+    "search_types": [
+      "traditional-search"
+    ],
+    "products": [
+      "google-search"
+    ],
+    "category": "ranking-update",
+    "impact": "high",
+    "evidence": "announced",
+    "regions": [
+      "global"
+    ],
+    "source_url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+    "source_publisher": "Google",
+    "other_source_urls": [
+      "https://developers.google.com/search/docs/appearance/spam-updates"
+    ],
+    "found_via_name": "Evertune AI Model Release Tracker",
+    "found_via_url": "https://models.evertune.ai/",
+    "added_date": "2026-12-15",
+    "last_verified_date": "2026-12-15"
+  },
+  {
     "event_id": "2026-12-10-google-search-live-visual-responses-expand-globally",
     "start_date": "2026-12-10",
     "end_date": null,
