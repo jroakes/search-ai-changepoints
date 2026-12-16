@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T07:55:40+00:00",
+ "checked": "2026-12-16T04:51:46+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -133,6 +133,7 @@
   "Google Cloud",
   "Resources",
   "Changelog",
+  "Tokenizer",
   "Deprecations",
   "Supported countries",
   "OpenAI Crawlers",
@@ -394,6 +395,7 @@
   "Connect and test your plugin",
   "Submit and publish",
   "Submit desktop-only plugins",
+  "Plugin analytics",
   "Submission error reference",
   "Conversion specs",
   "Restaurant reservation spec",
@@ -875,6 +877,7 @@
   "Google Cloud",
   "Resources",
   "Changelog",
+  "Tokenizer",
   "Deprecations",
   "Supported countries",
   "OpenAI Crawlers",
@@ -2964,5 +2967,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "78a4ea032365b6a767376883048f96135aa88253"
+ "sha1": "3db17b8113d35e31e92f57ff086f2378c3d1fbc7"
 }

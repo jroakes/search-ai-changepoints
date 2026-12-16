@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T02:11:10+00:00",
+ "checked": "2026-12-16T04:52:00+00:00",
  "lines": [
   "Products",
   "Business",
@@ -230,6 +230,8 @@
   "Research journal",
   "Learn more about the research we do",
   "View all research",
+  "Dec 14, 2026",
+  "Collaboration beats routing",
   "Nov 18, 2026",
   "Self-improving skills",
   "Nov 16, 2026",
@@ -242,8 +244,6 @@
   "BrowseSafe++: Building stronger defenses against real-world prompt injection",
   "Oct 21, 2026",
   "A good teacher meets the student where they are",
-  "Oct 12, 2026",
-  "Building shared workspaces for people and agents",
   "Join us in building what comes next.",
   "Apply to Perplexity Frontier Research.",
   "Apply now",
@@ -264,20 +264,24 @@
   "Solutions",
   "By Size",
   "Enterprise",
+  "Growing Businesses",
   "By Industry",
   "Finance",
   "Legal",
-  "Consulting",
   "Healthcare",
+  "Consulting",
   "Tech",
-  "Government",
   "Education",
   "E-commerce",
   "Advertising",
+  "Government",
   "By Team",
   "Marketing",
   "Sales",
   "Product",
+  "Security",
+  "People",
+  "Data Science",
   "Pricing",
   "Pro",
   "Max",
@@ -303,5 +307,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "f1c07a86ae41fad6f1760e179b9a4beef92e811d"
+ "sha1": "ac1033d6bed04cddfb1e2679f2095f9aa65e99d1"
 }
