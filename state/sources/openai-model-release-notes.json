@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T04:51:45+00:00",
+ "checked": "2026-12-16T20:01:53+00:00",
  "lines": [
   "OpenAI Support",
   "Language",
@@ -9,7 +9,7 @@
   "ChatGPT",
   "Model Release Notes",
   "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.",
-  "Updated: 3 days ago",
+  "Updated: 4 days ago",
   "December 11, 2026",
   "GPT-6.3 Astra in the OpenAI API",
   "We’re introducing GPT-6.3 Astra in the OpenAI API for demanding work such as coding, analysis, and research.",
@@ -426,5 +426,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "24013283f30eb9fd26a73b52343d8289f5f32ebd"
+ "sha1": "9f4584ae43d5d4c4c9e74ac5daf0b10de0874bed"
 }

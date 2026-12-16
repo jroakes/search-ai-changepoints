@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T04:52:02+00:00",
+ "checked": "2026-12-16T20:02:10+00:00",
  "seen": [
   "anthropic-claude-code-review-ga-2026",
   "anthropic-claude-design-2026",
@@ -43,9 +43,11 @@
   "deepseek-v4-2026",
   "deepseek-v4-ga-2026",
   "deepseek-v41flash-1017-2026",
+  "deepseek-v41flash-1214-2026",
   "deepseek-v4flash-0731-2026",
   "deepseek-v4pro-0813-2026",
   "google-gemini-agent-for-work-2026",
+  "google-gemini-agent-redesigned-2026",
   "google-gemini-omni-flash-2026",
   "google-gemini15flash8b-2024",
   "google-gemini20flash-exp-2024",

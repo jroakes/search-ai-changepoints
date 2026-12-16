@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T02:11:04+00:00",
+ "checked": "2026-12-16T20:01:56+00:00",
  "lines": [
   "Products",
   "Business",
@@ -444,20 +444,24 @@
   "Solutions",
   "By Size",
   "Enterprise",
+  "Growing Businesses",
   "By Industry",
   "Finance",
   "Legal",
-  "Consulting",
   "Healthcare",
+  "Consulting",
   "Tech",
-  "Government",
   "Education",
   "E-commerce",
   "Advertising",
+  "Government",
   "By Team",
   "Marketing",
   "Sales",
   "Product",
+  "Security",
+  "People",
+  "Data Science",
   "Pricing",
   "Pro",
   "Max",
@@ -483,5 +487,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "1d9c957acf894cf97a40cde4b1f73441d67e82f5"
+ "sha1": "3d4a380fb4bd8a657cb216a908b79d0e1b9d7b33"
 }

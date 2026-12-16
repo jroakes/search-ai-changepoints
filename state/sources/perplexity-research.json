@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T04:52:00+00:00",
+ "checked": "2026-12-16T20:02:08+00:00",
  "lines": [
   "Products",
   "Business",
@@ -230,6 +230,10 @@
   "Research journal",
   "Learn more about the research we do",
   "View all research",
+  "Dec 16, 2026",
+  "Perplexity Guardian 1 Decider for cybersecurity",
+  "Dec 16, 2026",
+  "Hydra: Scaling multi-agent reinforcement learning for research",
   "Dec 14, 2026",
   "Collaboration beats routing",
   "Nov 18, 2026",
@@ -240,10 +244,6 @@
   "Perplexity Decider",
   "Nov 11, 2026",
   "Escaping SPACE: Part II",
-  "Nov 2, 2026",
-  "BrowseSafe++: Building stronger defenses against real-world prompt injection",
-  "Oct 21, 2026",
-  "A good teacher meets the student where they are",
   "Join us in building what comes next.",
   "Apply to Perplexity Frontier Research.",
   "Apply now",
@@ -307,5 +307,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "ac1033d6bed04cddfb1e2679f2095f9aa65e99d1"
+ "sha1": "21c998290a17a7f332d6a843eae9d0592729b667"
 }

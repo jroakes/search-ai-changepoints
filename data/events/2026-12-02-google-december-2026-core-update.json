@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-02-google-december-2026-core-update",
+  "title": "Google December 2026 core update",
+  "summary": "Google said the update changes how Search assesses relevant content, including content addressing complex questions, and improves personalized results for users who enable personalization.",
+  "company": "Google",
+  "platforms": [
+    "google"
+  ],
+  "search_types": [
+    "traditional-search"
+  ],
+  "products": [
+    "google-search"
+  ],
+  "category": "ranking-update",
+  "start": "2026-12-02",
+  "end": null,
+  "announced": "2026-11-24",
+  "date_precision": "day",
+  "evidence": "announced",
+  "impact": "high",
+  "regions": [
+    "global"
+  ],
+  "source": {
+    "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+    "publisher": "Google"
+  },
+  "additional_sources": [
+    "https://developers.google.com/search/updates/core-updates"
+  ],
+  "added": "2026-12-16",
+  "last_verified": "2026-12-16"
+}
