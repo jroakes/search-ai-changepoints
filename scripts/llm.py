@@ -9,7 +9,7 @@ Two backends, chosen with CHANGEPOINTS_AGENT_BACKEND:
                        scripts/tools.py and may also use the CLI's own web_fetch tool.
     anthropic          Claude API with server-side web search and web fetch. Needs ANTHROPIC_API_KEY.
 
-Models: CHANGEPOINTS_DRAFT_MODEL and CHANGEPOINTS_VERIFY_MODEL. Use different models for the two
+Models: CHANGEPOINTS_TRIAGE_MODEL, CHANGEPOINTS_DRAFT_MODEL and CHANGEPOINTS_VERIFY_MODEL. Use different models for the two
 roles so the checking agent does not share the drafting model's blind spots. If the Copilot CLI
 rejects a model name, the run is repeated with the CLI's default model and a warning is printed.
 """
@@ -32,8 +32,8 @@ BACKEND = (os.environ.get("CHANGEPOINTS_AGENT_BACKEND") or "copilot").lower()
 DEFAULT_MODELS = {
     # Empty means the Copilot plan's default model. Copilot Free does not include premium models, so
     # name models only through CHANGEPOINTS_DRAFT_MODEL / CHANGEPOINTS_VERIFY_MODEL on a paid plan.
-    "copilot": {"draft": "", "verify": ""},
-    "anthropic": {"draft": "claude-sonnet-5-5", "verify": "claude-opus-5-5"},
+    "copilot": {"triage": "", "draft": "", "verify": ""},
+    "anthropic": {"triage": "claude-haiku-5-5", "draft": "claude-sonnet-5-5", "verify": "claude-opus-5-5"},
 }
 COPILOT_TIMEOUT = 20 * 60
 

@@ -10,7 +10,7 @@ Check each item below. Open the source URL yourself with fetch_page or web_fetch
 6. summary_accurate: The title and summary are factual, in plain words, written fresh rather than copied from the page, and free of predictions about traffic.
 7. follows_style: No em dashes, emojis, first person, hype words, or the word "honest". Title under 100 characters and names the product.
 
-Return pass only if every check is true. Return fail when any check is clearly false. Return unsure when the source could not be loaded or the evidence is ambiguous; a person will review it. List each problem in plain words.
+No person reviews your verdict. Return pass only if every check is true. Return fail when any check is false, including when the evidence is too weak to show that a check is true. Return unsure only when you could not load the source page at all; the job will try again in a later run. List each problem in plain words.
 
 Today's date: {today}
 

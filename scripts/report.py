@@ -1,15 +1,12 @@
 """Write the report for one update run.
 
 Run after `git add data state docs` and before the commit. Reads the staged changes to data/events,
-work/summary.json (from agent.py) and work/needs_review.md, and writes:
+work/summary.json (from agent.py) and work/notes.md, and writes:
 
-    work/report.md        the issue body and job summary
-    work/report_title.txt the issue title and commit message
+    work/report.md        the job summary
+    work/report_title.txt the commit message
 
-It also sets GitHub Actions outputs:
-    notify  true when the run added, changed or removed events, has items for a person, or is the
-            weekly check-in (Mondays), so a quiet week still produces one message
-    close   true when nothing needs a person, so the issue can be closed after it is created
+The report is informational. Nothing in it waits on a person.
 """
 from __future__ import annotations
 
@@ -57,9 +54,8 @@ def main() -> int:
     today = dt.datetime.now(dt.timezone.utc).date()
     summary_path = WORK_DIR / "summary.json"
     summary = json.loads(summary_path.read_text()) if summary_path.exists() else {}
-    review_path = WORK_DIR / "needs_review.md"
-    review_md = review_path.read_text().strip() if review_path.exists() else ""
-    review_count = sum(1 for line in review_md.splitlines() if line.startswith("- "))
+    notes_path = WORK_DIR / "notes.md"
+    notes_md = notes_path.read_text().strip() if notes_path.exists() else ""
 
     changes = staged_event_changes()
     added = [json.loads((ROOT / p).read_text()) for p in changes["A"]]
@@ -69,8 +65,6 @@ def main() -> int:
     title = f"Feed update {today}: {len(added)} added, {len(updated)} updated"
     if removed:
         title += f", {len(removed)} removed"
-    if review_count:
-        title += f", {review_count} to review"
 
     run_url = ""
     if os.environ.get("GITHUB_RUN_ID"):
@@ -78,8 +72,10 @@ def main() -> int:
                    f"{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}")
 
     lines = [f"# {title}", ""]
-    lines.append(f"Candidates reviewed: {summary.get('reviewed', 0)}. Skipped as out of scope or duplicate: "
-                 f"{summary.get('skipped', 0)}. Left for the next run: {summary.get('deferred', 0)}.")
+    lines.append(f"Set aside in the first pass: {summary.get('triaged_out', 0)}. Reviewed in full: "
+                 f"{summary.get('reviewed', 0)}. Skipped after review: {summary.get('skipped', 0)}. "
+                 f"Carried to the next run: {summary.get('retry', 0) + summary.get('deferred', 0)}. "
+                 f"Skipped after three unsettled runs: {summary.get('gave_up', 0)}.")
     if run_url:
         lines.append(f"Job log: {run_url}")
     lines.append("")
@@ -91,9 +87,9 @@ def main() -> int:
         lines.append("")
     if removed:
         lines += ["## Removed", "", *[f"- {i}" for i in removed], ""]
-    if review_md:
-        lines += [review_md, ""]
-    if not (added or updated or removed or review_md):
+    if notes_md:
+        lines += [notes_md, ""]
+    if not (added or updated or removed):
         lines += ["No events were added or changed in this run.", ""]
     lines.append("Every decision, including skipped candidates and the reason, is logged in "
                  "`state/decisions.jsonl`.")
@@ -103,12 +99,6 @@ def main() -> int:
     (WORK_DIR / "report.md").write_text(report)
     (WORK_DIR / "report_title.txt").write_text(title + "\n")
 
-    weekly = today.isoweekday() == 1
-    notify = bool(added or updated or removed or review_md or weekly)
-    close = notify and not review_md
-    if os.environ.get("GITHUB_OUTPUT"):
-        with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
-            fh.write(f"notify={str(notify).lower()}\nclose={str(close).lower()}\n")
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
             fh.write(report)
