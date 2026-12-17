@@ -1,5 +1,7 @@
 name: Update feed
 
+# Runs every day with no person in the loop. Each run decides every candidate itself (add, update or
+# skip), and the only issue it opens is for a failed job. See specs/01-update-process.md.
 on:
   schedule:
     - cron: "41 10 * * *"
@@ -60,6 +62,7 @@ jobs:
           SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
           CHANGEPOINTS_AGENT_BACKEND: ${{ vars.CHANGEPOINTS_AGENT_BACKEND }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CHANGEPOINTS_TRIAGE_MODEL: ${{ vars.CHANGEPOINTS_TRIAGE_MODEL }}
           CHANGEPOINTS_DRAFT_MODEL: ${{ vars.CHANGEPOINTS_DRAFT_MODEL }}
           CHANGEPOINTS_VERIFY_MODEL: ${{ vars.CHANGEPOINTS_VERIFY_MODEL }}
           CHANGEPOINTS_MAX_CANDIDATES: ${{ vars.CHANGEPOINTS_MAX_CANDIDATES }}
@@ -74,8 +77,7 @@ jobs:
       - name: Stage changes
         run: git add data state docs
 
-      - name: Write the run report
-        id: report
+      - name: Write the run report to the job summary
         run: python scripts/report.py
 
       - name: Commit changes
@@ -85,23 +87,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "$(cat work/report_title.txt)"
             git push
-          fi
-
-      # Issues are assigned to the repository owner, which sends an email under GitHub's default
-      # notification settings even when the owner is not watching the repository.
-      - name: Open an issue with the run report
-        if: steps.report.outputs.notify == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create feed-update --color 0E8A16 --description "Report from the daily update job" --force
-          gh label create needs-review --color FBCA04 --description "Feed items for a person to decide" --force
-          labels="feed-update"
-          if [ "${{ steps.report.outputs.close }}" != "true" ]; then labels="feed-update,needs-review"; fi
-          url=$(gh issue create --title "$(cat work/report_title.txt)" --body-file work/report.md \
-                --label "$labels" --assignee "${{ github.repository_owner }}")
-          if [ "${{ steps.report.outputs.close }}" = "true" ]; then
-            gh issue close "$url" --comment "Nothing in this run needs a person, so this report was closed automatically."
           fi
 
       - name: Open an issue if the job failed

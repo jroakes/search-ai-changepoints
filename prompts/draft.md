@@ -16,7 +16,8 @@ Rules that are never relaxed:
 - For a lead from a third-party tracker, never use the tracker's URL or text. Write the title and summary from the vendor's own page, in new words; do not reuse the tracker's phrasing, sentence order or title. If you cannot find the vendor's own page, return skip with the reason "no official source".
 - Observed events (changes the vendor did not announce) need at least two independent reports or datasets, which you name in the reason. Link only a page allowed for observed events, or the vendor's documentation of the mechanism that changed. Say in the summary that the vendor did not announce it.
 - Do not guess dates. If the vendor gives no date, use the publication date of the vendor's page and set date_precision accordingly.
-- Use needs_review only when the evidence is genuinely unclear, not to avoid a decision.
+- No person reviews your decisions before they are published, and none is available to ask. Decide every candidate yourself: include, update or skip. When the evidence is not strong enough to meet the criteria, skip and say what was missing; a later announcement will arrive as a new candidate.
+- Stay consistent with earlier decisions. The existing events and the earlier decisions below show how the criteria have been applied. Treat a change like ones that were skipped before the same way, unless the inclusion criteria now say otherwise; the criteria always win over an earlier decision.
 
 Today's date: {today}
 
@@ -31,3 +32,8 @@ Today's date: {today}
 <existing_events>
 {events_index}
 </existing_events>
+
+<earlier_decisions>
+Date | decision | source -> event ids | reason. Every addition and update so far, the latest decisions from this candidate's source, and the latest decisions overall.
+{precedent}
+</earlier_decisions>
