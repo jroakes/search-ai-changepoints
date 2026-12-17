@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T20:01:50+00:00",
+ "checked": "2026-12-17T16:54:49+00:00",
  "lines": [
   "> ## AI Agent Context",
   "> - Full documentation index: https://aistudio.google.com/llms.txt",
@@ -25,9 +25,9 @@
   "* **Gemini Live Duplex 1 (`gemini-live-duplex-1`)**: Released",
   "[Gemini Live Duplex 1](/docs/models/gemini-live-duplex-1) on `v1beta` via",
   "the [Live Interactions API](/docs/live-api/live-interactions)",
-  "(WebRTC and WebSocket only; limited Free Tier trial quotas on the Gemini",
-  "API, paid API key required in Google AI Studio, tiered concurrent-session",
-  "caps, not for always-on applications). Listens, sees live 1 FPS camera or",
+  "(WebRTC and WebSocket only; available on both the Free and Paid tiers with",
+  "tiered concurrent-session caps, not for always-on",
+  "applications). Listens, sees live 1 FPS camera or",
   "screen video, thinks asynchronously, and speaks on one continuous",
   "full-duplex timeline with natural backchannels and smooth barge-in. Read the",
   "[Full-duplex guide](/docs/live-api/duplex),",
@@ -1534,5 +1534,5 @@
   "settings](/docs/safety-settings) for more details.",
   "* Tuning models is not yet supported for Gemini models (Work in progress)."
  ],
- "sha1": "b1493d7e4237cb157922172565a985b63946ee65"
+ "sha1": "73f5018ee92645a65a7c0f5404c69dea9d4ccb43"
 }

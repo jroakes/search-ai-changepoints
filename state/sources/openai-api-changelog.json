@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T20:01:54+00:00",
+ "checked": "2026-12-17T16:54:52+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -141,12 +141,6 @@
   "Legacy APIs",
   "Migrate from Agent Builder",
   "Migrate from Evals",
-  "Fine-tuning",
-  "Optimization cycle",
-  "Supervised fine-tuning",
-  "Vision fine-tuning",
-  "Best practices",
-  "Graders",
   "Assistants API",
   "Migration guide",
   "Model catalog",
@@ -388,6 +382,7 @@
   "Add events to your MCP server (optional)",
   "Extensions",
   "Authenticate users",
+  "Managed authorization",
   "Build skills",
   "Package your plugin",
   "Examples",
@@ -885,12 +880,6 @@
   "Legacy APIs",
   "Migrate from Agent Builder",
   "Migrate from Evals",
-  "Fine-tuning",
-  "Optimization cycle",
-  "Supervised fine-tuning",
-  "Vision fine-tuning",
-  "Best practices",
-  "Graders",
   "Assistants API",
   "Migration guide",
   "Changelog",
@@ -3003,5 +2992,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "4622158958616ddb8a5b5768437a75da74ec0bd0"
+ "sha1": "7336818140a1699d0931a2335bb154b37ad6e715"
 }
