@@ -8080,7 +8080,7 @@
     "announced_date": "2026-11-23",
     "date_precision": "day",
     "title": "GPT-6.2 Sol becomes the main chat model for paid plans",
-    "summary": "OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. Free and Go users stayed on GPT-6 Luna.",
+    "summary": "OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users.",
     "company": "OpenAI",
     "platforms": [
       "chatgpt"
@@ -8105,7 +8105,7 @@
     "found_via_name": null,
     "found_via_url": null,
     "added_date": "2026-12-03",
-    "last_verified_date": "2026-12-03"
+    "last_verified_date": "2026-12-17"
   },
   {
     "event_id": "2026-12-01-favorites-replaces-preferred-sources-and-discover-follows",

@@ -6,7 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Google Search Live visual responses expand globally</title>
 <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
@@ -113,7 +113,7 @@ Source: https://blog.google/products-and-platforms/products/search/discovery-upd
 <item>
 <title>GPT-6.2 Sol becomes the main chat model for paid plans</title>
 <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
-<description>OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. Free and Go users stayed on GPT-6 Luna.
+<description>OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users.
 
 Dates: 2026-11-23
 Platforms: chatgpt

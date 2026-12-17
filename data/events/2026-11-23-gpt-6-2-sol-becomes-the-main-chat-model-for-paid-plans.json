@@ -1,7 +1,7 @@
 {
   "id": "2026-11-23-gpt-6-2-sol-becomes-the-main-chat-model-for-paid-plans",
   "title": "GPT-6.2 Sol becomes the main chat model for paid plans",
-  "summary": "OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users. Free and Go users stayed on GPT-6 Luna.",
+  "summary": "OpenAI made a chat version of GPT-6.2 Sol the model in the main ChatGPT chat for Plus, Pro, Business and Enterprise users.",
   "company": "OpenAI",
   "platforms": [
     "chatgpt"
@@ -30,5 +30,5 @@
     "https://help.openai.com/en/articles/9624314-model-release-notes"
   ],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-17"
 }
