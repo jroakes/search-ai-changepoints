@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T20:01:56+00:00",
+ "checked": "2026-12-17T21:46:42+00:00",
  "lines": [
   "Products",
   "Business",
@@ -418,7 +418,7 @@
   "Add trusted, cited search and research to builds.",
   "Start building",
   "Follow us",
-  "Frequently asked questions",
+  "FAQs",
   "What is Perplexity?",
   "Perplexity is an AI answer engine that researches the open web in real time and returns concise, cited answers. Underneath, it routes queries across multiple frontier models so each question is handled by the model best suited for it.",
   "How can I use Perplexity?",
@@ -459,6 +459,7 @@
   "Marketing",
   "Sales",
   "Product",
+  "Engineering",
   "Security",
   "People",
   "Data Science",
@@ -487,5 +488,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "3d4a380fb4bd8a657cb216a908b79d0e1b9d7b33"
+ "sha1": "e90c5c016b4861e85f609333a9526cd6936a03a2"
 }

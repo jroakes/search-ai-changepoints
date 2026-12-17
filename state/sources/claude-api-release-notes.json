@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T16:55:05+00:00",
+ "checked": "2026-12-17T21:46:52+00:00",
  "lines": [
   "Skip to content",
   "Claude Platform Docs",
@@ -144,6 +144,13 @@
   "in the",
   "claude-code",
   "repository.",
+  "December 17, 2026",
+  "Approved companies can now offer",
+  "Enterprise Frontier Safeguards",
+  "(EFS) to their own eligible customers. Offering EFS is in beta. See",
+  "Offer Enterprise Frontier Safeguards to your customers",
+  "and the",
+  "platforms where it’s available",
   "December 16, 2026",
   "OpenTelemetry export",
   "is out of beta, and the telemetry destinations API no longer requires the",
@@ -435,6 +442,9 @@
   "says what to set for",
   "speed",
   "with server-side fallback and with the SDK middleware.",
+  "November 24, 2026",
+  "We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud’s Agent Platform. Setting a key or bucket needs Anthropic’s approval. See",
+  "Set a project’s keys and buckets",
   "November 23, 2026",
   "A fix is live for an undercount of web searches in the",
   "List User Activity",
@@ -3206,6 +3216,7 @@
   "Open as Markdown",
   "Share page",
   "Link copied",
+  "December 17, 2026",
   "December 16, 2026",
   "December 15, 2026",
   "December 14, 2026",
@@ -3217,6 +3228,7 @@
   "December 3, 2026",
   "December 1, 2026",
   "November 30, 2026",
+  "November 24, 2026",
   "November 23, 2026",
   "November 20, 2026",
   "November 17, 2026",
@@ -3436,5 +3448,5 @@
   "Usage policy",
   "Log in"
  ],
- "sha1": "3518abf0a0dccc10e96b88bd4fc9706c1458629e"
+ "sha1": "b5f9bd0548a19bb64e05196f3d07136f7ed19765"
 }

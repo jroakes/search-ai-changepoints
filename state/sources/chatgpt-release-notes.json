@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T16:54:52+00:00",
+ "checked": "2026-12-17T21:46:38+00:00",
  "lines": [
   "OpenAI Support",
   "Language",
@@ -9,7 +9,7 @@
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 2 days ago",
+  "Updated: 3 hours ago",
   "December 15, 2026",
   "Email your dot on ChatGPT Plus",
   "We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT.",
@@ -2924,5 +2924,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "16fe5967c0f3e362ba6222bdb5ae3e10463fc7a5"
+ "sha1": "db7c904b0cf2fe8e29d15560720b74eddcea37f8"
 }

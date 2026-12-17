@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T16:55:04+00:00",
+ "checked": "2026-12-17T21:46:51+00:00",
  "lines": [
   "Products",
   "Business",
@@ -230,6 +230,8 @@
   "Research journal",
   "Learn more about the research we do",
   "View all research",
+  "Dec 17, 2026",
+  "The emerging computer architecture of intelligence",
   "Dec 16, 2026",
   "Perplexity Guardian 1 Decider for cybersecurity",
   "Dec 16, 2026",
@@ -242,8 +244,6 @@
   "Introducing Perplexity Frontier Research",
   "Nov 12, 2026",
   "Perplexity Decider",
-  "Nov 11, 2026",
-  "Escaping SPACE: Part II",
   "Join us in building what comes next.",
   "Apply to Perplexity Frontier Research.",
   "Apply now",
@@ -279,6 +279,7 @@
   "Marketing",
   "Sales",
   "Product",
+  "Engineering",
   "Security",
   "People",
   "Data Science",
@@ -307,5 +308,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "21c998290a17a7f332d6a843eae9d0592729b667"
+ "sha1": "d3392f902f9527e8d7be1967dae1b73f7104855d"
 }
