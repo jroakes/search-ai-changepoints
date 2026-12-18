@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T21:46:52+00:00",
+ "checked": "2026-12-18T16:29:28+00:00",
  "lines": [
   "Skip to content",
   "Subscribe",
@@ -55,10 +55,10 @@
   "NEW",
   "WordPress",
   "Other CMS Platforms",
-  "Rundown",
-  "The Practical Guide To Google Ads Automation",
-  "Learn strategies to get more, high-quality leads from Google Ads in the age of AI automated promos. 4 articles. Better Google Ads.",
-  "Get The Rundown",
+  "Guide",
+  "How To Find AI Referrals In GA4: 12-Step Checklist",
+  "Learn how to attribute AI visits in GA4. See which pages those visitors land on most often and whether they call or fill out a form.",
+  "Download",
   "Resources",
   "SEJ Live",
   "Webinars",
@@ -76,6 +76,7 @@
   "SEJ Pro Login",
   "Subscribe",
   "About",
+  "Press Materials",
   "Write for SEJ",
   "Contact",
   "Careers",
@@ -129,7 +130,7 @@
   "privacy policy",
   "of Search Engine Journal.",
   "Updated:",
-  "November 10, 2026",
+  "December 8, 2026",
   "Choose a Year",
   "All",
   "2026",
@@ -529,5 +530,5 @@
   "Search Engine Journal.",
   "All rights reserved. Published by Alpha Brand Media."
  ],
- "sha1": "332cd9da7ba875acf3bf3b7c9156daa5c9a1524d"
+ "sha1": "ae904a6e3d96f0be32af7e5cf22347e2acf27ca0"
 }

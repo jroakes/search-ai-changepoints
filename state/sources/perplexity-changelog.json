@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T16:55:01+00:00",
+ "checked": "2026-12-18T16:29:24+00:00",
  "lines": [
   "Products",
   "Business",
@@ -67,6 +67,7 @@
   "Marketing",
   "Sales",
   "Product",
+  "Engineering",
   "Security",
   "People",
   "Data Science",
@@ -95,5 +96,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "c30a08829315f39f53f7961efa774b58a1f8f9d8"
+ "sha1": "4611cd3dfbfa68863d5395749393c28beff765be"
 }

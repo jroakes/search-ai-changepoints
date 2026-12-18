@@ -8146,7 +8146,7 @@
   {
     "event_id": "2026-12-02-google-december-2026-core-update",
     "start_date": "2026-12-02",
-    "end_date": null,
+    "end_date": "2026-12-18",
     "announced_date": "2026-11-24",
     "date_precision": "day",
     "title": "Google December 2026 core update",
@@ -8175,7 +8175,7 @@
     "found_via_name": null,
     "found_via_url": null,
     "added_date": "2026-12-16",
-    "last_verified_date": "2026-12-16"
+    "last_verified_date": "2026-12-18"
   },
   {
     "event_id": "2026-12-02-google-search-live-adds-visual-responses",

@@ -6,7 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Google Search December 2026 spam update</title>
 <link>https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z</link>
@@ -33,7 +33,7 @@ Found via: Evertune AI Model Release Tracker (https://models.evertune.ai/)</desc
 <link>https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X</link>
 <description>Google said the update changes how Search assesses relevant content, including content addressing complex questions, and improves personalized results for users who enable personalization.
 
-Dates: 2026-12-02
+Dates: 2026-12-02 to 2026-12-18
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
