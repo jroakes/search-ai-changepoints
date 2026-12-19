@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T16:29:27+00:00",
+ "checked": "2026-12-19T15:36:07+00:00",
  "lines": [
   "Skip to main content",
   "News",
@@ -10,7 +10,7 @@
   "Try Claude",
   "News",
   "Latest news",
-  "December 18, 2026",
+  "December 19, 2026",
   "Science",
   "Dec 17, 2026",
   "Introducing Claude Conjectures",
@@ -60,7 +60,7 @@
   "All",
   "Product",
   "Company",
-  "293",
+  "294",
   "ARTICLES",
   "Filter",
   "Most recent",
@@ -68,6 +68,13 @@
   "Description",
   "Category",
   "Date",
+  "Expanding our safeguards on AI research",
+  "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+  "Safeguards",
+  "Dec 18, 2026",
+  "Safeguards",
+  "Expanding our safeguards on AI research",
+  "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
   "Introducing Claude Conjectures",
   "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
   "Announcements",
@@ -227,13 +234,6 @@
   "Security",
   "Introducing the Anthropic Cyber Mission",
   "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
-  "2026 Usage Policy update",
-  "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-  "Policy",
-  "Oct 8, 2026",
-  "Policy",
-  "2026 Usage Policy update",
-  "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
   "See more",
   "Contact us or download our press kit",
   "Press",
@@ -258,5 +258,5 @@
   "Claude console",
   "© 2026 Anthropic PBC"
  ],
- "sha1": "8c5dc0588b6d878722a324e6a3cc3491f3a4377a"
+ "sha1": "6b9a98222ab96f69462799449a154e6c89baa4ad"
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T16:29:15+00:00",
+ "checked": "2026-12-19T15:35:57+00:00",
  "lines": [
   "OpenAI Support",
   "Language",
@@ -9,7 +9,7 @@
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 4 minutes ago",
+  "Updated: 17 hours ago",
   "December 18, 2026",
   "Live 1.2, video, and screen sharing in ChatGPT Voice",
   "We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work.",
@@ -17,6 +17,14 @@
   "We’re also adding 15 new voices across eligible plans, including Free and Go.",
   "Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users.",
   "Learn more about ChatGPT Voice",
+  "Support for Intel-based Macs ends January 15, 2027",
+  "On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including",
+  "codex exec",
+  "), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled.",
+  "Check which processor your Mac uses",
+  "to see how this change affects you. If your Mac already has Apple silicon but runs an Intel version of ChatGPT or Codex, you can install the native version on the same Mac.",
+  "Learn more about",
+  "the end of Intel Mac support for ChatGPT and Codex",
   "December 17, 2026",
   "Your dot on Apple Watch",
   "You can now see messages from your dot, type or dictate a reply, or start an in-app voice call with your dot in the new ChatGPT app on Apple Watch. You can also add shortcuts for chat, dictation, and voice calls to your watch face.",
@@ -2945,5 +2953,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "a9ca7eaa4b05b42115a805c0efb71d0ca7d34f6d"
+ "sha1": "f4ce6041d7ccab4ec22aa3c69a468269237be013"
 }
