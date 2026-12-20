@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T15:36:07+00:00",
+ "checked": "2026-12-20T15:49:12+00:00",
  "lines": [
   "Skip to main content",
   "Product",
@@ -165,8 +165,10 @@
   "Enterprise",
   "Individual",
   "Team",
-  "Get updates by RSS",
-  "Copy link",
+  "Dec 19, 2026",
+  "Also shipped this week: December 14–18",
+  "Developers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.",
+  "Claude",
   "Dec 18, 2026",
   "Privacy mode for Personal Finance is now available",
   "You can now open Personal Finance, in beta, without showing your balances to everyone nearby.",
@@ -221,6 +223,12 @@
   "Generally available",
   "Admin controls",
   "Usage and billing",
+  "Dec 18, 2026",
+  "Skills from MCP servers are now generally available",
+  "Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.",
+  "Generally available",
+  "Plugins",
+  "Claude",
   "Dec 17, 2026",
   "Claude Sheets is now generally available",
   "Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.",
@@ -273,18 +281,6 @@
   "Usage and estimated spend views are now available in Claude for Government",
   "Organization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.",
   "Beta",
-  "Claude",
-  "Dec 17, 2026",
-  "More voice and dictation languages",
-  "Voice mode and dictation now work in more languages, in beta on all plans.",
-  "Beta",
-  "Voice",
-  "Claude",
-  "Dec 16, 2026",
-  "Sign in to plugins with your Claude account",
-  "Now in beta: sign up for or sign in to supported plugins with your Claude account, so you have one less login to manage.",
-  "Beta",
-  "Plugins",
   "Claude",
   "View more",
   "© 2026 Anthropic PBC",
@@ -498,5 +494,5 @@
   "Italiano",
   "Español"
  ],
- "sha1": "4d3e0cf4fc6da39176ad9bfd83541ec0df910eb5"
+ "sha1": "ee59ee0df0f6545e1f6e2000611a8c7aacf4ea2d"
 }

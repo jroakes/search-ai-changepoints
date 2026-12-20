@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T15:35:57+00:00",
+ "checked": "2026-12-20T15:48:59+00:00",
  "lines": [
   "OpenAI Support",
   "Language",
@@ -9,7 +9,7 @@
   "ChatGPT",
   "ChatGPT release notes",
   "Review the latest updates and release notes for ChatGPT.",
-  "Updated: 17 hours ago",
+  "Updated: 2 days ago",
   "December 18, 2026",
   "Live 1.2, video, and screen sharing in ChatGPT Voice",
   "We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work.",
@@ -2953,5 +2953,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "f4ce6041d7ccab4ec22aa3c69a468269237be013"
+ "sha1": "27c2cb158891a0ad7e8d05311e7c53c6434f6655"
 }
