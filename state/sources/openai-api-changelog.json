@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T19:56:33+00:00",
+ "checked": "2026-12-21T22:33:22+00:00",
  "lines": [
   "For the complete documentation index, see",
   "llms.txt",
@@ -1225,6 +1225,15 @@
   "Upcoming deprecations can be found on the",
   "deprecations page",
   "December, 2026",
+  "Dec 21",
+  "Feature",
+  "gpt-6.2-cyber",
+  "v1/responses",
+  "Organizations approved for",
+  "GPT-6.2 Cyber",
+  "can use the Responses API to investigate vulnerabilities in code and binaries and verify patches. If you already use GPT-6 Cyber,",
+  "check access to the new model",
+  "before switching.",
   "Dec 18",
   "Feature",
   "gpt-live-1.2",
@@ -3391,5 +3400,5 @@
   "Docs agent",
   "Loading docs agent..."
  ],
- "sha1": "b65dfe5a7179f98f7e34de96a06eb0dc5669808c"
+ "sha1": "e9b55b00a42fcc8c4c8ab5b1c57b5c8a9a1e1bf5"
 }
