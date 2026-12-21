@@ -1,5 +1,5 @@
 {
-  "id": "2024-11-13-perplexity-begins-testing-ads",
+  "id": "2024-11-12-perplexity-begins-testing-ads",
   "title": "Perplexity begins testing ads",
   "summary": "Perplexity began testing sponsored follow-up questions in answers for US users.",
   "company": "Perplexity",
@@ -13,10 +13,10 @@
     "perplexity"
   ],
   "category": "ads",
-  "start": "2024-11-13",
+  "start": "2024-11-12",
   "end": null,
-  "announced": "2024-11-13",
-  "date_precision": "day",
+  "announced": "2024-11-12",
+  "date_precision": "week",
   "evidence": "announced",
   "impact": "medium",
   "regions": [
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

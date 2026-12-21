@@ -22,6 +22,7 @@ import hashlib
 import json
 import pathlib
 import sys
+from zoneinfo import ZoneInfo
 
 import feedparser
 
@@ -106,6 +107,17 @@ def collect_page(src: dict, state: dict) -> list[dict]:
                       src["url"], today(), added)]
 
 
+def dashboard_date(stamp: str | None) -> str:
+    """Calendar date of a dashboard timestamp in US/Pacific, the time zone the dashboard itself uses."""
+    if not stamp:
+        return ""
+    try:
+        when = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    except ValueError:
+        return stamp[:10]
+    return when.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+
+
 def collect_google_status(src: dict, state: dict) -> list[dict]:
     _, body = fetch(src["url"])
     incidents = json.loads(body)
@@ -115,14 +127,14 @@ def collect_google_status(src: dict, state: dict) -> list[dict]:
         url = f"https://status.search.google.com/incidents/{inc['id']}"
         ev = events.get(url)
         if ev:
-            end = (inc.get("end") or "")[:10]
+            end = dashboard_date(inc.get("end"))
             if end and ev.get("end") != end:
                 ev["end"] = end
                 ev["last_verified"] = today()
                 write_event(ev)
                 print(f"  updated end date for {ev['id']} -> {end}")
             continue
-        begin = (inc.get("begin") or "")[:10]
+        begin = dashboard_date(inc.get("begin"))
         updates = "\n".join(f"{u.get('when', '')[:16]} {u.get('text', '')}" for u in inc.get("updates", []))
         if begin and begin > today():
             continue

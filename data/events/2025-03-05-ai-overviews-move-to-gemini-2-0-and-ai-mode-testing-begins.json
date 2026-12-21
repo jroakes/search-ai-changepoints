@@ -1,7 +1,7 @@
 {
   "id": "2025-03-05-ai-overviews-move-to-gemini-2-0-and-ai-mode-testing-begins",
   "title": "AI Overviews move to Gemini 2.0 and AI Mode testing begins",
-  "summary": "Google moved US AI Overviews to a Gemini 2.0 model, showed them to signed-out users and teens, and began testing AI Mode in Search Labs.",
+  "summary": "Google launched Gemini 2.0 for AI Overviews in the US, starting with coding, advanced math and multimodal queries. It also opened AI Overviews to signed-out users and teens and began testing AI Mode in Search Labs.",
   "company": "Google",
   "platforms": [
     "google"
@@ -29,5 +29,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

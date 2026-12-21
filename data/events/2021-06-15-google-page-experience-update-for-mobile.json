@@ -1,7 +1,7 @@
 {
   "id": "2021-06-15-google-page-experience-update-for-mobile",
   "title": "Google page experience update for mobile",
-  "summary": "Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from mid-June through the end of August 2021.",
+  "summary": "Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from June 15 to September 2, 2021.",
   "company": "Google",
   "platforms": [
     "google"
@@ -14,8 +14,8 @@
   ],
   "category": "ranking-update",
   "start": "2021-06-15",
-  "end": "2021-08-31",
-  "announced": "2021-04-19",
+  "end": "2021-09-02",
+  "announced": "2020-05-28",
   "date_precision": "day",
   "evidence": "announced",
   "impact": "medium",
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

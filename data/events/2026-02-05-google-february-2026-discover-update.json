@@ -1,7 +1,7 @@
 {
   "id": "2026-02-05-google-february-2026-discover-update",
   "title": "Google February 2026 Discover update",
-  "summary": "Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.",
+  "summary": "Google released the February 2026 Discover update for English-language users in the US, a change to how content is chosen for the Discover feed. The rollout took about 22 days.",
   "company": "Google",
   "platforms": [
     "google"
@@ -20,7 +20,7 @@
   "evidence": "announced",
   "impact": "high",
   "regions": [
-    "global"
+    "US"
   ],
   "source": {
     "url": "https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4",
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

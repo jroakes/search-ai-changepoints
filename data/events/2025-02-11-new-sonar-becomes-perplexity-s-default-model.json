@@ -1,7 +1,7 @@
 {
   "id": "2025-02-11-new-sonar-becomes-perplexity-s-default-model",
-  "title": "New Sonar becomes Perplexity's default model",
-  "summary": "Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.",
+  "title": "Perplexity releases a new version of Sonar",
+  "summary": "Perplexity released a new version of its Sonar model, built on Llama 3.3 70B, to all Pro users, who could set it as their default model in settings.",
   "company": "Perplexity",
   "platforms": [
     "perplexity"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

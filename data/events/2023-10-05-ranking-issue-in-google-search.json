@@ -1,7 +1,7 @@
 {
   "id": "2023-10-05-ranking-issue-in-google-search",
-  "title": "Ranking issue in Google Search",
-  "summary": "Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.",
+  "title": "Google Discover bug from the October 2023 core update",
+  "summary": "Google said a bug affected how the October 2023 core update was applied to Discover from October 5. It fixed the bug on October 31 and said some sites might see more Discover traffic afterward.",
   "company": "Google",
   "platforms": [
     "google"
@@ -10,12 +10,12 @@
     "traditional-search"
   ],
   "products": [
-    "google-search"
+    "google-discover"
   ],
   "category": "outage",
   "start": "2023-10-05",
   "end": "2023-10-31",
-  "announced": "2023-10-05",
+  "announced": "2023-11-01",
   "date_precision": "day",
   "evidence": "announced",
   "impact": "medium",
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

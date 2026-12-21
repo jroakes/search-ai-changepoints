@@ -6,7 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/type-traditional-search.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Google Search December 2026 spam update</title>
 <link>https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z</link>
@@ -88,26 +88,6 @@ Source: https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc</descrip
 <category domain="platform">google</category>
 <category domain="search_type">traditional-search</category>
 <category domain="category">ranking-update</category>
-</item>
-<item>
-<title>Google supports a robots.txt rule for opting out of AI training</title>
-<link>https://developers.google.com/search/blog/2026/10/ai-training-control</link>
-<description>Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.
-
-Dates: 2026-10-30
-Platforms: google
-Search types: traditional-search
-Category: publisher-controls
-Products: google-search
-Regions: global
-Impact: medium
-Evidence: announced
-Source: https://developers.google.com/search/blog/2026/10/ai-training-control</description>
-<pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-30-google-supports-a-robots-txt-rule-for-opting-out-of-ai-train</guid>
-<category domain="platform">google</category>
-<category domain="search_type">traditional-search</category>
-<category domain="category">publisher-controls</category>
 </item>
 <item>
 <title>Google September 2026 spam update</title>
@@ -253,14 +233,14 @@ Source: https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD</descrip
 <item>
 <title>Google February 2026 Discover update</title>
 <link>https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</link>
-<description>Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.
+<description>Google released the February 2026 Discover update for English-language users in the US, a change to how content is chosen for the Discover feed. The rollout took about 22 days.
 
 Dates: 2026-02-05 to 2026-02-27
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
 Products: google-discover
-Regions: global
+Regions: US
 Impact: high
 Evidence: announced
 Source: https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</description>
@@ -293,7 +273,7 @@ Source: https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv</descrip
 <item>
 <title>Serving issue in Google Search</title>
 <link>https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w</link>
-<description>Google reported a problem serving search results that lasted about three days.
+<description>Google reported a data center issue that could affect the serving of some pages in some locales. It lasted about three days.
 
 Dates: 2025-10-03 to 2025-10-06
 Platforms: google
@@ -455,7 +435,7 @@ Source: https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3</descrip
 <link>https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S</link>
 <description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
 
-Dates: 2024-08-15 to 2024-08-19
+Dates: 2024-08-15 to 2024-08-20
 Platforms: google
 Search types: traditional-search
 Category: outage
@@ -593,7 +573,7 @@ Source: https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</descrip
 <item>
 <title>Indexing issue in Google Search</title>
 <link>https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm</link>
-<description>Google reported a problem indexing new content in Google Search that lasted about a week.
+<description>Google reported slower indexing of new content in Google Search for a small number of sites. The problem lasted about a week.
 
 Dates: 2024-01-31 to 2024-02-08
 Platforms: google
@@ -651,15 +631,15 @@ Source: https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk</descrip
 <category domain="category">ranking-update</category>
 </item>
 <item>
-<title>Ranking issue in Google Search</title>
+<title>Google Discover bug from the October 2023 core update</title>
 <link>https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj</link>
-<description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
+<description>Google said a bug affected how the October 2023 core update was applied to Discover from October 5. It fixed the bug on October 31 and said some sites might see more Discover traffic afterward.
 
 Dates: 2023-10-05 to 2023-10-31
 Platforms: google
 Search types: traditional-search
 Category: outage
-Products: google-search
+Products: google-discover
 Regions: global
 Impact: medium
 Evidence: announced
@@ -713,9 +693,9 @@ Source: https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL</descrip
 <item>
 <title>Google September 2023 helpful content update</title>
 <link>https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p</link>
-<description>Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 13 days.
+<description>Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 14 days.
 
-Dates: 2023-09-14 to 2023-09-27
+Dates: 2023-09-14 to 2023-09-28
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
@@ -753,7 +733,7 @@ Source: https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX</descrip
 <item>
 <title>Google limits How-to and FAQ rich results</title>
 <link>https://developers.google.com/search/blog/2023/08/howto-faq-changes</link>
-<description>Google stopped showing How-to rich results and limited FAQ rich results to well-known government and health sites, which reduced the space some pages took up in search results.
+<description>Google limited FAQ rich results to well-known government and health sites and stopped showing How-to rich results on mobile, which reduced the space some pages took up in search results. Google removed How-to rich results from desktop on September 13, 2023.
 
 Dates: 2023-08-08
 Platforms: google
@@ -775,7 +755,7 @@ Source: https://developers.google.com/search/blog/2023/08/howto-faq-changes</des
 <link>https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</link>
 <description>Google reported a problem indexing content for Google News that lasted more than three weeks.
 
-Dates: 2023-06-21 to 2023-07-15
+Dates: 2023-06-21 to 2023-07-14
 Platforms: google
 Search types: traditional-search
 Category: outage
@@ -1158,7 +1138,7 @@ Found via: Moz Google Algorithm Update History (https://moz.com/google-algorithm
 <item>
 <title>Google link spam update (July 2021)</title>
 <link>https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update</link>
-<description>Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.
+<description>Google rolled out an update that identifies and discounts spammy links across languages. Google first expected it to take two weeks, but it took about four.
 
 Dates: 2021-07-26 to 2021-08-24
 Platforms: google
@@ -1220,9 +1200,9 @@ Found via: Moz Google Algorithm Update History (https://moz.com/google-algorithm
 <item>
 <title>Google page experience update for mobile</title>
 <link>https://developers.google.com/search/blog/2021/04/more-details-page-experience</link>
-<description>Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from mid-June through the end of August 2021.
+<description>Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from June 15 to September 2, 2021.
 
-Dates: 2021-06-15 to 2021-08-31
+Dates: 2021-06-15 to 2021-09-02
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
@@ -1263,7 +1243,7 @@ Found via: Moz Google Algorithm Update History (https://moz.com/google-algorithm
 <link>https://developers.google.com/search/blog/2021/04/product-reviews-update</link>
 <description>Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.
 
-Dates: 2021-04-08
+Dates: 2021-04-08 to 2021-04-22
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
@@ -1405,7 +1385,7 @@ Source: https://moz.com/google-algorithm-change</description>
 <item>
 <title>Bing uses BERT-style language models for ranking</title>
 <link>https://azure.microsoft.com/en-us/blog/bing-delivers-its-largest-improvement-in-search-experience-using-azure-gpus/</link>
-<description>Microsoft said Bing had applied transformer language models to its search results worldwide, which it called its largest improvement in search quality that year.
+<description>Microsoft said Bing had used transformer language models in its search ranking since April 2019, its largest quality improvement of the past year, and that by November 2019 they applied to every Bing query worldwide.
 
 Dates: 2019-11-18
 Platforms: bing

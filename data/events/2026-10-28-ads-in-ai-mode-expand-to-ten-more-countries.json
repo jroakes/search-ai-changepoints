@@ -20,7 +20,17 @@
   "evidence": "announced",
   "impact": "medium",
   "regions": [
-    "global"
+    "AU",
+    "CA",
+    "IN",
+    "KE",
+    "MY",
+    "NZ",
+    "NG",
+    "PK",
+    "PH",
+    "SG",
+    "US"
   ],
   "source": {
     "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
@@ -28,5 +38,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

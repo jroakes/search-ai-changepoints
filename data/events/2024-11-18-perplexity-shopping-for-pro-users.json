@@ -1,7 +1,7 @@
 {
   "id": "2024-11-18-perplexity-shopping-for-pro-users",
-  "title": "Perplexity shopping for Pro users",
-  "summary": "Perplexity added product cards and one-click checkout to answers for US Pro subscribers.",
+  "title": "Perplexity shopping with one-click checkout for Pro users",
+  "summary": "Perplexity added product cards to answers to shopping questions, and one-click checkout with selected merchants for Pro subscribers in the US.",
   "company": "Perplexity",
   "platforms": [
     "perplexity"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

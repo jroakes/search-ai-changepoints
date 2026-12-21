@@ -1,7 +1,7 @@
 {
   "id": "2021-07-26-google-link-spam-update-july-2021",
   "title": "Google link spam update (July 2021)",
-  "summary": "Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.",
+  "summary": "Google rolled out an update that identifies and discounts spammy links across languages. Google first expected it to take two weeks, but it took about four.",
   "company": "Google",
   "platforms": [
     "google"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

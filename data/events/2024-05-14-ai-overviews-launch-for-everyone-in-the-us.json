@@ -1,7 +1,7 @@
 {
   "id": "2024-05-14-ai-overviews-launch-for-everyone-in-the-us",
-  "title": "AI Overviews launch for everyone in the US",
-  "summary": "Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.",
+  "title": "AI Overviews launch in US search results",
+  "summary": "Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to signed-in adult users in the US. This replaced the opt-in SGE test.",
   "company": "Google",
   "platforms": [
     "google"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

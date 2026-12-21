@@ -6,27 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-google.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
-<item>
-<title>Google Search Live visual responses expand globally</title>
-<link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
-<description>Google says Search Live visual responses, including on-screen details and web links alongside voice conversations, are now available in all supported AI Mode locations and languages.
-
-Dates: 2026-12-10
-Platforms: google
-Search types: ai-search
-Category: availability-expansion
-Products: google-ai-mode
-Regions: global
-Impact: medium
-Evidence: announced
-Source: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</description>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-12-10-google-search-live-visual-responses-expand-globally</guid>
-<category domain="platform">google</category>
-<category domain="search_type">ai-search</category>
-<category domain="category">availability-expansion</category>
-</item>
+<lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Google Search December 2026 spam update</title>
 <link>https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z</link>
@@ -51,9 +31,9 @@ Found via: Evertune AI Model Release Tracker (https://models.evertune.ai/)</desc
 <item>
 <title>Google Search Live adds visual responses</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
-<description>Google is rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web; Google says the global rollout will take place over the coming weeks.
+<description>Google began rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web. The global rollout was complete by December 10, 2026.
 
-Dates: 2026-12-02
+Dates: 2026-12-02 to 2026-12-10
 Platforms: google
 Search types: ai-search
 Category: search-feature
@@ -153,26 +133,6 @@ Source: https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc</descrip
 <category domain="category">ranking-update</category>
 </item>
 <item>
-<title>Google supports a robots.txt rule for opting out of AI training</title>
-<link>https://developers.google.com/search/blog/2026/10/ai-training-control</link>
-<description>Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.
-
-Dates: 2026-10-30
-Platforms: google
-Search types: traditional-search
-Category: publisher-controls
-Products: google-search
-Regions: global
-Impact: medium
-Evidence: announced
-Source: https://developers.google.com/search/blog/2026/10/ai-training-control</description>
-<pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-30-google-supports-a-robots-txt-rule-for-opting-out-of-ai-train</guid>
-<category domain="platform">google</category>
-<category domain="search_type">traditional-search</category>
-<category domain="category">publisher-controls</category>
-</item>
-<item>
 <title>Ads in AI Mode expand to ten more countries</title>
 <link>https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</link>
 <description>Ads in AI Mode reached ten more countries, among them Australia, Canada and India, and US follow-up questions started showing ads.
@@ -182,7 +142,7 @@ Platforms: google
 Search types: ai-search
 Category: ads
 Products: google-ai-mode
-Regions: global
+Regions: AU, CA, IN, KE, MY, NZ, NG, PK, PH, SG, US
 Impact: medium
 Evidence: announced
 Source: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</description>
@@ -195,7 +155,7 @@ Source: https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</descri
 <item>
 <title>More and higher-placed links in AI Mode and AI Overviews</title>
 <link>https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/</link>
-<description>Answers in AI Mode and AI Overviews began showing more links, positioned higher in each response, and Google started testing a section for official site links.
+<description>Answers in AI Mode and AI Overviews began showing more links, positioned higher in responses more often, and Google said it will test a section for official site links.
 
 Dates: 2026-10-15
 Platforms: google
@@ -211,6 +171,28 @@ Source: https://blog.google/products-and-platforms/products/search/updates-ai-mo
 <category domain="platform">google</category>
 <category domain="search_type">ai-search</category>
 <category domain="category">search-feature</category>
+</item>
+<item>
+<title>Gemini 4 Argon generally available</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</link>
+<description>Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app and in AI Mode.
+
+Dates: 2026-10-13
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
+Category: model-release
+Products: gemini-app, google-ai-mode
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</description>
+<pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-13-gemini-4-argon-generally-available</guid>
+<category domain="platform">google</category>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">model-release</category>
 </item>
 <item>
 <title>Google September 2026 spam update</title>
@@ -297,9 +279,9 @@ Source: https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ</descrip
 <item>
 <title>Search Console control to opt out of generative AI features</title>
 <link>https://blog.google/products-and-platforms/products/search/new-controls-website-owners/</link>
-<description>Google began testing a Search Console setting that lets site owners keep their content out of AI Overviews and AI Mode, and added generative AI performance reports to Search Console.
+<description>Google began testing a Search Console setting that lets site owners keep their content out of AI Overviews and AI Mode, and added generative AI performance reports to Search Console. Both started with a subset of site owners in the UK and reached all websites worldwide by August 31, 2026.
 
-Dates: 2026-06-03
+Dates: 2026-06-03 to 2026-08-31
 Platforms: google
 Search types: ai-search
 Category: publisher-controls
@@ -440,14 +422,14 @@ Source: https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD</descrip
 <item>
 <title>Google February 2026 Discover update</title>
 <link>https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</link>
-<description>Google released the February 2026 Discover update, a change to how content is chosen for the Discover feed. The rollout took about 22 days.
+<description>Google released the February 2026 Discover update for English-language users in the US, a change to how content is chosen for the Discover feed. The rollout took about 22 days.
 
 Dates: 2026-02-05 to 2026-02-27
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
 Products: google-discover
-Regions: global
+Regions: US
 Impact: high
 Evidence: announced
 Source: https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4</description>
@@ -560,7 +542,7 @@ Source: https://blog.google/products-and-platforms/products/search/ai-mode-expan
 <item>
 <title>Serving issue in Google Search</title>
 <link>https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w</link>
-<description>Google reported a problem serving search results that lasted about three days.
+<description>Google reported a data center issue that could affect the serving of some pages in some locales. It lasted about three days.
 
 Dates: 2025-10-03 to 2025-10-06
 Platforms: google
@@ -740,7 +722,7 @@ Source: https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx</descrip
 <item>
 <title>AI Overviews move to Gemini 2.0 and AI Mode testing begins</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-mode-search/</link>
-<description>Google moved US AI Overviews to a Gemini 2.0 model, showed them to signed-out users and teens, and began testing AI Mode in Search Labs.
+<description>Google launched Gemini 2.0 for AI Overviews in the US, starting with coding, advanced math and multimodal queries. It also opened AI Overviews to signed-out users and teens and began testing AI Mode in Search Labs.
 
 Dates: 2025-03-05
 Platforms: google
@@ -840,7 +822,7 @@ Source: https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3</descrip
 <item>
 <title>AI Overviews reach 100+ countries</title>
 <link>https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/</link>
-<description>Google said AI Overviews passed 1 billion monthly users after opening in over 100 countries and territories, in supported languages.
+<description>Google began rolling out AI Overviews to more than 100 countries and territories, in supported languages. Google said the expansion would bring the feature to more than 1 billion users a month.
 
 Dates: 2024-10-28
 Platforms: google
@@ -862,7 +844,7 @@ Source: https://blog.google/products-and-platforms/products/search/ai-overviews-
 <link>https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S</link>
 <description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
 
-Dates: 2024-08-15 to 2024-08-19
+Dates: 2024-08-15 to 2024-08-20
 Platforms: google
 Search types: traditional-search
 Category: outage
@@ -978,9 +960,9 @@ Source: https://blog.google/products/search/ai-overviews-update-may-2024/</descr
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>AI Overviews launch for everyone in the US</title>
+<title>AI Overviews launch in US search results</title>
 <link>https://blog.google/products/search/generative-ai-google-search-may-2024/</link>
-<description>Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to all US users. This replaced the opt-in SGE test.
+<description>Google moved AI Overviews out of Search Labs and began showing AI summaries above search results to signed-in adult users in the US. This replaced the opt-in SGE test.
 
 Dates: 2024-05-14
 Platforms: google
@@ -1060,7 +1042,7 @@ Source: https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE</descrip
 <item>
 <title>Indexing issue in Google Search</title>
 <link>https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm</link>
-<description>Google reported a problem indexing new content in Google Search that lasted about a week.
+<description>Google reported slower indexing of new content in Google Search for a small number of sites. The problem lasted about a week.
 
 Dates: 2024-01-31 to 2024-02-08
 Platforms: google
@@ -1138,15 +1120,15 @@ Source: https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk</descrip
 <category domain="category">ranking-update</category>
 </item>
 <item>
-<title>Ranking issue in Google Search</title>
+<title>Google Discover bug from the October 2023 core update</title>
 <link>https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj</link>
-<description>Google reported a ranking problem affecting a large number of search results, separate from any core update rollout.
+<description>Google said a bug affected how the October 2023 core update was applied to Discover from October 5. It fixed the bug on October 31 and said some sites might see more Discover traffic afterward.
 
 Dates: 2023-10-05 to 2023-10-31
 Platforms: google
 Search types: traditional-search
 Category: outage
-Products: google-search
+Products: google-discover
 Regions: global
 Impact: medium
 Evidence: announced
@@ -1200,9 +1182,9 @@ Source: https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL</descrip
 <item>
 <title>Google September 2023 helpful content update</title>
 <link>https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p</link>
-<description>Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 13 days.
+<description>Google released the September 2023 helpful content update, which lowers rankings for content made mainly to rank in search rather than to help people. The rollout took about 14 days.
 
-Dates: 2023-09-14 to 2023-09-27
+Dates: 2023-09-14 to 2023-09-28
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
@@ -1240,7 +1222,7 @@ Source: https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX</descrip
 <item>
 <title>Google limits How-to and FAQ rich results</title>
 <link>https://developers.google.com/search/blog/2023/08/howto-faq-changes</link>
-<description>Google stopped showing How-to rich results and limited FAQ rich results to well-known government and health sites, which reduced the space some pages took up in search results.
+<description>Google limited FAQ rich results to well-known government and health sites and stopped showing How-to rich results on mobile, which reduced the space some pages took up in search results. Google removed How-to rich results from desktop on September 13, 2023.
 
 Dates: 2023-08-08
 Platforms: google
@@ -1262,7 +1244,7 @@ Source: https://developers.google.com/search/blog/2023/08/howto-faq-changes</des
 <link>https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</link>
 <description>Google reported a problem indexing content for Google News that lasted more than three weeks.
 
-Dates: 2023-06-21 to 2023-07-15
+Dates: 2023-06-21 to 2023-07-14
 Platforms: google
 Search types: traditional-search
 Category: outage
@@ -1278,11 +1260,11 @@ Source: https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1</descrip
 <category domain="category">outage</category>
 </item>
 <item>
-<title>Search Generative Experience (SGE) announced in Search Labs</title>
+<title>Search Generative Experience (SGE) opens in Search Labs</title>
 <link>https://blog.google/products/search/generative-ai-search/</link>
-<description>Google announced the Search Generative Experience, AI answers at the top of search results, as an opt-in test in Search Labs for US English users. Access through the waitlist began in late May 2023.
+<description>Google opened access to the Search Generative Experience, AI answers at the top of search results, as an opt-in test in Search Labs for US English users on the waitlist. Google announced it on May 10, 2023, and access began on May 25.
 
-Dates: 2023-05-10
+Dates: 2023-05-25
 Platforms: google
 Search types: ai-search
 Category: search-feature
@@ -1291,8 +1273,8 @@ Regions: US
 Impact: medium
 Evidence: announced
 Source: https://blog.google/products/search/generative-ai-search/</description>
-<pubDate>Wed, 10 May 2023 12:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-10-search-generative-experience-sge-announced-in-search-labs</guid>
+<pubDate>Thu, 25 May 2023 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2023-05-25-search-generative-experience-sge-opens-in-search-labs</guid>
 <category domain="platform">google</category>
 <category domain="search_type">ai-search</category>
 <category domain="category">search-feature</category>
@@ -1643,7 +1625,7 @@ Found via: Moz Google Algorithm Update History (https://moz.com/google-algorithm
 <item>
 <title>Google link spam update (July 2021)</title>
 <link>https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update</link>
-<description>Google rolled out an update that identifies and discounts spammy links across languages, over about two weeks.
+<description>Google rolled out an update that identifies and discounts spammy links across languages. Google first expected it to take two weeks, but it took about four.
 
 Dates: 2021-07-26 to 2021-08-24
 Platforms: google
@@ -1705,9 +1687,9 @@ Found via: Moz Google Algorithm Update History (https://moz.com/google-algorithm
 <item>
 <title>Google page experience update for mobile</title>
 <link>https://developers.google.com/search/blog/2021/04/more-details-page-experience</link>
-<description>Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from mid-June through the end of August 2021.
+<description>Google began using page experience signals, including Core Web Vitals, in mobile ranking. The rollout ran from June 15 to September 2, 2021.
 
-Dates: 2021-06-15 to 2021-08-31
+Dates: 2021-06-15 to 2021-09-02
 Platforms: google
 Search types: traditional-search
 Category: ranking-update
@@ -1748,7 +1730,7 @@ Found via: Moz Google Algorithm Update History (https://moz.com/google-algorithm
 <link>https://developers.google.com/search/blog/2021/04/product-reviews-update</link>
 <description>Google changed ranking to reward in-depth product reviews over thin pages that summarize products, for English searches.
 
-Dates: 2021-04-08
+Dates: 2021-04-08 to 2021-04-22
 Platforms: google
 Search types: traditional-search
 Category: ranking-update

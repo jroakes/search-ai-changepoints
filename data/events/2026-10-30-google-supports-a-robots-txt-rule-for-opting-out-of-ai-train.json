@@ -1,16 +1,16 @@
 {
   "id": "2026-10-30-google-supports-a-robots-txt-rule-for-opting-out-of-ai-train",
-  "title": "Google supports a robots.txt rule for opting out of AI training",
-  "summary": "Google said it will honor a shared robots.txt rule, drafted in the IETF, that lets site owners opt out of having their content used for AI training.",
+  "title": "Google plans to support a robots.txt rule for opting out of AI training",
+  "summary": "Google said it plans to support a shared robots.txt rule, based on IETF work, that lets site owners opt out of AI training across several AI providers. Google aims to support it in 2027 and will treat an opt-out as a Google-Extended block when a site does not name Google-Extended.",
   "company": "Google",
   "platforms": [
-    "google"
+    "gemini"
   ],
   "search_types": [
-    "traditional-search"
+    "ai-assistant"
   ],
   "products": [
-    "google-search"
+    "gemini-app"
   ],
   "category": "publisher-controls",
   "start": "2026-10-30",
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

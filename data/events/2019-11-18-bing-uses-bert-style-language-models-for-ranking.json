@@ -1,7 +1,7 @@
 {
   "id": "2019-11-18-bing-uses-bert-style-language-models-for-ranking",
   "title": "Bing uses BERT-style language models for ranking",
-  "summary": "Microsoft said Bing had applied transformer language models to its search results worldwide, which it called its largest improvement in search quality that year.",
+  "summary": "Microsoft said Bing had used transformer language models in its search ranking since April 2019, its largest quality improvement of the past year, and that by November 2019 they applied to every Bing query worldwide.",
   "company": "Microsoft",
   "platforms": [
     "bing"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

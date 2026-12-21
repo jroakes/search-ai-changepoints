@@ -6,7 +6,7 @@
 <description>Changepoints for website traffic analysis, 2003 to present: Google and Bing ranking updates, AI search and assistant launches, retrieval changes and model releases from Google, Microsoft, OpenAI, Perplexity and Anthropic. Filter by platform and search type, then overlay the start dates on analytics charts. Sources are the companies' own announcements, the Moz and Search Engine Journal histories for older Google updates, or primary reporting for changes that were never announced.</description>
 <language>en-us</language>
 <atom:link href="https://jroakes.github.io/search-ai-changepoints/feeds/platform-perplexity.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>Perplexity Check Sources and sources panel</title>
 <link>https://www.perplexity.ai/changelog/role-based-access-controls-api-credentials-and-brain-for-max</link>
@@ -29,8 +29,8 @@ Source: https://www.perplexity.ai/changelog/role-based-access-controls-api-crede
 </item>
 <item>
 <title>Perplexity Search as Code</title>
-<link>https://research.perplexity.ai/articles/rethinking-search-as-code-generation</link>
-<description>Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.
+<link>https://www.perplexity.ai/hub/blog/rethinking-search-as-code-generation</link>
+<description>Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became available in Perplexity Computer and the Agent API.
 
 Dates: 2026-06-01
 Platforms: perplexity
@@ -40,7 +40,7 @@ Products: perplexity, perplexity-api
 Regions: global
 Impact: medium
 Evidence: announced
-Source: https://research.perplexity.ai/articles/rethinking-search-as-code-generation</description>
+Source: https://www.perplexity.ai/hub/blog/rethinking-search-as-code-generation</description>
 <pubDate>Mon, 01 Jun 2026 12:00:00 +0000</pubDate>
 <guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-06-01-perplexity-search-as-code</guid>
 <category domain="platform">perplexity</category>
@@ -149,9 +149,9 @@ Source: https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research<
 <category domain="category">search-feature</category>
 </item>
 <item>
-<title>New Sonar becomes Perplexity's default model</title>
+<title>Perplexity releases a new version of Sonar</title>
 <link>https://www.perplexity.ai/hub/blog/meet-new-sonar</link>
-<description>Perplexity released a new version of its in-house Sonar model and made it the default model for Pro users.
+<description>Perplexity released a new version of its Sonar model, built on Llama 3.3 70B, to all Pro users, who could set it as their default model in settings.
 
 Dates: 2025-02-11
 Platforms: perplexity
@@ -189,9 +189,9 @@ Source: https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api</descri
 <category domain="category">retrieval-change</category>
 </item>
 <item>
-<title>Perplexity shopping for Pro users</title>
+<title>Perplexity shopping with one-click checkout for Pro users</title>
 <link>https://www.perplexity.ai/hub/blog/shop-like-a-pro</link>
-<description>Perplexity added product cards and one-click checkout to answers for US Pro subscribers.
+<description>Perplexity added product cards to answers to shopping questions, and one-click checkout with selected merchants for Pro subscribers in the US.
 
 Dates: 2024-11-18
 Platforms: perplexity
@@ -213,7 +213,7 @@ Source: https://www.perplexity.ai/hub/blog/shop-like-a-pro</description>
 <link>https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising</link>
 <description>Perplexity began testing sponsored follow-up questions in answers for US users.
 
-Dates: 2024-11-13
+Dates: 2024-11-12
 Platforms: perplexity
 Search types: ai-search
 Category: ads
@@ -222,8 +222,8 @@ Regions: US
 Impact: medium
 Evidence: announced
 Source: https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising</description>
-<pubDate>Wed, 13 Nov 2024 12:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-13-perplexity-begins-testing-ads</guid>
+<pubDate>Tue, 12 Nov 2024 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2024-11-12-perplexity-begins-testing-ads</guid>
 <category domain="platform">perplexity</category>
 <category domain="search_type">ai-search</category>
 <category domain="category">ads</category>

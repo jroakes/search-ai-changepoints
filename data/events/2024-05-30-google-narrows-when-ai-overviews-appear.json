@@ -16,7 +16,7 @@
   "start": "2024-05-30",
   "end": null,
   "announced": "2024-05-30",
-  "date_precision": "day",
+  "date_precision": "month",
   "evidence": "announced",
   "impact": "medium",
   "regions": [
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

@@ -1,7 +1,7 @@
 {
   "id": "2026-12-02-google-search-live-adds-visual-responses",
   "title": "Google Search Live adds visual responses",
-  "summary": "Google is rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web; Google says the global rollout will take place over the coming weeks.",
+  "summary": "Google began rolling out visual responses alongside audio in Search Live conversations. The on-screen text and visuals are tailored to the question and include links to the web. The global rollout was complete by December 10, 2026.",
   "company": "Google",
   "platforms": [
     "google"
@@ -14,7 +14,7 @@
   ],
   "category": "search-feature",
   "start": "2026-12-02",
-  "end": null,
+  "end": "2026-12-10",
   "announced": "2026-12-02",
   "date_precision": "day",
   "evidence": "announced",
@@ -32,5 +32,5 @@
     "url": "https://momenticmarketing.com/ai-updates"
   },
   "added": "2026-12-04",
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-21"
 }

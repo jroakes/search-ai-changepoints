@@ -1,7 +1,7 @@
 {
   "id": "2026-06-01-perplexity-search-as-code",
   "title": "Perplexity Search as Code",
-  "summary": "Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became the default in Perplexity Computer and is available in the Agent API.",
+  "summary": "Perplexity introduced Search as Code, a search setup in which the model writes code that calls Perplexity's search systems directly. It became available in Perplexity Computer and the Agent API.",
   "company": "Perplexity",
   "platforms": [
     "perplexity"
@@ -25,10 +25,10 @@
     "global"
   ],
   "source": {
-    "url": "https://research.perplexity.ai/articles/rethinking-search-as-code-generation",
+    "url": "https://www.perplexity.ai/hub/blog/rethinking-search-as-code-generation",
     "publisher": "Perplexity"
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

@@ -321,6 +321,8 @@ def main() -> int:
     summary["deferred"] = max(0, len(queue) - MAX_CANDIDATES)
 
     for item in queue[:MAX_CANDIDATES]:
+        if llm.agent_down:
+            break
         c = item["candidate"]
         summary["reviewed"] += 1
         events = load_events()
@@ -371,6 +373,9 @@ def main() -> int:
         log_decision(c["key"], label, " | ".join(outcomes) or "no decisions returned", ids)
         pending.pop(c["key"], None)
 
+    if llm.agent_down:
+        retry_notes.append(f"- The agent stopped answering (for example, the monthly allowance ran out). "
+                           f"{len(pending)} candidates wait for the next run and lose no attempts.")
     # Candidates past the per-run limit stay in pending.json without counting an attempt.
     save_pending(pending)
     write_outputs(retry_notes, summary)
@@ -380,6 +385,9 @@ def main() -> int:
 def settle_retry(item: dict, pending: dict, summary: dict, notes: list[str], reason: str) -> None:
     """Keep a candidate for the next run, or skip it for good once it has used its attempts."""
     c = item["candidate"]
+    if llm.agent_down:  # the agent is unavailable, so this is not a failed attempt on the candidate
+        pending[c["key"]] = item
+        return
     item["attempts"] += 1
     item["last_reason"] = reason[:500]
     if item["attempts"] >= MAX_ATTEMPTS:

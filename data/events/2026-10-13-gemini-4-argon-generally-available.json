@@ -1,16 +1,19 @@
 {
   "id": "2026-10-13-gemini-4-argon-generally-available",
   "title": "Gemini 4 Argon generally available",
-  "summary": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.",
+  "summary": "Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app and in AI Mode.",
   "company": "Google",
   "platforms": [
+    "google",
     "gemini"
   ],
   "search_types": [
+    "ai-search",
     "ai-assistant"
   ],
   "products": [
-    "gemini-app"
+    "gemini-app",
+    "google-ai-mode"
   ],
   "category": "model-release",
   "start": "2026-10-13",
@@ -26,7 +29,9 @@
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
     "publisher": "Google"
   },
-  "additional_sources": [],
+  "additional_sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+  ],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

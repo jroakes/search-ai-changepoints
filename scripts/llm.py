@@ -103,6 +103,19 @@ def _copilot_once(model: str, prompt: str) -> subprocess.CompletedProcess:
     return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=COPILOT_TIMEOUT)
 
 
+# Set when Copilot fails to answer twice in a row, which is what an exhausted monthly allowance, an
+# outage or a sign-in problem looks like. The run then stops and keeps its candidates for the next run.
+agent_down = False
+_failures_in_a_row = 0
+
+
+def _note_copilot_result(answered: bool) -> None:
+    global agent_down, _failures_in_a_row
+    _failures_in_a_row = 0 if answered else _failures_in_a_row + 1
+    if _failures_in_a_row >= 2:
+        agent_down = True
+
+
 def _run_copilot(model: str, system: str, user: str, schema: dict) -> dict:
     prompt = (system + "\n" + TOOL_NOTE + OUTPUT_NOTE.replace("{schema}", json.dumps(schema, indent=1))
               + "\n## Task\n\n" + user)
@@ -118,7 +131,9 @@ def _run_copilot(model: str, system: str, user: str, schema: dict) -> dict:
             model = ""
             proc = _copilot_once(model, full)
         if proc.returncode != 0:
+            _note_copilot_result(False)
             raise RuntimeError(f"copilot exited {proc.returncode}: {proc.stderr[-500:]}")
+        _note_copilot_result(True)
         try:
             data = _extract_json(proc.stdout)
             jsonschema.validate(data, schema)

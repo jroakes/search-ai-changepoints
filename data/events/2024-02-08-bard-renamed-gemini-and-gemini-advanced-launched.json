@@ -1,7 +1,7 @@
 {
   "id": "2024-02-08-bard-renamed-gemini-and-gemini-advanced-launched",
   "title": "Bard renamed Gemini and Gemini Advanced launched",
-  "summary": "Google renamed Bard to Gemini, released Gemini mobile apps and added Gemini Advanced, a paid tier on the Ultra 1.0 model.",
+  "summary": "Google renamed Bard to Gemini and added Gemini Advanced, a paid tier on the Ultra 1.0 model. It also began rolling out a Gemini app for Android and access inside the Google app on iOS, first in the US in English.",
   "company": "Google",
   "platforms": [
     "gemini"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

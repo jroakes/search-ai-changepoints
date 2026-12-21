@@ -110,6 +110,26 @@ Source: https://www.anthropic.com/claude-fable-and-mythos-5-2</description>
 <category domain="category">model-release</category>
 </item>
 <item>
+<title>Google plans to support a robots.txt rule for opting out of AI training</title>
+<link>https://developers.google.com/search/blog/2026/10/ai-training-control</link>
+<description>Google said it plans to support a shared robots.txt rule, based on IETF work, that lets site owners opt out of AI training across several AI providers. Google aims to support it in 2027 and will treat an opt-out as a Google-Extended block when a site does not name Google-Extended.
+
+Dates: 2026-10-30
+Platforms: gemini
+Search types: ai-assistant
+Category: publisher-controls
+Products: gemini-app
+Regions: global
+Impact: medium
+Evidence: announced
+Source: https://developers.google.com/search/blog/2026/10/ai-training-control</description>
+<pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-30-google-supports-a-robots-txt-rule-for-opting-out-of-ai-train</guid>
+<category domain="platform">gemini</category>
+<category domain="search_type">ai-assistant</category>
+<category domain="category">publisher-controls</category>
+</item>
+<item>
 <title>ChatGPT ads reach 26 more countries</title>
 <link>https://openai.com/index/chatgpt-ads-expands-26-new-countries/</link>
 <description>Ads in ChatGPT reached 26 more countries, 89 in total, for Free and Go users.
@@ -132,20 +152,22 @@ Source: https://openai.com/index/chatgpt-ads-expands-26-new-countries/</descript
 <item>
 <title>Gemini 4 Argon generally available</title>
 <link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</link>
-<description>Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Gemini app users on Google AI Pro and Ultra.
+<description>Gemini 4 Argon, the first Gemini 4 model, became broadly available to developers and to Google AI Pro and Ultra subscribers in the Gemini app and in AI Mode.
 
 Dates: 2026-10-13
-Platforms: gemini
-Search types: ai-assistant
+Platforms: google, gemini
+Search types: ai-search, ai-assistant
 Category: model-release
-Products: gemini-app
+Products: gemini-app, google-ai-mode
 Regions: global
 Impact: medium
 Evidence: announced
 Source: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/</description>
 <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
 <guid isPermaLink="false">https://jroakes.github.io/search-ai-changepoints/#2026-10-13-gemini-4-argon-generally-available</guid>
+<category domain="platform">google</category>
 <category domain="platform">gemini</category>
+<category domain="search_type">ai-search</category>
 <category domain="search_type">ai-assistant</category>
 <category domain="category">model-release</category>
 </item>
@@ -1219,7 +1241,7 @@ Source: https://www.anthropic.com/news/claude-3-family</description>
 <item>
 <title>Bard renamed Gemini and Gemini Advanced launched</title>
 <link>https://blog.google/products/gemini/bard-gemini-advanced-app/</link>
-<description>Google renamed Bard to Gemini, released Gemini mobile apps and added Gemini Advanced, a paid tier on the Ultra 1.0 model.
+<description>Google renamed Bard to Gemini and added Gemini Advanced, a paid tier on the Ultra 1.0 model. It also began rolling out a Gemini app for Android and access inside the Google app on iOS, first in the US in English.
 
 Dates: 2024-02-08
 Platforms: gemini

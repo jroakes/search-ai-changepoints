@@ -1,7 +1,7 @@
 {
   "id": "2026-10-15-more-and-higher-placed-links-in-ai-mode-and-ai-overviews",
   "title": "More and higher-placed links in AI Mode and AI Overviews",
-  "summary": "Answers in AI Mode and AI Overviews began showing more links, positioned higher in each response, and Google started testing a section for official site links.",
+  "summary": "Answers in AI Mode and AI Overviews began showing more links, positioned higher in responses more often, and Google said it will test a section for official site links.",
   "company": "Google",
   "platforms": [
     "google"
@@ -29,5 +29,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }

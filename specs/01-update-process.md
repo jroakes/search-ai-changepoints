@@ -11,7 +11,7 @@ The `Update feed` workflow (`.github/workflows/update.yml`) runs once a day and 
 1. **Collect.** `scripts/collect.py` checks every source in `config/sources.yaml`.
    - Feeds: each entry not seen before becomes a candidate.
    - Changelog and release-notes pages: the job keeps the page text from the last run; lines that are new become one candidate.
-   - Google Search Status Dashboard: new incidents become candidates. When Google closes an incident that is already in the feed, the job sets the event's `end` date directly.
+   - Google Search Status Dashboard: new incidents become candidates. When Google closes an incident that is already in the feed, the job sets the event's `end` date directly. Dates are taken in US/Pacific, the time zone the dashboard uses.
    - Google update histories (Moz and Search Engine Journal): new text becomes a candidate marked `role: curated`, so confirmed Google updates are caught even when Google posts nothing on its own site.
    - Lead trackers: new entries become candidates marked `role: lead`. They point the agent to an event but are never linked.
    - Candidates already decided in an earlier run (`state/decisions.jsonl`) are skipped.
@@ -29,7 +29,7 @@ The `Update feed` workflow (`.github/workflows/update.yml`) runs once a day and 
    - the event meets the inclusion criteria;
    - the event does not duplicate an existing one.
    It returns `pass` or `fail`, and `unsure` only when it could not load the source. Only `pass` events are written. An update that corrects a start date gives the event a new id and file, since the id begins with the date.
-6. **Retry.** A candidate that could not be settled (an agent call failed, or the checking agent could not load the source) is kept in `state/pending.json` and tried again in the next run. After three runs it is skipped with the reason. Candidates over the per-run limit wait in the same file without using an attempt.
+6. **Retry.** A candidate that could not be settled (an agent call failed, or the checking agent could not load the source) is kept in `state/pending.json` and tried again in the next run. After three runs it is skipped with the reason. Candidates over the per-run limit wait in the same file without using an attempt. If the agent stops answering twice in a row (for example, when the monthly Copilot allowance runs out), the run ends there: the remaining candidates wait in the same file without using an attempt and are reviewed once the agent answers again.
 7. **Record.** Every candidate's outcome is appended to `state/decisions.jsonl` with the date, the decision, the reason and any event ids, so the same item is not reviewed twice, every decision can be traced, and later runs can stay consistent with it.
 8. **Build.** `scripts/build_feeds.py` rebuilds the data files (`docs/events.csv`, `docs/events.jsonl`, `docs/events.json`), the RSS feeds (`docs/feed.xml` and `docs/feeds/`) and `docs/index.html`.
 9. **Publish.** The workflow commits the new events, state and feed files to `main`. GitHub Pages serves the `docs/` folder, so the feeds update as soon as the commit lands.

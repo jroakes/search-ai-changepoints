@@ -1,7 +1,7 @@
 {
   "id": "2024-01-31-indexing-issue-in-google-search",
   "title": "Indexing issue in Google Search",
-  "summary": "Google reported a problem indexing new content in Google Search that lasted about a week.",
+  "summary": "Google reported slower indexing of new content in Google Search for a small number of sites. The problem lasted about a week.",
   "company": "Google",
   "platforms": [
     "google"
@@ -28,5 +28,5 @@
   },
   "additional_sources": [],
   "added": "2026-12-03",
-  "last_verified": "2026-12-03"
+  "last_verified": "2026-12-21"
 }
