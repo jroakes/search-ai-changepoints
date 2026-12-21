@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T15:49:11+00:00",
+ "checked": "2026-12-21T19:57:33+00:00",
  "lines": [
   "Products",
   "Business",
@@ -230,6 +230,8 @@
   "Research journal",
   "Learn more about the research we do",
   "View all research",
+  "Dec 21, 2026",
+  "Improving the Perplexity Search API",
   "Dec 17, 2026",
   "The emerging computer architecture of intelligence",
   "Dec 16, 2026",
@@ -242,8 +244,6 @@
   "Self-improving skills",
   "Nov 16, 2026",
   "Introducing Perplexity Frontier Research",
-  "Nov 12, 2026",
-  "Perplexity Decider",
   "Join us in building what comes next.",
   "Apply to Perplexity Frontier Research.",
   "Apply now",
@@ -308,5 +308,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "d3392f902f9527e8d7be1967dae1b73f7104855d"
+ "sha1": "7d022a1bfbbfad5115d385ac48c2564a10a973ad"
 }

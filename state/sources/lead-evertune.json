@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T15:49:14+00:00",
+ "checked": "2026-12-21T19:57:37+00:00",
  "seen": [
   "anthropic-claude-code-review-ga-2026",
   "anthropic-claude-design-2026",
@@ -124,6 +124,8 @@
   "meta-llama5-2026",
   "meta-muse-ember-1-1-2026",
   "meta-muse-ember-2026",
+  "meta-muse-glimmer-1-5-2026",
+  "meta-muse-image2-video2-2026",
   "meta-muse-spark-2026",
   "meta-muse-spark-open-2026",
   "meta-muse-spark12-2026",

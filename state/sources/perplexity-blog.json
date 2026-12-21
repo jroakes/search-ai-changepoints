@@ -1,6 +1,8 @@
 {
- "checked": "2026-12-19T15:36:02+00:00",
+ "checked": "2026-12-21T19:56:38+00:00",
  "lines": [
+  "Perplexity is now a coding agent",
+  "Learn more",
   "Products",
   "Business",
   "Customers",
@@ -488,5 +490,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "e90c5c016b4861e85f609333a9526cd6936a03a2"
+ "sha1": "78b600e27c93fecbd6ab490edd38f569ea5f0806"
 }
