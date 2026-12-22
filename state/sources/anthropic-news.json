@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T22:33:40+00:00",
+ "checked": "2026-12-22T17:39:59+00:00",
  "lines": [
   "Skip to main content",
   "News",
@@ -10,7 +10,7 @@
   "Try Claude",
   "News",
   "Latest news",
-  "December 21, 2026",
+  "December 22, 2026",
   "Announcements",
   "Dec 21, 2026",
   "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -60,7 +60,7 @@
   "All",
   "Product",
   "Company",
-  "296",
+  "297",
   "ARTICLES",
   "Filter",
   "Most recent",
@@ -68,6 +68,13 @@
   "Description",
   "Category",
   "Date",
+  "Piloting a speed limit on AI self-improvement",
+  "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+  "Policy",
+  "Dec 21, 2026",
+  "Policy",
+  "Piloting a speed limit on AI self-improvement",
+  "What we learned from holding a new frontier model back from capabilities research for 14 days.",
   "Updating Claude’s constitution",
   "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
   "Policy",
@@ -227,13 +234,6 @@
   "Safeguards",
   "Preparing for the 2026 US midterms",
   "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-  "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-  "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.",
-  "Announcements",
-  "Oct 14, 2026",
-  "Announcements",
-  "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-  "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.",
   "See more",
   "Contact us or download our press kit",
   "Press",
@@ -258,5 +258,5 @@
   "Claude console",
   "© 2026 Anthropic PBC"
  ],
- "sha1": "cb35b3409f4be5d9fa8aa11e31a271186d6980ba"
+ "sha1": "e0d7d7e682ffae5796492d35d6bb9d2874570a8a"
 }

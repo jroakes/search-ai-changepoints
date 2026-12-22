@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T19:57:27+00:00",
+ "checked": "2026-12-22T17:39:57+00:00",
  "lines": [
   "Products",
   "Business",
@@ -12,6 +12,10 @@
   "What’s new in",
   "Perplexity",
   "The latest features, improvements, and experiments.",
+  "12/22/26",
+  "Perplexity for Engineering, Gemini Helium, and editing in Google Workspace and Microsoft Office",
+  "Code with any model across your machines with Perplexity for Engineering, choose Gemini Helium in Search and Computer, edit Computer files in Google Workspace and Microsoft Office, hand off recurring engineering work to pre-built Teammates, research with the open-weight Hydra 1 Flash, and screen security logs with Guardian 1 Decider.",
+  "See changes",
   "12/16/26",
   "Multiplayer Teammates, GPT-6.3 Astra, and Security Teammates",
   "Work with colleagues and several Teammates in one shared Project, choose OpenAI’s GPT-6.3 Astra in Search and Computer, hand alert triage and vulnerability fixes to Security Teammates, install web apps you build with Computer as desktop apps, follow US stocks through the overnight session on Perplexity Finance, search the web as it was on a past date with the Time Machine API, and run many tool calls in one script with Code Mode in the Agent API.",
@@ -35,10 +39,6 @@
   "09/21/26",
   "Effort Mode, GPT-6 Astra, and Skills Marketplace",
   "Choose Computer’s effort level, run tasks with GPT-6 Astra, discover reusable skills, combine cloud and local models with Hybrid compute on Mac, and ask questions in Side Chat.",
-  "See changes",
-  "08/24/26",
-  "Computer in Email, GPT-5.6 Terra and Luna, and Grok 4.6",
-  "Use Computer from email, run subagents and automations with GPT-5.6 Terra and Luna, access Grok 4.6, and build with new API agent and search tools.",
   "See changes",
   "Load more",
   "Products",
@@ -96,5 +96,5 @@
   "Terms & Conditions",
   "Perplexity ©2026"
  ],
- "sha1": "4611cd3dfbfa68863d5395749393c28beff765be"
+ "sha1": "2d2066d6081f0092dae480fd227267a713576799"
 }

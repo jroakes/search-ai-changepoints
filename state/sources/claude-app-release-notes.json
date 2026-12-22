@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T22:33:41+00:00",
+ "checked": "2026-12-22T17:40:00+00:00",
  "lines": [
   "Skip to main content",
   "Product",
@@ -170,6 +170,12 @@
   "Team",
   "Get updates by RSS",
   "Copy link",
+  "Dec 22, 2026",
+  "Projects can now message each other",
+  "You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.",
+  "Beta",
+  "Projects",
+  "Claude",
   "Dec 21, 2026",
   "You can now choose a model and effort level in Claude Duet",
   "Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.",
@@ -226,6 +232,12 @@
   "Generally available",
   "Admin controls",
   "Claude",
+  "Dec 21, 2026",
+  "The experimental advisor in Claude Code turns off in January",
+  "Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.",
+  "Deprecated",
+  "Claude Code",
+  "Individual",
   "Dec 19, 2026",
   "Also shipped this week: December 14–18",
   "Developers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.",
@@ -278,18 +290,6 @@
   "Browser and computer use",
   "Claude",
   "Individual",
-  "Dec 18, 2026",
-  "Project tags is now generally available",
-  "Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.",
-  "Generally available",
-  "Admin controls",
-  "Usage and billing",
-  "Dec 18, 2026",
-  "Skills from MCP servers are now generally available",
-  "Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.",
-  "Generally available",
-  "Plugins",
-  "Claude",
   "View more",
   "© 2026 Anthropic PBC",
   "Products",
@@ -502,5 +502,5 @@
   "Italiano",
   "Español"
  ],
- "sha1": "02a64a64360564f2b1f64e1792f48172b4fd23a2"
+ "sha1": "77a1364834cf79e6297c099914b4e1a0752032a4"
 }
