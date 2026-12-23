@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T17:39:49+00:00",
+ "checked": "2026-12-23T17:32:19+00:00",
  "lines": [
   "OpenAI Support",
   "Language",
@@ -9,7 +9,7 @@
   "ChatGPT",
   "Model Release Notes",
   "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.",
-  "Updated: 10 days ago",
+  "Updated: 20 hours ago",
   "December 11, 2026",
   "GPT-6.3 Astra in the OpenAI API",
   "We’re introducing GPT-6.3 Astra in the OpenAI API for demanding work such as coding, analysis, and research.",
@@ -29,7 +29,7 @@
   "Healthcare model configurations in the OpenAI API",
   "November 23, 2026",
   "Upcoming retirement of GPT-5.6 Sol and Terra",
-  "We’re targeting December 23 to retire GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and Codex. GPT-5.6 Luna will remain available in Work and Codex.",
+  "We’re targeting December 23 (starting at 10 AM PT) to retire GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and Codex. GPT-5.6 Luna will remain available in Work and Codex.",
   "GPT-5.6 Sol will remain available after December 23 through Daybreak Blue. Workspaces with UAE inference residency will keep access to GPT-5.6 Terra for now.",
   "November 17, 2026",
   "GPT-6.2 Astra and GPT-6.2 Sol in the OpenAI API",
@@ -426,5 +426,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "a2dc3bc07bf7eb069aefa72ac512e29c14d57a0e"
+ "sha1": "da9ec8c5a450f398af74333934f42705aa47ed62"
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T17:39:47+00:00",
+ "checked": "2026-12-23T17:32:17+00:00",
  "lines": [
   "> ## AI Agent Context",
   "> - Full documentation index: https://aistudio.google.com/llms.txt",
@@ -505,7 +505,9 @@
   "client for AI coding agents, scripts, and CI pipelines. Use `gemini-api` on",
   "the [Interactions API](/docs/interactions-overview) to generate text and",
   "media, analyze files, and run [Gemini managed agents](/docs/agents). See the",
-  "[Gemini API CLI guide](/docs/cli) to get started.",
+  "[Gemini API CLI guide](/docs/cli) to get started, and [GitHub",
+  "Releases](https://github.com/google-gemini/gemini-api-cli/releases) for",
+  "ongoing CLI release notes.",
   "## October 26, 2026 {#10-26-2026}",
   "* **Generate Content API storage on by default**: New projects using the",
   "Generate Content API (`generateContent`, `streamGenerateContent`, and",
@@ -1561,5 +1563,5 @@
   "settings](/docs/safety-settings) for more details.",
   "* Tuning models is not yet supported for Gemini models (Work in progress)."
  ],
- "sha1": "5652905c85dfd7df7ed5062782d19443e1e9668a"
+ "sha1": "ece3189ff36870af1065a1f4f4c8773e431d6410"
 }

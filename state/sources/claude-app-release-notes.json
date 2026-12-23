@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T17:40:00+00:00",
+ "checked": "2026-12-23T17:32:32+00:00",
  "lines": [
   "Skip to main content",
   "Product",
@@ -189,8 +189,8 @@
   "Claude Opus",
   "Claude Sonnet",
   "Dec 21, 2026",
-  "Claude Opus 5.6 requires data retention by default",
-  "If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.",
+  "Claude Opus 5.6 and data retention",
+  "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
   "Claude Platform",
   "Claude Opus",
   "Engineering",
@@ -502,5 +502,5 @@
   "Italiano",
   "Español"
  ],
- "sha1": "77a1364834cf79e6297c099914b4e1a0752032a4"
+ "sha1": "d5ee0eedbde59a974811ed83d7cf1160b8214635"
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T17:39:59+00:00",
+ "checked": "2026-12-23T17:32:32+00:00",
  "lines": [
   "Skip to main content",
   "News",
@@ -10,7 +10,7 @@
   "Try Claude",
   "News",
   "Latest news",
-  "December 22, 2026",
+  "December 23, 2026",
   "Announcements",
   "Dec 21, 2026",
   "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -258,5 +258,5 @@
   "Claude console",
   "© 2026 Anthropic PBC"
  ],
- "sha1": "e0d7d7e682ffae5796492d35d6bb9d2874570a8a"
+ "sha1": "32586d285d052b89eea5fab89170e960265c60f6"
 }
