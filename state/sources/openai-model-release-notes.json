@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T17:25:48+00:00",
+ "checked": "2026-12-25T17:23:10+00:00",
  "lines": [
   "OpenAI Support",
   "Language",
@@ -9,7 +9,7 @@
   "ChatGPT",
   "Model Release Notes",
   "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.",
-  "Updated: 20 hours ago",
+  "Updated: 15 hours ago",
   "December 23, 2026",
   "Retiring GPT-5.6 Sol and Terra in ChatGPT and Codex",
   "We’ve retired GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work for eligible paid users. If you’re signed in with ChatGPT and have access to a",
@@ -432,5 +432,5 @@
   "Service Status",
   "Cookie Preferences"
  ],
- "sha1": "678beff8a61131c34717e328228878a80197a0fc"
+ "sha1": "e68b3979a1cc8e2b081aea1ad8d496c365daa694"
 }
